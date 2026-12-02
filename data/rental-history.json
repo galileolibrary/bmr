@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:47:42.770Z",
+ "updated": "2026-12-02T02:30:56.504Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -43,7 +43,7 @@
    "depositMax": 2453,
    "parking": "Cielo contains 14 parking spaces reserved for DAHLIA units that will be available for free to residents. Spaces are limited to one per household, and parking is offered to households in lottery rank order. Assignments will be reassigned by lottery annually after the first year to allow all residents an opportunity to have an assigned parking space for a year at a time. Cielo also has one bike room with space for 92 resident bikes.",
    "criteriaUrl": "https://media.api.sf.gov/documents/Cielo_Resident_Selection_Criteria_final_.pdf",
-   "lastModified": "2026-12-01T04:48:40.000+0000",
+   "lastModified": "2026-12-02T02:11:40.000+0000",
    "units": [
     {
      "type": "1 BR",
@@ -143,7 +143,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000JaZE1EAN": {
    "id": "a0W7y00000JaZE1EAN",
@@ -187,7 +187,7 @@
    "depositMax": 3041,
    "parking": "Total 105 residential parking spaces. Waitlist only. All the spaces are currently occupied. There is an additional monthly fee of $250 for parking spaces.",
    "criteriaUrl": "https://api.sf.gov/documents/65539/Normandy_-_RSC_AFHMP_FINAL_2026-11-05.pdf",
-   "lastModified": "2026-12-01T05:38:08.000+0000",
+   "lastModified": "2026-12-02T02:09:05.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -255,7 +255,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000IbxrZEAR": {
    "id": "a0W7y00000IbxrZEAR",
@@ -299,7 +299,7 @@
    "depositMax": 2174,
    "parking": "Parking is free. There are 29 residential parking spaces that are all currently reserved. The on-site management maintains a parking waitlist that residents may put their names on. No parking spaces are currently available and Waitlist only.",
    "criteriaUrl": "https://api.sf.gov/documents/65637/Resident_Selction_Plan_1101_Conneticut_FINAL_2026-10-29.pdf",
-   "lastModified": "2026-12-01T04:50:39.000+0000",
+   "lastModified": "2026-12-02T01:02:18.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -415,7 +415,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000L0PAPEA3": {
    "id": "a0W7y00000L0PAPEA3",
@@ -465,7 +465,7 @@
    "depositMax": 1000,
    "parking": "There is no onsite vehicle parking available. Secure bike parking is offered to residents.",
    "criteriaUrl": "https://media.api.sf.gov/documents/160_Freelon_-_Resident_Selection_Plan_2026-10-20_final_.pdf",
-   "lastModified": "2026-11-25T21:54:20.000+0000",
+   "lastModified": "2026-12-01T19:54:44.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -693,7 +693,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000JXbPFEA1": {
    "id": "a0W7y00000JXbPFEA1",
@@ -728,7 +728,7 @@
    "depositMax": 4053,
    "parking": "One BMR Space available.  Parking will be offered to tenants in lottery rank order. Total 33 BMR parking spaces. \r\n\r\n$100 per month for 65% AMI units, $175 per month for 90% AMI units, and 130% AMI units.",
    "criteriaUrl": "https://api.sf.gov/documents/65145/1830_Alemany_Mission_RSC_FINAL_2026-10-29.pdf",
-   "lastModified": "2026-11-23T20:48:22.000+0000",
+   "lastModified": "2026-12-01T22:28:48.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -908,7 +908,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000L0DM9EAN": {
    "id": "a0W7y00000L0DM9EAN",
@@ -943,7 +943,7 @@
    "depositMax": 3774,
    "parking": "No parking available",
    "criteriaUrl": "https://api.sf.gov/documents/65125/4742_Mission_RSC_FINAL_2026-10-29.pdf",
-   "lastModified": "2026-11-24T23:06:47.000+0000",
+   "lastModified": "2026-12-01T17:56:21.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -1107,7 +1107,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000JdZFtEAN": {
    "id": "a0W7y00000JdZFtEAN",
@@ -1359,7 +1359,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000JVJGLEA5": {
    "id": "a0W7y00000JVJGLEA5",
@@ -1719,7 +1719,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000IqYJNEA3": {
    "id": "a0W7y00000IqYJNEA3",
@@ -1767,7 +1767,7 @@
    "depositMax": 838,
    "parking": "No Parking",
    "criteriaUrl": "https://media.api.sf.gov/documents/3300_Mission_-_RSC_9.14.26_.pdf",
-   "lastModified": "2026-12-01T02:33:24.000+0000",
+   "lastModified": "2026-12-01T21:20:36.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -1819,7 +1819,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000JRv5hEAD": {
    "id": "a0W7y00000JRv5hEAD",
@@ -1874,7 +1874,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000JBEBBEA5": {
    "id": "a0W7y00000JBEBBEA5",
@@ -1961,7 +1961,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000IuXwbEAF": {
    "id": "a0W7y00000IuXwbEAF",
@@ -2064,7 +2064,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000J0jztEAB": {
    "id": "a0W7y00000J0jztEAB",
@@ -2121,7 +2121,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000IsX4fEAF": {
    "id": "a0W7y00000IsX4fEAF",
@@ -2208,7 +2208,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000ImkxREAR": {
    "id": "a0W7y00000ImkxREAR",
@@ -2279,7 +2279,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000IfLqvEAF": {
    "id": "a0W7y00000IfLqvEAF",
@@ -2382,7 +2382,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000HvGO1EAN": {
    "id": "a0W7y00000HvGO1EAN",
@@ -2469,7 +2469,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000HqRAPEA3": {
    "id": "a0W7y00000HqRAPEA3",
@@ -2755,7 +2755,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000GzbSrEAJ": {
    "id": "a0W7y00000GzbSrEAJ",
@@ -2858,7 +2858,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000H4wrdEAB": {
    "id": "a0W7y00000H4wrdEAB",
@@ -2945,7 +2945,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000GwdxREAR": {
    "id": "a0W7y00000GwdxREAR",
@@ -2980,7 +2980,7 @@
    "depositMax": null,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/56390/Galvin_Resident_Selection_Criteria_FINAL_2026-05-15.pdf",
-   "lastModified": "2026-11-30T20:21:32.000+0000",
+   "lastModified": "2026-11-30T20:30:30.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -3000,7 +3000,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000GpWXhEAN": {
    "id": "a0W7y00000GpWXhEAN",
@@ -3103,7 +3103,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000GOQUnEAP": {
    "id": "a0W7y00000GOQUnEAP",
@@ -3190,7 +3190,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000GYsG5EAL": {
    "id": "a0W7y00000GYsG5EAL",
@@ -3241,7 +3241,7 @@
    "depositMax": 1000,
    "parking": "No parking available to residents",
    "criteriaUrl": "https://media.api.sf.gov/documents/Brightwell_West_-_Resident_Selection_Criteria_.pdf",
-   "lastModified": "2026-11-28T21:59:41.000+0000",
+   "lastModified": "2026-12-02T01:05:48.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -3273,7 +3273,7 @@
      "sqftMin": 616,
      "sqftMax": 620,
      "count": 2,
-     "available": 1
+     "available": 0
     },
     {
      "type": "2 BR",
@@ -3321,7 +3321,7 @@
      "sqftMin": 1117,
      "sqftMax": 1117,
      "count": 2,
-     "available": 1
+     "available": 0
     },
     {
      "type": "1 BR",
@@ -3485,7 +3485,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000GQIT7EAP": {
    "id": "a0W7y00000GQIT7EAP",
@@ -3540,7 +3540,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000GcxqfEAB": {
    "id": "a0W7y00000GcxqfEAB",
@@ -3643,7 +3643,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000GW1PZEA1": {
    "id": "a0W7y00000GW1PZEA1",
@@ -3714,7 +3714,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000GQZlhEAH": {
    "id": "a0W7y00000GQZlhEAH",
@@ -3833,7 +3833,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000GKJDNEA5": {
    "id": "a0W7y00000GKJDNEA5",
@@ -3936,7 +3936,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000GOLRtEAP": {
    "id": "a0W7y00000GOLRtEAP",
@@ -3971,7 +3971,7 @@
    "depositMax": null,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/53187/TL_Residences_-_RESIDENT_SELECTION_PLAN_-_FAIR_CHANCE_ORDINANCE_FINAL_2026-03-31.pdf",
-   "lastModified": "2026-11-19T08:02:04.000+0000",
+   "lastModified": "2026-11-30T17:54:44.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -3991,7 +3991,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000GN9pNEAT": {
    "id": "a0W7y00000GN9pNEAT",
@@ -4078,7 +4078,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000GFQgvEAH": {
    "id": "a0W7y00000GFQgvEAH",
@@ -4113,7 +4113,7 @@
    "depositMax": 1766,
    "parking": "$100 BMR parking fee. No BMR parking available, waitlist only.",
    "criteriaUrl": "https://api.sf.gov/documents/52538/Trinity_III_-_RESIDENT_SELECTION_PLAN_-_FAIR_CHANCE_ORDINANCE_FINAL_2026-02-25.pdf",
-   "lastModified": "2026-11-16T23:50:43.000+0000",
+   "lastModified": "2026-11-30T18:40:08.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4145,7 +4145,7 @@
      "sqftMin": 561,
      "sqftMax": 648,
      "count": 66,
-     "available": 1
+     "available": 0
     },
     {
      "type": "2 BR",
@@ -4165,7 +4165,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000G2JIHEA3": {
    "id": "a0W7y00000G2JIHEA3",
@@ -4252,7 +4252,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000FjnITEAZ": {
    "id": "a0W7y00000FjnITEAZ",
@@ -4296,7 +4296,7 @@
    "depositMax": 2390,
    "parking": "No parking",
    "criteriaUrl": "https://media.api.sf.gov/documents/Lark_Landing_-_Resident_Selection_Criteria_2.3.26.pdf",
-   "lastModified": "2026-12-01T01:29:06.000+0000",
+   "lastModified": "2026-12-01T21:42:44.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4460,7 +4460,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000Fc04oEAB": {
    "id": "a0W7y00000Fc04oEAB",
@@ -4611,7 +4611,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000FeWWnEAN": {
    "id": "a0W7y00000FeWWnEAN",
@@ -4746,7 +4746,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000FUN6bEAH": {
    "id": "a0W7y00000FUN6bEAH",
@@ -4833,7 +4833,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000FO9EPEA1": {
    "id": "a0W7y00000FO9EPEA1",
@@ -4868,7 +4868,7 @@
    "depositMax": 3400,
    "parking": "2 spaces are available for BMR renters. Limit one parking space per household. Parking is offered to households in lottery rank order.",
    "criteriaUrl": "https://media.api.sf.gov/documents/3945_Judah_-_Resident_Selection_Criteria_1.5.25.pdf",
-   "lastModified": "2026-12-01T05:09:17.000+0000",
+   "lastModified": "2026-12-01T07:40:19.000+0000",
    "units": [
     {
      "type": "1 BR",
@@ -4936,7 +4936,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y000007fyNZEAY": {
    "id": "a0W7y000007fyNZEAY",
@@ -5055,7 +5055,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000ElWZ3EAN": {
    "id": "a0W7y00000ElWZ3EAN",
@@ -5190,7 +5190,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y00000C3OgREAV": {
    "id": "a0W7y00000C3OgREAV",
@@ -5261,7 +5261,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y000009QlKfEAK": {
    "id": "a0W7y000009QlKfEAK",
@@ -5348,7 +5348,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y000008FIMbEAO": {
    "id": "a0W7y000008FIMbEAO",
@@ -5435,7 +5435,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y000008Zni5EAC": {
    "id": "a0W7y000008Zni5EAC",
@@ -5506,7 +5506,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y000008CI6eEAG": {
    "id": "a0W7y000008CI6eEAG",
@@ -5721,7 +5721,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y000008EtsrEAC": {
    "id": "a0W7y000008EtsrEAC",
@@ -5856,7 +5856,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y000006byTBEAY": {
    "id": "a0W7y000006byTBEAY",
@@ -5943,7 +5943,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y000005pTQ5EAM": {
    "id": "a0W7y000005pTQ5EAM",
@@ -6030,7 +6030,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y000005RxNhEAK": {
    "id": "a0W7y000005RxNhEAK",
@@ -6117,7 +6117,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y000004QByQEAW": {
    "id": "a0W7y000004QByQEAW",
@@ -6204,7 +6204,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y000004o2FdEAI": {
    "id": "a0W7y000004o2FdEAI",
@@ -6275,7 +6275,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y000004QBaDEAW": {
    "id": "a0W7y000004QBaDEAW",
@@ -6394,7 +6394,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y000004QCb7EAG": {
    "id": "a0W7y000004QCb7EAG",
@@ -6481,7 +6481,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y000004ZuxtEAC": {
    "id": "a0W7y000004ZuxtEAC",
@@ -6536,7 +6536,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W7y000003m1BNEAY": {
    "id": "a0W7y000003m1BNEAY",
@@ -6655,7 +6655,7 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
   },
   "a0W4U00000SW6oJUAT": {
    "id": "a0W4U00000SW6oJUAT",
@@ -6758,7 +6758,313 @@
     }
    ],
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30"
+   "lastSeen": "2026-12-01"
+  },
+  "a0W7y00000L860vEAB": {
+   "id": "a0W7y00000L860vEAB",
+   "name": "Mosaica Senior Apartments",
+   "building": "Mosaica Senior Apartments",
+   "address": "655 Alabama St",
+   "zip": "94110",
+   "neighborhood": "Mission",
+   "yearBuilt": 2009,
+   "method": "waitlist",
+   "listingType": "Waitlist Listing",
+   "listingStatus": "Active",
+   "tenure": "Re-rental",
+   "programType": "MF-RENTAL",
+   "dueDate": "2026-12-23T01:00:00.000+0000",
+   "lotteryDate": "2027-01-04T22:00:00.000+0000",
+   "lotteryResultsDate": "2027-01-11",
+   "unitsAvailable": 1,
+   "waitlist": {
+    "has": true,
+    "current": 12,
+    "max": 500,
+    "openings": 488
+   },
+   "educator": null,
+   "reservedFor": [],
+   "accessible": [
+    {
+     "name": "Mobility impairments",
+     "units": 1
+    }
+   ],
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000L860vEAB-b5e78e919e121c20a5a22f07f2f33bde.jpg",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000L860vEAB",
+   "fee": 35,
+   "depositMin": 1366,
+   "depositMax": null,
+   "parking": "No parking",
+   "criteriaUrl": "https://api.sf.gov/documents/71060/Mosaica_Senior_-_RSC_AFHMP.pdf",
+   "lastModified": "2026-12-02T01:08:23.000+0000",
+   "units": [
+    {
+     "type": "Studio",
+     "rent": 1366,
+     "minIncomeMonthly": 2732,
+     "rentPercentIncome": null,
+     "maxAmi": 35,
+     "amiChart": "TCAC - HERA",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 2,
+     "reserved": true,
+     "sqftMin": 446,
+     "sqftMax": 446,
+     "count": 6,
+     "available": 1
+    }
+   ],
+   "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-01"
+  },
+  "a0W7y00000LWcPREA1": {
+   "id": "a0W7y00000LWcPREA1",
+   "name": "1515 South Van Ness - Casa Adelante",
+   "building": "1515 South Van Ness - Casa Adelante",
+   "address": "1515 South Van Ness Ave",
+   "zip": "94110",
+   "neighborhood": "Mission",
+   "yearBuilt": 2027,
+   "method": "lottery",
+   "listingType": "Standard Lottery",
+   "listingStatus": "Active",
+   "tenure": "New rental",
+   "programType": "MF-RENTAL",
+   "dueDate": "2026-12-23T01:00:00.000+0000",
+   "lotteryDate": "2027-01-05T19:00:00.000+0000",
+   "lotteryResultsDate": "2027-01-12",
+   "unitsAvailable": 125,
+   "waitlist": {
+    "has": true,
+    "current": 0,
+    "max": 500,
+    "openings": 500
+   },
+   "educator": null,
+   "reservedFor": [
+    "Plus Housing"
+   ],
+   "accessible": [
+    {
+     "name": "Adaptable",
+     "units": 102
+    },
+    {
+     "name": "Mobility impairments",
+     "units": 7
+    },
+    {
+     "name": "Hearing/Vision impairments",
+     "units": 16
+    }
+   ],
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LWcPREA1-31038fc1dd5066d02ea9c4bad7372c1b.jpg",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LWcPREA1",
+   "fee": 0,
+   "depositMin": 728,
+   "depositMax": 2698,
+   "parking": "No parking onsite",
+   "criteriaUrl": "https://media.api.sf.gov/documents/1515_South_Van_Ness_-_Resident_Selection_Criteria_11.25.26_final.pdf",
+   "lastModified": "2026-12-02T02:11:29.000+0000",
+   "units": [
+    {
+     "type": "Studio",
+     "rent": 728,
+     "minIncomeMonthly": 1456,
+     "rentPercentIncome": null,
+     "maxAmi": 38,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 2,
+     "reserved": false,
+     "sqftMin": 353,
+     "sqftMax": 367,
+     "count": 13,
+     "available": 13
+    },
+    {
+     "type": "1 BR",
+     "rent": 817,
+     "minIncomeMonthly": 1634,
+     "rentPercentIncome": null,
+     "maxAmi": 38,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 3,
+     "reserved": false,
+     "sqftMin": 507,
+     "sqftMax": 596,
+     "count": 4,
+     "available": 4
+    },
+    {
+     "type": "1 BR",
+     "rent": 1142,
+     "minIncomeMonthly": 2284,
+     "rentPercentIncome": null,
+     "maxAmi": 51,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 3,
+     "reserved": false,
+     "sqftMin": 507,
+     "sqftMax": 608,
+     "count": 10,
+     "available": 10
+    },
+    {
+     "type": "Studio",
+     "rent": 1296,
+     "minIncomeMonthly": 2592,
+     "rentPercentIncome": null,
+     "maxAmi": 50,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 2,
+     "reserved": false,
+     "sqftMin": 353,
+     "sqftMax": 367,
+     "count": 2,
+     "available": 2
+    },
+    {
+     "type": "1 BR",
+     "rent": 1465,
+     "minIncomeMonthly": 2930,
+     "rentPercentIncome": null,
+     "maxAmi": 50,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 3,
+     "reserved": false,
+     "sqftMin": 539,
+     "sqftMax": 608,
+     "count": 2,
+     "available": 2
+    },
+    {
+     "type": "2 BR",
+     "rent": 1638,
+     "minIncomeMonthly": 3276,
+     "rentPercentIncome": null,
+     "maxAmi": 64,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 2,
+     "maxOccupancy": 5,
+     "reserved": false,
+     "sqftMin": 791,
+     "sqftMax": 862,
+     "count": 15,
+     "available": 15
+    },
+    {
+     "type": "2 BR",
+     "rent": 1638,
+     "minIncomeMonthly": 3276,
+     "rentPercentIncome": null,
+     "maxAmi": 50,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 2,
+     "maxOccupancy": 5,
+     "reserved": false,
+     "sqftMin": 861,
+     "sqftMax": 861,
+     "count": 1,
+     "available": 1
+    },
+    {
+     "type": "3 BR",
+     "rent": 1806,
+     "minIncomeMonthly": 3612,
+     "rentPercentIncome": null,
+     "maxAmi": 64,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 4,
+     "maxOccupancy": 7,
+     "reserved": false,
+     "sqftMin": 977,
+     "sqftMax": 1092,
+     "count": 15,
+     "available": 15
+    },
+    {
+     "type": "2 BR",
+     "rent": 2003,
+     "minIncomeMonthly": 4006,
+     "rentPercentIncome": null,
+     "maxAmi": 64,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 2,
+     "maxOccupancy": 5,
+     "reserved": false,
+     "sqftMin": 791,
+     "sqftMax": 862,
+     "count": 39,
+     "available": 39
+    },
+    {
+     "type": "3 BR",
+     "rent": 2211,
+     "minIncomeMonthly": 4422,
+     "rentPercentIncome": null,
+     "maxAmi": 64,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 4,
+     "maxOccupancy": 7,
+     "reserved": false,
+     "sqftMin": 1016,
+     "sqftMax": 1092,
+     "count": 6,
+     "available": 6
+    },
+    {
+     "type": "2 BR",
+     "rent": 2440,
+     "minIncomeMonthly": 4880,
+     "rentPercentIncome": null,
+     "maxAmi": 77,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 2,
+     "maxOccupancy": 5,
+     "reserved": false,
+     "sqftMin": 791,
+     "sqftMax": 862,
+     "count": 9,
+     "available": 9
+    },
+    {
+     "type": "3 BR",
+     "rent": 2698,
+     "minIncomeMonthly": 5396,
+     "rentPercentIncome": null,
+     "maxAmi": 77,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 4,
+     "maxOccupancy": 7,
+     "reserved": false,
+     "sqftMin": 1016,
+     "sqftMax": 1029,
+     "count": 9,
+     "available": 9
+    }
+   ],
+   "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-01"
   }
  }
 }

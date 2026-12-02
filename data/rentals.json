@@ -1,8 +1,560 @@
 {
- "updated": "2026-12-01T05:47:42.770Z",
+ "updated": "2026-12-02T02:30:56.504Z",
  "source": "https://housing.sfgov.org/listings/for-rent",
- "count": 56,
+ "count": 58,
  "listings": [
+  {
+   "id": "a0W7y00000L860vEAB",
+   "name": "Mosaica Senior Apartments",
+   "building": "Mosaica Senior Apartments",
+   "address": "655 Alabama St",
+   "zip": "94110",
+   "neighborhood": "Mission",
+   "yearBuilt": 2009,
+   "method": "waitlist",
+   "listingType": "Waitlist Listing",
+   "listingStatus": "Active",
+   "tenure": "Re-rental",
+   "programType": "MF-RENTAL",
+   "dueDate": "2026-12-23T01:00:00.000+0000",
+   "lotteryDate": "2027-01-04T22:00:00.000+0000",
+   "lotteryResultsDate": "2027-01-11",
+   "unitsAvailable": 1,
+   "waitlist": {
+    "has": true,
+    "current": 12,
+    "max": 500,
+    "openings": 488
+   },
+   "educator": null,
+   "reservedFor": [],
+   "accessible": [
+    {
+     "name": "Mobility impairments",
+     "units": 1
+    }
+   ],
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000L860vEAB-b5e78e919e121c20a5a22f07f2f33bde.jpg",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000L860vEAB",
+   "fee": 35,
+   "depositMin": 1366,
+   "depositMax": null,
+   "utilities": "Renter pays: PG&E, Telephone, Cable, Internet",
+   "parking": "No parking",
+   "credit": "The building management does not review credit history.",
+   "eviction": "• Disqualification may result from one (1) eviction in the past three (3) years. \r\n\r\n• Applicants who have past evictions strictly for non-payment of rent, but now have a verified payee to assist with timely rent payment, will not be automatically declined under the eviction history criterion.\r\n\r\n• Applicants that have no-fault evictions (Ellis Act, Owner Move-In etc.) will not be declined under the eviction history criterion.\r\n\r\n• Current and previous landlords will be contacted for information going back 2 years concerning the applicant’s history of fulfilling essential tenancy obligations as defined here:  payment of rent, compliance with lease requirements, destruction of property, interference with the rights of others to enjoy the property, or other activity that would adversely affect the health or safety of other tenants or damage property.\r\n\r\n• Applicants may be declined for a negative landlord reference (documented lease violations) that indicates the tenant will not meet the essential tenancy obligations.\r\n\r\n• In cases where applicants do not have any previous landlord, or if no previous landlord is available, staff will request personal references from someone not related to the applicant, such as a counselor or caseworker.  However, lack of such references will not be basis for automatic denial.",
+   "criteriaUrl": "https://api.sf.gov/documents/71060/Mosaica_Senior_-_RSC_AFHMP.pdf",
+   "requiredDocs": "Post-Lottery Application",
+   "amenities": "•\tCourtyard\r\n•\tPlayground\r\n•\t24 Hour Emergency Maintenance\r\n•\tMultipurpose Room\r\n•\tCommunity Kitchen \r\n•\tLaundry Facilities \r\n•\tIndoor Bicycle Parking\r\n•\tClose to public Transportation",
+   "notes": "",
+   "prefs": [
+    {
+     "name": "Veteran with Certificate of Preference",
+     "description": ""
+    },
+    {
+     "name": "Certificate of Preference (COP)",
+     "description": ""
+    },
+    {
+     "name": "Veteran with Displaced Tenant Housing Preference",
+     "description": ""
+    },
+    {
+     "name": "Displaced Tenant Housing Preference (DTHP)",
+     "description": ""
+    },
+    {
+     "name": "Veteran with Live or Work in San Francisco Preference",
+     "description": ""
+    },
+    {
+     "name": "Live or Work in San Francisco Preference",
+     "description": ""
+    }
+   ],
+   "units": [
+    {
+     "type": "Studio",
+     "rent": 1366,
+     "minIncomeMonthly": 2732,
+     "rentPercentIncome": null,
+     "maxAmi": 35,
+     "amiChart": "TCAC - HERA",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 2,
+     "reserved": true,
+     "sqftMin": 446,
+     "sqftMax": 446,
+     "count": 6,
+     "available": 1,
+     "maxIncome": [
+      59010,
+      67445,
+      75880,
+      84280,
+      91035,
+      97790,
+      104510,
+      111265
+     ]
+    }
+   ],
+   "lastModified": "2026-12-02T01:08:23.000+0000"
+  },
+  {
+   "id": "a0W7y00000LWcPREA1",
+   "name": "1515 South Van Ness - Casa Adelante",
+   "building": "1515 South Van Ness - Casa Adelante",
+   "address": "1515 South Van Ness Ave",
+   "zip": "94110",
+   "neighborhood": "Mission",
+   "yearBuilt": 2027,
+   "method": "lottery",
+   "listingType": "Standard Lottery",
+   "listingStatus": "Active",
+   "tenure": "New rental",
+   "programType": "MF-RENTAL",
+   "dueDate": "2026-12-23T01:00:00.000+0000",
+   "lotteryDate": "2027-01-05T19:00:00.000+0000",
+   "lotteryResultsDate": "2027-01-12",
+   "unitsAvailable": 125,
+   "waitlist": {
+    "has": true,
+    "current": 0,
+    "max": 500,
+    "openings": 500
+   },
+   "educator": null,
+   "reservedFor": [
+    "Plus Housing"
+   ],
+   "accessible": [
+    {
+     "name": "Adaptable",
+     "units": 102
+    },
+    {
+     "name": "Mobility impairments",
+     "units": 7
+    },
+    {
+     "name": "Hearing/Vision impairments",
+     "units": 16
+    }
+   ],
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LWcPREA1-31038fc1dd5066d02ea9c4bad7372c1b.jpg",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LWcPREA1",
+   "fee": 0,
+   "depositMin": 728,
+   "depositMax": 2698,
+   "utilities": "Tenant pays for electricity from SF Power Water and Sewer",
+   "parking": "No parking onsite",
+   "credit": "Applications will not be disqualified based on credit score, lack of credit or personal payment history. Reports may be used to cross-reference information on rental history, income or other required eligibility factors. Medical debt and/or student debt will not be held against applicants.",
+   "eviction": "Management must verify two years of rental history for each applicant per Tax Credit requirements. Disqualification may result from one (1) eviction in the past three (3) years. No Fault eviction may not be considered as a basis for denial and mitigating circumstances will be considered on a case-by-case basis.",
+   "criteriaUrl": "https://media.api.sf.gov/documents/1515_South_Van_Ness_-_Resident_Selection_Criteria_11.25.26_final.pdf",
+   "requiredDocs": "Post-lottery application with income and asset information for the household.",
+   "amenities": "Laundry room, elevators, community room, flexible coworking/lounge space, bike storage room, rooftop terrace, courtyard, broadband internet",
+   "notes": "",
+   "prefs": [
+    {
+     "name": "Veteran with Certificate of Preference",
+     "description": ""
+    },
+    {
+     "name": "Certificate of Preference (COP)",
+     "description": ""
+    },
+    {
+     "name": "Veteran with Displaced Tenant Housing Preference",
+     "description": ""
+    },
+    {
+     "name": "Displaced Tenant Housing Preference (DTHP)",
+     "description": ""
+    },
+    {
+     "name": "Veteran with Neighborhood Resident Housing Preference",
+     "description": ""
+    },
+    {
+     "name": "Neighborhood Resident Housing Preference (NRHP)",
+     "description": ""
+    },
+    {
+     "name": "Veteran with Live or Work in San Francisco Preference",
+     "description": ""
+    },
+    {
+     "name": "Live or Work in San Francisco Preference",
+     "description": ""
+    }
+   ],
+   "units": [
+    {
+     "type": "Studio",
+     "rent": 728,
+     "minIncomeMonthly": 1456,
+     "rentPercentIncome": null,
+     "maxAmi": 38,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 2,
+     "reserved": false,
+     "sqftMin": 353,
+     "sqftMax": 367,
+     "count": 13,
+     "available": 13,
+     "maxIncome": [
+      43100,
+      49300,
+      55450,
+      61600,
+      66500,
+      71450,
+      76400,
+      81300,
+      86250,
+      91150,
+      96100,
+      101000
+     ]
+    },
+    {
+     "type": "1 BR",
+     "rent": 817,
+     "minIncomeMonthly": 1634,
+     "rentPercentIncome": null,
+     "maxAmi": 38,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 3,
+     "reserved": false,
+     "sqftMin": 507,
+     "sqftMax": 596,
+     "count": 4,
+     "available": 4,
+     "maxIncome": [
+      43100,
+      49300,
+      55450,
+      61600,
+      66500,
+      71450,
+      76400,
+      81300,
+      86250,
+      91150,
+      96100,
+      101000
+     ]
+    },
+    {
+     "type": "1 BR",
+     "rent": 1142,
+     "minIncomeMonthly": 2284,
+     "rentPercentIncome": null,
+     "maxAmi": 51,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 3,
+     "reserved": false,
+     "sqftMin": 507,
+     "sqftMax": 608,
+     "count": 10,
+     "available": 10,
+     "maxIncome": [
+      57850,
+      66150,
+      74400,
+      82650,
+      89300,
+      95900,
+      102500,
+      109100,
+      115750,
+      122350,
+      129000,
+      135600
+     ]
+    },
+    {
+     "type": "Studio",
+     "rent": 1296,
+     "minIncomeMonthly": 2592,
+     "rentPercentIncome": null,
+     "maxAmi": 50,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 2,
+     "reserved": false,
+     "sqftMin": 353,
+     "sqftMax": 367,
+     "count": 2,
+     "available": 2,
+     "maxIncome": [
+      56750,
+      64850,
+      72950,
+      81050,
+      87550,
+      94050,
+      100500,
+      107000,
+      113500,
+      119950,
+      126450,
+      132950
+     ]
+    },
+    {
+     "type": "1 BR",
+     "rent": 1465,
+     "minIncomeMonthly": 2930,
+     "rentPercentIncome": null,
+     "maxAmi": 50,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 3,
+     "reserved": false,
+     "sqftMin": 539,
+     "sqftMax": 608,
+     "count": 2,
+     "available": 2,
+     "maxIncome": [
+      56750,
+      64850,
+      72950,
+      81050,
+      87550,
+      94050,
+      100500,
+      107000,
+      113500,
+      119950,
+      126450,
+      132950
+     ]
+    },
+    {
+     "type": "2 BR",
+     "rent": 1638,
+     "minIncomeMonthly": 3276,
+     "rentPercentIncome": null,
+     "maxAmi": 64,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 2,
+     "maxOccupancy": 5,
+     "reserved": false,
+     "sqftMin": 791,
+     "sqftMax": 862,
+     "count": 15,
+     "available": 15,
+     "maxIncome": [
+      72600,
+      83000,
+      93400,
+      103750,
+      112050,
+      120350,
+      128650,
+      136950,
+      145250,
+      153550,
+      161850,
+      170150
+     ]
+    },
+    {
+     "type": "2 BR",
+     "rent": 1638,
+     "minIncomeMonthly": 3276,
+     "rentPercentIncome": null,
+     "maxAmi": 50,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 2,
+     "maxOccupancy": 5,
+     "reserved": false,
+     "sqftMin": 861,
+     "sqftMax": 861,
+     "count": 1,
+     "available": 1,
+     "maxIncome": [
+      56750,
+      64850,
+      72950,
+      81050,
+      87550,
+      94050,
+      100500,
+      107000,
+      113500,
+      119950,
+      126450,
+      132950
+     ]
+    },
+    {
+     "type": "3 BR",
+     "rent": 1806,
+     "minIncomeMonthly": 3612,
+     "rentPercentIncome": null,
+     "maxAmi": 64,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 4,
+     "maxOccupancy": 7,
+     "reserved": false,
+     "sqftMin": 977,
+     "sqftMax": 1092,
+     "count": 15,
+     "available": 15,
+     "maxIncome": [
+      72600,
+      83000,
+      93400,
+      103750,
+      112050,
+      120350,
+      128650,
+      136950,
+      145250,
+      153550,
+      161850,
+      170150
+     ]
+    },
+    {
+     "type": "2 BR",
+     "rent": 2003,
+     "minIncomeMonthly": 4006,
+     "rentPercentIncome": null,
+     "maxAmi": 64,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 2,
+     "maxOccupancy": 5,
+     "reserved": false,
+     "sqftMin": 791,
+     "sqftMax": 862,
+     "count": 39,
+     "available": 39,
+     "maxIncome": [
+      72600,
+      83000,
+      93400,
+      103750,
+      112050,
+      120350,
+      128650,
+      136950,
+      145250,
+      153550,
+      161850,
+      170150
+     ]
+    },
+    {
+     "type": "3 BR",
+     "rent": 2211,
+     "minIncomeMonthly": 4422,
+     "rentPercentIncome": null,
+     "maxAmi": 64,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 4,
+     "maxOccupancy": 7,
+     "reserved": false,
+     "sqftMin": 1016,
+     "sqftMax": 1092,
+     "count": 6,
+     "available": 6,
+     "maxIncome": [
+      72600,
+      83000,
+      93400,
+      103750,
+      112050,
+      120350,
+      128650,
+      136950,
+      145250,
+      153550,
+      161850,
+      170150
+     ]
+    },
+    {
+     "type": "2 BR",
+     "rent": 2440,
+     "minIncomeMonthly": 4880,
+     "rentPercentIncome": null,
+     "maxAmi": 77,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 2,
+     "maxOccupancy": 5,
+     "reserved": false,
+     "sqftMin": 791,
+     "sqftMax": 862,
+     "count": 9,
+     "available": 9,
+     "maxIncome": [
+      87350,
+      99850,
+      112350,
+      124800,
+      134800,
+      144800,
+      154750,
+      164750,
+      174750,
+      184700,
+      194750,
+      204700
+     ]
+    },
+    {
+     "type": "3 BR",
+     "rent": 2698,
+     "minIncomeMonthly": 5396,
+     "rentPercentIncome": null,
+     "maxAmi": 77,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 4,
+     "maxOccupancy": 7,
+     "reserved": false,
+     "sqftMin": 1016,
+     "sqftMax": 1029,
+     "count": 9,
+     "available": 9,
+     "maxIncome": [
+      87350,
+      99850,
+      112350,
+      124800,
+      134800,
+      144800,
+      154750,
+      164750,
+      174750,
+      184700,
+      194750,
+      204700
+     ]
+    }
+   ],
+   "lastModified": "2026-12-02T02:11:29.000+0000"
+  },
   {
    "id": "a0W7y00000L5DdFEAV",
    "name": "Cielo",
@@ -271,7 +823,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-01T04:48:40.000+0000"
+   "lastModified": "2026-12-02T02:11:40.000+0000"
   },
   {
    "id": "a0W7y00000JaZE1EAN",
@@ -469,7 +1021,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-01T05:38:08.000+0000"
+   "lastModified": "2026-12-02T02:09:05.000+0000"
   },
   {
    "id": "a0W7y00000IbxrZEAR",
@@ -761,7 +1313,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-01T04:50:39.000+0000"
+   "lastModified": "2026-12-02T01:02:18.000+0000"
   },
   {
    "id": "a0W7y00000L0PAPEA3",
@@ -1273,7 +1825,7 @@
      ]
     }
    ],
-   "lastModified": "2026-11-25T21:54:20.000+0000"
+   "lastModified": "2026-12-01T19:54:44.000+0000"
   },
   {
    "id": "a0W7y00000JXbPFEA1",
@@ -1672,7 +2224,7 @@
      ]
     }
    ],
-   "lastModified": "2026-11-23T20:48:22.000+0000"
+   "lastModified": "2026-12-01T22:28:48.000+0000"
   },
   {
    "id": "a0W7y00000L0DM9EAN",
@@ -2041,7 +2593,7 @@
      ]
     }
    ],
-   "lastModified": "2026-11-24T23:06:47.000+0000"
+   "lastModified": "2026-12-01T17:56:21.000+0000"
   },
   {
    "id": "a0W7y00000KAajREAT",
@@ -2869,7 +3421,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-01T02:33:24.000+0000"
+   "lastModified": "2026-12-01T21:20:36.000+0000"
   },
   {
    "id": "a0W7y00000JRv5hEAD",
@@ -4909,7 +5461,7 @@
      ]
     }
    ],
-   "lastModified": "2026-11-30T20:21:32.000+0000"
+   "lastModified": "2026-11-30T20:30:30.000+0000"
   },
   {
    "id": "a0W7y00000GpWXhEAN",
@@ -5413,7 +5965,7 @@
      "sqftMin": 616,
      "sqftMax": 620,
      "count": 2,
-     "available": 1,
+     "available": 0,
      "maxIncome": [
       40620,
       46440,
@@ -5491,7 +6043,7 @@
      "sqftMin": 1117,
      "sqftMax": 1117,
      "count": 2,
-     "available": 1,
+     "available": 0,
      "maxIncome": [
       40620,
       46440,
@@ -5772,7 +6324,7 @@
      ]
     }
    ],
-   "lastModified": "2026-11-28T21:59:41.000+0000"
+   "lastModified": "2026-12-02T01:05:48.000+0000"
   },
   {
    "id": "a0W7y00000GQIT7EAP",
@@ -6696,7 +7248,7 @@
      ]
     }
    ],
-   "lastModified": "2026-11-19T08:02:04.000+0000"
+   "lastModified": "2026-11-30T17:54:44.000+0000"
   },
   {
    "id": "a0W7y00000GN9pNEAT",
@@ -6967,7 +7519,7 @@
      "sqftMin": 561,
      "sqftMax": 648,
      "count": 66,
-     "available": 1,
+     "available": 0,
      "maxIncome": [
       60000,
       68600,
@@ -7014,7 +7566,7 @@
      ]
     }
    ],
-   "lastModified": "2026-11-16T23:50:43.000+0000"
+   "lastModified": "2026-11-30T18:40:08.000+0000"
   },
   {
    "id": "a0W7y00000G2JIHEA3",
@@ -7555,7 +8107,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-01T01:29:06.000+0000"
+   "lastModified": "2026-12-01T21:42:44.000+0000"
   },
   {
    "id": "a0W7y00000Fc04oEAB",
@@ -8431,7 +8983,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-01T05:09:17.000+0000"
+   "lastModified": "2026-12-01T07:40:19.000+0000"
   },
   {
    "id": "a0W7y000007fyNZEAY",
