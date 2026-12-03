@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:30:56.504Z",
+ "updated": "2026-12-03T02:17:42.994Z",
  "source": "https://housing.sfgov.org/listings/for-sale",
  "count": 54,
  "listings": [
@@ -112,7 +112,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-11-29T02:42:39.000+0000"
+   "lastModified": "2026-12-01T23:54:12.000+0000"
   },
   {
    "id": "a0W7y00000L5D3lEAF",
@@ -768,7 +768,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-11-17T19:00:52.000+0000"
+   "lastModified": "2026-12-02T19:13:26.000+0000"
   },
   {
    "id": "a0W7y00000Kd9vxEAB",
@@ -879,7 +879,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-11-12T17:32:07.000+0000"
+   "lastModified": "2026-12-02T18:35:13.000+0000"
   },
   {
    "id": "a0W7y00000KWyVOEA1",
@@ -1332,117 +1332,6 @@
    "lastModified": "2026-11-19T21:40:57.000+0000"
   },
   {
-   "id": "a0W7y00000J77t3EAB",
-   "name": "140 South Van Ness Ave Unit 437",
-   "building": "140 South Van Ness / 1655 Mission",
-   "address": "140 South Van Ness Ave",
-   "zip": "94103",
-   "neighborhood": "Mission",
-   "yearBuilt": 2002,
-   "method": "lottery",
-   "listingType": "Standard Lottery",
-   "tenure": "Resale",
-   "programType": "IH-OWN",
-   "dueDate": "2026-09-24T00:00:00.000+0000",
-   "lotteryDate": "2026-10-02T22:00:00.000+0000",
-   "lotteryResultsDate": "2026-10-09",
-   "unitsAvailable": 1,
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000J77t3EAB-92509fb98f38ece56934289dd4b95934.jpg",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000J77t3EAB",
-   "mlsUrl": "https://sfarnet.rapmls.com/Handlers/Workspace/EmailHandler.ashx?hidMLS=SFAR&action=read&memberNumber=1033097&packageId=492734&emailAddress=rob.belli@compass.com",
-   "parking": "No parking space. Leased parking is available.",
-   "buildingParkingCost": null,
-   "appliances": "Refrigerator, range, washer and dryer, microwave",
-   "amenities": "Gym, courtyard, BBQ area",
-   "petPolicy": "There shall be no more than (a) two dogs; (b) two cats; or (c) one dog and one cat maintained by the occupants of any one Condominium owner in excess of forty (40) pounds unless otherwise authorized in writing by the Board. Please see section 7.4 page 33 in the CC&R's for the complete Pet Policy",
-   "notes": "Applicants applying for this BMR unit are eligible for one or more of the following one-time waivers*:\n\nTemporary qualifying AMI of 120%, as shown on the listing reflects the one-time 20% increase.\nCan have income from assets excluded from total household income.\nCan complete the homebuyer education after applying.\nCan make a down payment more than 50% of the sales price.\n\n*Temporary adjustments to the eligibility requirements will expire on 06/30/2027 unless further extended by MOHCD. For details on the temporary adjustments, view the June 15, 2026 program announcement.",
-   "waivers": {
-    "raisedAmi": true,
-    "assetsExcluded": true,
-    "educationAfterApplying": true,
-    "largeDownPayment": true,
-    "expires": "06/30/2027"
-   },
-   "agent": {
-    "name": "Robert Belli",
-    "title": "Seller's Real Estate Agent",
-    "phone": "(415) 317-8540",
-    "email": "rob.belli@compass.com"
-   },
-   "openHouses": [
-    {
-     "date": "2026-09-16",
-     "start": "5:00 PM",
-     "end": "7:00 PM",
-     "note": ""
-    },
-    {
-     "date": "2026-09-13",
-     "start": "2:00 PM",
-     "end": "4:00 PM",
-     "note": ""
-    },
-    {
-     "date": "2026-09-10",
-     "start": "5:00 PM",
-     "end": "7:00 PM",
-     "note": ""
-    }
-   ],
-   "prefs": [
-    {
-     "name": "Veteran with Certificate of Preference",
-     "description": "For households in which at least one member is a veteran and at least one member holds a Certificate of Preference from the former San Francisco Redevelopment Agency. COP holders were displaced by Agency action generally during the 1960s and 1970s. Descendants of someone who was displaced are not eligible to receive COP priority for this listing.",
-     "url": "http://sfmohcd.org/certificate-preference"
-    },
-    {
-     "name": "Certificate of Preference (COP)",
-     "description": "For households in which at least one member holds a Certificate of Preference from the former San Francisco Redevelopment Agency. COP holders were displaced by Agency action generally during the 1960s and 1970s. Descendants of someone who was displaced are not eligible to receive COP priority for this listing.",
-     "url": "http://sfmohcd.org/certificate-preference"
-    },
-    {
-     "name": "Veteran with Displaced Tenant Housing Preference",
-     "description": "For households in which at least one member is a veteran and at least one member holds a Displaced Tenant Housing Preference Certificate. DTHP Certificate holders are tenants who were evicted through either an Ellis Act Eviction or an Owner Move In Eviction, have been displaced by a fire, or who will experience an unaffordable rent increase due to affordability restrictions expiring. Once all units reserved for this preference are filled, remaining DTHP holders will receive Live/Work preference, regardless of their current residence or work location.",
-     "url": "http://sfmohcd.org/displaced-tenant-housing-preference"
-    },
-    {
-     "name": "Displaced Tenant Housing Preference (DTHP)",
-     "description": "For households in which at least one member holds a Displaced Tenant Housing Preference Certificate. DTHP Certificate holders are tenants who were evicted through either an Ellis Act Eviction or an Owner Move In Eviction, have been displaced by a fire, or who will experience an unaffordable rent increase due to affordability restrictions expiring. Once all units reserved for this preference are filled, remaining DTHP holders will receive Live/Work preference, regardless of their current residence or work location.",
-     "url": "http://sfmohcd.org/displaced-tenant-housing-preference"
-    },
-    {
-     "name": "Veteran with Live or Work in San Francisco Preference",
-     "description": "For households in which at least one member is a veteran and at least one member lives or works in San Francisco. Requires submission of proof. Please note in order to claim Work Preference, the applicant currently work in San Francisco at least 75% of their working hours.",
-     "url": "http://sfmohcd.org/housing-preference-programs"
-    },
-    {
-     "name": "Live or Work in San Francisco Preference",
-     "description": "For households in which at least one member lives or works in San Francisco.  Requires submission of proof.  Please note in order to claim Work Preference, the applicant currently work in San Francisco at least 75% of their working hours.",
-     "url": "http://sfmohcd.org/housing-preference-programs"
-    }
-   ],
-   "units": [
-    {
-     "type": "Studio",
-     "number": "437",
-     "floor": "4",
-     "baths": 1,
-     "sqft": 575,
-     "price": 309000,
-     "priceWithParking": null,
-     "hoa": 668,
-     "hoaWithParking": null,
-     "maxAmi": 120,
-     "minOccupancy": 1,
-     "maxOccupancy": null,
-     "status": "Available",
-     "availability": 1,
-     "reserved": false
-    }
-   ],
-   "lastModified": "2026-12-01T17:46:31.000+0000"
-  },
-  {
    "id": "a0W7y00000J5ClZEAV",
    "name": "1740 Bancroft Avenue Unit 4507",
    "building": "Armstrong Townhomes",
@@ -1856,6 +1745,67 @@
     }
    ],
    "lastModified": "2026-11-06T21:32:34.000+0000"
+  },
+  {
+   "id": "a0W7y00000Lcd13EAB",
+   "name": "140 South Van Ness Ave Unit 437",
+   "building": "140 South Van Ness / 1655 Mission",
+   "address": "140 South Van Ness Ave",
+   "zip": "94103",
+   "neighborhood": "Mission",
+   "yearBuilt": 2002,
+   "method": "fcfs",
+   "listingType": "First Come, First Served",
+   "tenure": "Resale",
+   "programType": "IH-OWN",
+   "dueDate": null,
+   "lotteryDate": null,
+   "lotteryResultsDate": null,
+   "unitsAvailable": 1,
+   "image": null,
+   "url": "https://housing.sfgov.org/listings/a0W7y00000Lcd13EAB",
+   "mlsUrl": "https://sfarnet.rapmls.com/Handlers/Workspace/EmailHandler.ashx?hidMLS=SFAR&action=read&memberNumber=1033097&packageId=492734&emailAddress=rob.belli@compass.com",
+   "parking": "No parking space. Leased parking is available.",
+   "buildingParkingCost": null,
+   "appliances": "Refrigerator, range, washer and dryer, microwave",
+   "amenities": "Gym, courtyard, BBQ area",
+   "petPolicy": "There shall be no more than (a) two dogs; (b) two cats; or (c) one dog and one cat maintained by the occupants of any one Condominium owner in excess of forty (40) pounds unless otherwise authorized in writing by the Board. Please see section 7.4 page 33 in the CC&R's for the complete Pet Policy",
+   "notes": "Applicants applying for this BMR unit are eligible for one or more of the following one-time waivers*:\n\nTemporary qualifying AMI of 120%, as shown on the listing reflects the one-time 20% increase.\nCan have income from assets excluded from total household income.\nCan complete the homebuyer education after applying.\nCan make a down payment more than 50% of the sales price.\n\n*Temporary adjustments to the eligibility requirements will expire on 06/30/2027 unless further extended by MOHCD. For details on the temporary adjustments, view the June 15, 2026 program announcement.",
+   "waivers": {
+    "raisedAmi": true,
+    "assetsExcluded": true,
+    "educationAfterApplying": true,
+    "largeDownPayment": true,
+    "expires": "06/30/2027"
+   },
+   "agent": {
+    "name": "Robert Belli",
+    "title": "Seller's Real Estate Agent",
+    "phone": "(415) 317-8540",
+    "email": "rob.belli@compass.com"
+   },
+   "openHouses": [],
+   "prefs": [],
+   "units": [
+    {
+     "type": "Studio",
+     "number": "437",
+     "floor": "4",
+     "baths": 1,
+     "sqft": 575,
+     "price": 309000,
+     "priceWithParking": null,
+     "hoa": 668,
+     "hoaWithParking": null,
+     "maxAmi": 120,
+     "minOccupancy": 1,
+     "maxOccupancy": null,
+     "status": "Available",
+     "availability": 1,
+     "reserved": false
+    }
+   ],
+   "lastModified": "2026-12-02T16:32:03.000+0000"
   },
   {
    "id": "a0W7y00000LTRlVEAX",
@@ -2449,7 +2399,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-11-30T20:01:00.000+0000"
+   "lastModified": "2026-12-01T16:42:43.000+0000"
   },
   {
    "id": "a0W7y00000J8LabEAF",
@@ -3401,7 +3351,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-11-24T19:42:38.000+0000"
+   "lastModified": "2026-12-01T23:19:43.000+0000"
   },
   {
    "id": "a0W7y00000G3iMfEAJ",
@@ -4183,7 +4133,7 @@
      "reserved": true
     }
    ],
-   "lastModified": "2026-11-30T18:34:47.000+0000"
+   "lastModified": "2026-12-02T21:37:03.000+0000"
   },
   {
    "id": "a0W7y000002IYDNEA4",
@@ -4505,7 +4455,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-11-30T19:38:06.000+0000"
+   "lastModified": "2026-12-01T18:55:55.000+0000"
   }
  ],
  "citySecond": {
