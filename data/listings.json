@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T04:17:28.790Z",
+ "updated": "2026-12-04T22:30:20.737Z",
  "source": "https://housing.sfgov.org/listings/for-sale",
- "count": 54,
+ "count": 53,
  "listings": [
   {
    "id": "a0W7y00000LDjZZEA1",
@@ -2784,7 +2784,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-11-25T19:56:54.000+0000"
+   "lastModified": "2026-12-04T19:03:47.000+0000"
   },
   {
    "id": "a0W7y00000HIIzBEAX",
@@ -2907,74 +2907,6 @@
     }
    ],
    "lastModified": "2026-11-01T19:03:16.000+0000"
-  },
-  {
-   "id": "a0W7y00000GTtKrEAL",
-   "name": "370 Monterey Blvd Unit 313",
-   "building": "370 Monterey Blvd.",
-   "address": "370 Monterey Blvd",
-   "zip": "94131",
-   "neighborhood": "West of Twin Peaks",
-   "yearBuilt": 1978,
-   "method": "fcfs",
-   "listingType": "First Come, First Served",
-   "tenure": "Resale",
-   "programType": "CC-OWN",
-   "dueDate": null,
-   "lotteryDate": null,
-   "lotteryResultsDate": null,
-   "unitsAvailable": 1,
-   "image": null,
-   "url": "https://housing.sfgov.org/listings/a0W7y00000GTtKrEAL",
-   "mlsUrl": "https://sfarnet.rapmls.com/Reports/ReportViewer.aspx?hidMLS=SFAR&emailReportRid=104666892&hidEntryPoint=ME",
-   "parking": "One (1) Parking Space",
-   "buildingParkingCost": null,
-   "appliances": "Dishwasher, Disposal, Microwave, Electric Range, Refrigerator",
-   "amenities": "None",
-   "petPolicy": "Number limit of two cats or birds, one dog.  Please see section 3.10, page 11 of the CC&Rs",
-   "notes": "Applicants applying for this BMR unit are eligible for one or more of the following one-time waivers*:\n\nTemporary qualifying AMI of 140%, as shown on the listing reflects the one-time 20% increase.\nCan have income from assets excluded from total household income.\nCan complete the homebuyer education after applying.\nCan make a down payment more than 50% of the sales price.\n\n*Temporary adjustments to the eligibility requirements will expire on 06/30/2027 unless further extended by MOHCD. For details on the temporary adjustments, view the June 15, 2026 program announcement.",
-   "waivers": {
-    "raisedAmi": true,
-    "assetsExcluded": true,
-    "educationAfterApplying": true,
-    "largeDownPayment": true,
-    "expires": "06/30/2027"
-   },
-   "agent": {
-    "name": "Kevin Cole Cormack",
-    "title": "Seller's Real Estate Agent",
-    "phone": "(415) 690-3346",
-    "email": "kc.cormack@icloud.com"
-   },
-   "openHouses": [
-    {
-     "date": "2026-04-12",
-     "start": "1:00 PM",
-     "end": "3:00 PM",
-     "note": ""
-    }
-   ],
-   "prefs": [],
-   "units": [
-    {
-     "type": "1 BR",
-     "number": "313",
-     "floor": "3",
-     "baths": 1,
-     "sqft": 807,
-     "price": 407000,
-     "priceWithParking": 407000,
-     "hoa": 745,
-     "hoaWithParking": 745,
-     "maxAmi": 140,
-     "minOccupancy": 1,
-     "maxOccupancy": null,
-     "status": "Available",
-     "availability": 1,
-     "reserved": false
-    }
-   ],
-   "lastModified": "2026-12-01T18:02:14.000+0000"
   },
   {
    "id": "a0W7y00000GRF3NEAX",
