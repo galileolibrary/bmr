@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:17:42.994Z",
+ "updated": "2026-12-04T04:17:28.790Z",
  "source": "https://housing.sfgov.org/listings/for-sale",
  "count": 54,
  "listings": [
@@ -1427,12 +1427,12 @@
      "number": "4507",
      "floor": "4",
      "baths": 1.5,
-     "sqft": 1127,
+     "sqft": 1125,
      "price": 500000,
      "priceWithParking": null,
      "hoa": 572,
      "hoaWithParking": null,
-     "maxAmi": 130,
+     "maxAmi": 110,
      "minOccupancy": 2,
      "maxOccupancy": null,
      "status": "Available",
@@ -1764,7 +1764,7 @@
    "unitsAvailable": 1,
    "image": null,
    "url": "https://housing.sfgov.org/listings/a0W7y00000Lcd13EAB",
-   "mlsUrl": "https://sfarnet.rapmls.com/Handlers/Workspace/EmailHandler.ashx?hidMLS=SFAR&action=read&memberNumber=1033097&packageId=492734&emailAddress=rob.belli@compass.com",
+   "mlsUrl": "https://sfarnet.rapmls.com/Handlers/Workspace/EmailHandler.ashx?hidMLS=SFAR&action=read&memberNumber=1033097&packageId=564890&emailAddress=rob.belli@compass.com",
    "parking": "No parking space. Leased parking is available.",
    "buildingParkingCost": null,
    "appliances": "Refrigerator, range, washer and dryer, microwave",
@@ -1805,7 +1805,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-02T16:32:03.000+0000"
+   "lastModified": "2026-12-03T12:00:15.000+0000"
   },
   {
    "id": "a0W7y00000LTRlVEAX",
@@ -2399,7 +2399,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-01T16:42:43.000+0000"
+   "lastModified": "2026-12-03T22:07:13.000+0000"
   },
   {
    "id": "a0W7y00000J8LabEAF",
@@ -4133,7 +4133,7 @@
      "reserved": true
     }
    ],
-   "lastModified": "2026-12-02T21:37:03.000+0000"
+   "lastModified": "2026-12-03T19:05:38.000+0000"
   },
   {
    "id": "a0W7y000002IYDNEA4",
