@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:53:11.511Z",
+ "updated": "2026-12-07T00:14:14.531Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -43,7 +43,7 @@
    "depositMax": 2453,
    "parking": "Cielo contains 14 parking spaces reserved for DAHLIA units that will be available for free to residents. Spaces are limited to one per household, and parking is offered to households in lottery rank order. Assignments will be reassigned by lottery annually after the first year to allow all residents an opportunity to have an assigned parking space for a year at a time. Cielo also has one bike room with space for 92 resident bikes.",
    "criteriaUrl": "https://media.api.sf.gov/documents/Cielo_Resident_Selection_Criteria_final_.pdf",
-   "lastModified": "2026-12-06T17:18:28.000+0000",
+   "lastModified": "2026-12-06T23:39:48.000+0000",
    "units": [
     {
      "type": "1 BR",
@@ -1767,7 +1767,7 @@
    "depositMax": 838,
    "parking": "No Parking",
    "criteriaUrl": "https://media.api.sf.gov/documents/3300_Mission_-_RSC_9.14.26_.pdf",
-   "lastModified": "2026-12-04T22:48:05.000+0000",
+   "lastModified": "2026-12-06T04:58:01.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4646,7 +4646,7 @@
    "depositMax": 4475,
    "parking": "No Parking On Site",
    "criteriaUrl": "https://media.api.sf.gov/documents/RQA_-_Affordable_-_San_Francisco_FINAL_2026-01-27.pdf",
-   "lastModified": "2026-12-04T23:39:53.000+0000",
+   "lastModified": "2026-12-06T22:40:19.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6429,7 +6429,7 @@
    "depositMax": 3050,
    "parking": "Parking is $240 per space per month. Limited to one parking space per household. Parking is offered to households in lottery rank order.",
    "criteriaUrl": "https://api.sf.gov/documents/41461/Resident_Selection_Criteria_-_Bayside_Village_MOH-FINAL_2025-06-10.pdf",
-   "lastModified": "2026-12-05T21:38:35.000+0000",
+   "lastModified": "2026-12-05T21:47:15.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6690,7 +6690,7 @@
    "depositMax": 2452,
    "parking": "8 BMR parking spaces offered in lottery preference rank order.  $375 a month.",
    "criteriaUrl": "https://www.sf.gov/sites/default/files/2024-06/Isle%20House_RQA%206.4.24.pdf",
-   "lastModified": "2026-12-04T17:35:41.000+0000",
+   "lastModified": "2026-12-06T15:45:07.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6798,7 +6798,7 @@
    "depositMax": null,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/71060/Mosaica_Senior_-_RSC_AFHMP.pdf",
-   "lastModified": "2026-12-06T14:05:59.000+0000",
+   "lastModified": "2026-12-06T21:09:22.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6868,7 +6868,7 @@
    "depositMax": 2698,
    "parking": "No parking onsite",
    "criteriaUrl": "https://media.api.sf.gov/documents/1515_South_Van_Ness_-_Resident_Selection_Criteria_11.25.26_final.pdf",
-   "lastModified": "2026-12-06T17:50:45.000+0000",
+   "lastModified": "2026-12-07T00:10:44.000+0000",
    "units": [
     {
      "type": "Studio",
