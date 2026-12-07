@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:21:43.534Z",
+ "updated": "2026-12-07T22:52:32.217Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -43,7 +43,7 @@
    "depositMax": 2453,
    "parking": "Cielo contains 14 parking spaces reserved for DAHLIA units that will be available for free to residents. Spaces are limited to one per household, and parking is offered to households in lottery rank order. Assignments will be reassigned by lottery annually after the first year to allow all residents an opportunity to have an assigned parking space for a year at a time. Cielo also has one bike room with space for 92 resident bikes.",
    "criteriaUrl": "https://media.api.sf.gov/documents/Cielo_Resident_Selection_Criteria_final_.pdf",
-   "lastModified": "2026-12-07T08:03:47.000+0000",
+   "lastModified": "2026-12-07T22:51:21.000+0000",
    "units": [
     {
      "type": "1 BR",
@@ -427,7 +427,7 @@
    "yearBuilt": 2027,
    "method": "lottery",
    "listingType": "Standard Lottery",
-   "listingStatus": "Active",
+   "listingStatus": "Lease Up",
    "tenure": "New rental",
    "programType": "MF-RENTAL",
    "dueDate": "2026-11-20T01:00:00.000+0000",
@@ -465,7 +465,7 @@
    "depositMax": 1000,
    "parking": "There is no onsite vehicle parking available. Secure bike parking is offered to residents.",
    "criteriaUrl": "https://media.api.sf.gov/documents/160_Freelon_-_Resident_Selection_Plan_2026-10-20_final_.pdf",
-   "lastModified": "2026-12-04T20:06:09.000+0000",
+   "lastModified": "2026-12-07T15:34:40.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -728,7 +728,7 @@
    "depositMax": 4053,
    "parking": "One BMR Space available.  Parking will be offered to tenants in lottery rank order. Total 33 BMR parking spaces. \r\n\r\n$100 per month for 65% AMI units, $175 per month for 90% AMI units, and 130% AMI units.",
    "criteriaUrl": "https://api.sf.gov/documents/65145/1830_Alemany_Mission_RSC_FINAL_2026-10-29.pdf",
-   "lastModified": "2026-12-05T10:43:14.000+0000",
+   "lastModified": "2026-12-07T15:41:31.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -1475,7 +1475,7 @@
    "depositMax": 1000,
    "parking": "No parking available to residents",
    "criteriaUrl": "https://media.api.sf.gov/documents/850_Turk_Street_Resident_Selection_Criteria_9.10.26_final.pdf",
-   "lastModified": "2026-11-23T18:24:00.000+0000",
+   "lastModified": "2026-12-07T22:46:23.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -1767,7 +1767,7 @@
    "depositMax": 838,
    "parking": "No Parking",
    "criteriaUrl": "https://media.api.sf.gov/documents/3300_Mission_-_RSC_9.14.26_.pdf",
-   "lastModified": "2026-12-06T04:58:01.000+0000",
+   "lastModified": "2026-12-07T21:07:11.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4296,7 +4296,7 @@
    "depositMax": 2390,
    "parking": "No parking",
    "criteriaUrl": "https://media.api.sf.gov/documents/Lark_Landing_-_Resident_Selection_Criteria_2.3.26.pdf",
-   "lastModified": "2026-12-04T20:30:21.000+0000",
+   "lastModified": "2026-12-07T22:49:11.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4495,7 +4495,7 @@
    "depositMax": 4475,
    "parking": "No Parking Onsite",
    "criteriaUrl": "https://api.sf.gov/documents/49959/RQA_-_Affordable_-_San_Francisco_FINAL_2026-01-27_ls7VpdN.pdf",
-   "lastModified": "2026-12-04T21:57:59.000+0000",
+   "lastModified": "2026-12-07T17:24:36.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4971,7 +4971,7 @@
    "depositMax": 3466,
    "parking": "One parking space available for monthly rent $350.",
    "criteriaUrl": "https://api.sf.gov/documents/48739/300_Ocean_Ave._RSC_FINAL_2025-12-18.pdf",
-   "lastModified": "2026-12-06T07:39:15.000+0000",
+   "lastModified": "2026-12-07T21:09:47.000+0000",
    "units": [
     {
      "type": "1 BR",
@@ -5541,7 +5541,7 @@
    "depositMax": 3754,
    "parking": "BMR parking spaces available. BMR parking cost: \r\n•\t60% AMI units: $100 per month \r\n•\t80% AMI units: $175 per month \r\n•\t100-120% AMI units: $250 per month",
    "criteriaUrl": "https://api.sf.gov/documents/45963/Statement_of_Rental_Policy_-_388_Beale_Affordable_FINAL_2025-10-07.pdf",
-   "lastModified": "2026-12-04T21:05:02.000+0000",
+   "lastModified": "2026-12-07T20:37:42.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6429,7 +6429,7 @@
    "depositMax": 3050,
    "parking": "Parking is $240 per space per month. Limited to one parking space per household. Parking is offered to households in lottery rank order.",
    "criteriaUrl": "https://api.sf.gov/documents/41461/Resident_Selection_Criteria_-_Bayside_Village_MOH-FINAL_2025-06-10.pdf",
-   "lastModified": "2026-12-05T21:47:15.000+0000",
+   "lastModified": "2026-12-07T16:55:05.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6798,7 +6798,7 @@
    "depositMax": null,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/71060/Mosaica_Senior_-_RSC_AFHMP.pdf",
-   "lastModified": "2026-12-07T06:13:03.000+0000",
+   "lastModified": "2026-12-07T18:47:06.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6868,7 +6868,7 @@
    "depositMax": 2698,
    "parking": "No parking onsite",
    "criteriaUrl": "https://media.api.sf.gov/documents/1515_South_Van_Ness_-_Resident_Selection_Criteria_11.25.26_final.pdf",
-   "lastModified": "2026-12-07T08:02:10.000+0000",
+   "lastModified": "2026-12-07T22:51:26.000+0000",
    "units": [
     {
      "type": "Studio",

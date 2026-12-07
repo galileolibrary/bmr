@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:21:43.534Z",
+ "updated": "2026-12-07T22:52:32.217Z",
  "source": "https://housing.sfgov.org/listings/for-rent",
  "count": 59,
  "listings": [
@@ -101,7 +101,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-07T06:13:03.000+0000"
+   "lastModified": "2026-12-07T18:47:06.000+0000"
   },
   {
    "id": "a0W7y00000LWcPREA1",
@@ -553,7 +553,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-07T08:02:10.000+0000"
+   "lastModified": "2026-12-07T22:51:26.000+0000"
   },
   {
    "id": "a0W7y00000L5DdFEAV",
@@ -823,7 +823,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-07T08:03:47.000+0000"
+   "lastModified": "2026-12-07T22:51:21.000+0000"
   },
   {
    "id": "a0W7y00000JaZE1EAN",
@@ -1325,7 +1325,7 @@
    "yearBuilt": 2027,
    "method": "lottery",
    "listingType": "Standard Lottery",
-   "listingStatus": "Active",
+   "listingStatus": "Lease Up",
    "tenure": "New rental",
    "programType": "MF-RENTAL",
    "dueDate": "2026-11-20T01:00:00.000+0000",
@@ -1825,7 +1825,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-04T20:06:09.000+0000"
+   "lastModified": "2026-12-07T15:34:40.000+0000"
   },
   {
    "id": "a0W7y00000JXbPFEA1",
@@ -2224,7 +2224,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-05T10:43:14.000+0000"
+   "lastModified": "2026-12-07T15:41:31.000+0000"
   },
   {
    "id": "a0W7y00000L0DM9EAN",
@@ -3241,7 +3241,7 @@
      ]
     }
    ],
-   "lastModified": "2026-11-23T18:24:00.000+0000"
+   "lastModified": "2026-12-07T22:46:23.000+0000"
   },
   {
    "id": "a0W7y00000IqYJNEA3",
@@ -3421,7 +3421,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-06T04:58:01.000+0000"
+   "lastModified": "2026-12-07T21:07:11.000+0000"
   },
   {
    "id": "a0W7y00000JRv5hEAD",
@@ -8107,7 +8107,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-04T20:30:21.000+0000"
+   "lastModified": "2026-12-07T22:49:11.000+0000"
   },
   {
    "id": "a0W7y00000Fc04oEAB",
@@ -8386,7 +8386,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-04T21:57:59.000+0000"
+   "lastModified": "2026-12-07T17:24:36.000+0000"
   },
   {
    "id": "a0W7y00000FeWWnEAN",
@@ -9202,7 +9202,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-06T07:39:15.000+0000"
+   "lastModified": "2026-12-07T21:09:47.000+0000"
   },
   {
    "id": "a0W7y00000ElWZ3EAN",
@@ -10539,7 +10539,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-04T21:05:02.000+0000"
+   "lastModified": "2026-12-07T20:37:42.000+0000"
   },
   {
    "id": "a0W7y000008EtsrEAC",
@@ -11876,7 +11876,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-05T21:47:15.000+0000"
+   "lastModified": "2026-12-07T16:55:05.000+0000"
   },
   {
    "id": "a0W7y000004ZuxtEAC",
