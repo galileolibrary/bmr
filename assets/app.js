@@ -12,6 +12,7 @@ const state = {
   filters: { q: '', show: 'open', method: 'any', beds: 'any', maxPrice: '', hood: 'any', sort: 'deadline', fitOnly: false },
   cost: { price: '', hoa: '', down: '', rate: String(DEFAULT_RATE) },
   rent: { voucher: false },
+  faq: { q: '', topic: 'all' },
   rentFilters: { show: 'open', method: 'any', beds: 'any', maxRent: '', hood: 'any', eduOnly: false, fitOnly: false },
   dalp: { price: '', cash: '', hoa: '', debts: '', rate: String(DEFAULT_RATE), years: '7', growth: '3' },
   counted: {},
@@ -1432,10 +1433,267 @@ function rentalBody(l, fit) {
     <div class="l-links"><a class="button" href="${esc(l.url)}">${rentalOpen(l) ? 'Apply on DAHLIA' : 'See the listing on DAHLIA'}</a>${l.criteriaUrl ? `<a class="button quiet" href="${esc(l.criteriaUrl)}">Resident selection criteria</a>` : ''}</div>`;
 }
 
+/* ---------- FAQ ---------- */
+// Each answer leads with the short answer, then details, then the official
+// source and the date it was last checked. Keep answers to what a source says;
+// when a source is silent, say so and point to who can answer.
+const FAQ_TOPICS = [
+  ['buying', 'Applying to buy'],
+  ['owning', 'After you buy'],
+  ['renting', 'Renting'],
+  ['loans', 'Down payment loans'],
+];
+const MANUAL_2024 = ['BMR Monitoring and Procedures Manual, 2024 (PDF)', 'https://sfplanning.org/sites/default/files/documents/legis/inclusionary-affordable-requirements/Inclusionary_Affordable_Housing_Monitoring_and_Procedures_Manual_7.25.24.pdf'];
+const DALP_MANUAL = ['DALP Manual, September 2025 (PDF)', 'https://www.sf.gov/documents/36972/DALP_Manual_September_2025.pdf'];
+const BMR_RULES = ['BMR ownership program rules', 'https://www.sf.gov/reports/august-2024/below-market-rate-bmr-ownership-programs'];
+const TITLE_POLICY = ['MOHCD title change policy (PDF)', 'https://sfmohcd.org/sites/default/files/Documents/MOH/BMR%20Ownership/Title%20change%20policy_10-2021_FINAL.pdf'];
+const SCV_CRITERIA = ['Shirley Chisholm Village resident selection criteria, January 2026 (PDF)', 'https://media.api.sf.gov/documents/Shirley_Chisholm_Village_-_Resident_Selection_Criteria_January_2026.pdf'];
+const FAQ = [
+  /* ---- Applying to buy ---- */
+  {
+    id: 'engaged-when-applying', topic: 'buying',
+    q: 'I’m engaged or living with a partner. Does their income count when I apply?',
+    short: 'Yes. A fiancé, spouse, domestic partner, or anyone who shares finances with you counts as part of your household, so their income counts too.',
+    body: `<p>MOHCD counts your household as everyone who will live in the home, plus anyone you share finances with. Spouses and domestic partners must be on the title and the mortgage.</p>
+      <p>This matters for the income limit: a partner’s income can push a household over a listing’s cap, but a bigger household also has a higher cap. Try both versions in the <a href="#/check">eligibility checker</a>.</p>`,
+    sources: [MANUAL_2024.concat('Section II.B, page 6'), ['MOHCD BMR manual announcement (PDF)', 'https://www.sf.gov/sites/default/files/2022-10/BMR%20Manual%20and%20HO%20Programs%20Announcement%2010.23.2018.pdf']],
+    checked: '2026-12-07',
+  },
+  {
+    id: 'gift-down-payment', topic: 'buying',
+    q: 'Can my parents give me the down payment?',
+    short: 'Yes. A relative can give you money for the down payment, closing costs, or required savings, and the whole 1% minimum you put in can be a gift.',
+    body: `<ul>
+        <li>The giver has to be related to you by blood, adoption, or legal guardianship, and can’t be part of your household.</li>
+        <li>BMR buyers must put in at least 1% of the price. All of it, plus closing costs, can come from gifts.</li>
+        <li>Your lender will need a signed gift letter and proof the giver has the money.</li>
+        <li>You also need two months of housing costs in savings after closing.</li>
+      </ul>`,
+    sources: [MANUAL_2024.concat('Sections III.C.2 and IV.B.12, pages 20 and 34–35')],
+    checked: '2026-12-07',
+  },
+  {
+    id: 'own-home-elsewhere', topic: 'buying',
+    q: 'I own a home outside San Francisco. Can I still apply?',
+    short: 'Usually not. No one in your household can have owned any home, anywhere, in the 3 years before you apply.',
+    body: `<p>The rule applies whether the property is in San Francisco or not, whether it earns money, and whether you ever lived there. The manual lists a few exceptions, including:</p>
+      <ul>
+        <li>You co-signed someone else’s loan but were never on the title.</li>
+        <li>You were divorced or legally separated in the last 3 years and the only home you owned went to your ex-spouse in the settlement.</li>
+        <li>You owned a mobile home or RV that wasn’t on a permanent foundation.</li>
+        <li>Some trust situations, and shares in a nonprofit limited-equity co-op.</li>
+      </ul>`,
+    sources: [MANUAL_2024.concat('Section II.C, pages 7–8'), BMR_RULES],
+    checked: '2026-12-07',
+  },
+  {
+    id: 'income-changes', topic: 'buying',
+    q: 'What if my income changes after I apply?',
+    short: 'Tell MOHCD. You have to report any income change until you close, and a new job or a job that ended is one of the few changes you’re allowed to make to an application.',
+    body: `<ul>
+        <li>Once MOHCD verifies your income, that number is good for up to 6 months.</li>
+        <li>MOHCD recalculates it if your household income goes up by more than 10% in that time, or if you haven’t closed within 6 months.</li>
+        <li>Not reporting a change, or misstating income, gets you disqualified.</li>
+        <li>Other changes after you apply are limited to: adding a spouse, partner, or new child; removing someone after a divorce; and fixing errors like a phone number.</li>
+      </ul>`,
+    sources: [MANUAL_2024.concat('Sections III.B.3 and IV.B.5, pages 19 and 30')],
+    checked: '2026-12-07',
+  },
+  {
+    id: 'how-many-listings', topic: 'buying',
+    q: 'How many listings can I apply to?',
+    short: 'As many as you like. The limit is one application per household for each listing: appear on two for the same listing and you’re disqualified from it.',
+    body: `<p>Each lottery is separate, so applying widely improves your chances. DAHLIA saves your information to make repeat applications quicker.</p>`,
+    sources: [['A guide to applying for affordable housing (PDF)', 'https://sfplanning.org/sites/default/files/documents/citywide/housing-affordability/A%20guide%20to%20applying%20for%20affordable%20housing%20in%20San%20Francisco.pdf'], ['MOHCD lottery application form (PDF)', 'https://www.sfmohcd.org/sites/default/files/Documents/MOH/Universal%20Rent%20ShortForm%20PaperApp%20v8%20-%20English.pdf']],
+    checked: '2026-12-07',
+  },
+  /* ---- After you buy ---- */
+  {
+    id: 'married-after-buying', topic: 'owning',
+    q: 'What happens if I’m single when I buy, then get married?',
+    short: 'You can add your spouse or registered domestic partner to the title, but not until 12 months after you buy, and only with MOHCD’s written approval first.',
+    body: `<p>MOHCD only allows title changes in a few situations, and marriage or domestic partnership is one of them. The steps:</p>
+      <ul>
+        <li>Wait at least 12 months from your purchase date.</li>
+        <li>Be up to date with the program, including your annual monitoring form.</li>
+        <li>Send MOHCD a request letter signed by everyone on title, proof that your spouse lives in the home, and your marriage certificate or domestic partnership registration.</li>
+        <li>MOHCD approves the new grant deed and prepares an agreement that moves any City loan documents to both of you. You record both with the Assessor-Recorder.</li>
+      </ul>
+      <p>Your spouse takes on the same rights and responsibilities as you. The policy doesn’t say your spouse has to income-qualify or be a first-time buyer. Confirm with MOHCD before you record anything.</p>`,
+    sources: [TITLE_POLICY, MANUAL_2024.concat('Section IV.D.6, page 42'), ['Apply for a title change', 'https://www.sf.gov/apply-title-change-your-mohcd-supported-home']],
+    checked: '2026-12-07',
+  },
+  {
+    id: 'rent-out', topic: 'owning',
+    q: 'Can I rent out my BMR home, or a room in it?',
+    short: 'Not without MOHCD’s written approval, and short-term rentals like Airbnb are never allowed. MOHCD can approve a temporary rental of up to 12 months in limited cases.',
+    body: `<p>The ban covers the whole home, a room, and even a parking space. MOHCD may allow a temporary rental, at its discretion, if:</p>
+      <ul>
+        <li>your job requires you to relocate temporarily, or</li>
+        <li>your housing costs are more than half your household income (you’d have to keep living there and rent part of it, with a housing counselor’s sign-off).</li>
+      </ul>
+      <p>The tenant must income-qualify, and the rent is capped. If you have a City down payment loan (DALP), renting the home out makes that loan due.</p>`,
+    sources: [MANUAL_2024.concat('Section IV.D.2, pages 40–41'), BMR_RULES, DALP_MANUAL],
+    checked: '2026-12-07',
+  },
+  {
+    id: 'selling', topic: 'owning',
+    q: 'What happens when I sell?',
+    short: 'You sell through MOHCD to another income-eligible buyer, at or below a maximum price MOHCD sets using a formula. You keep any gain up to that price.',
+    body: `<ul>
+        <li>Tell MOHCD in writing at least 30 days before you list the home, and hire a real estate agent who is on the San Francisco MLS.</li>
+        <li>Within 30 days of a complete request, MOHCD sends a pricing letter with your maximum resale price. It’s good for 6 months.</li>
+        <li>That price is a ceiling, not a guarantee: there’s no minimum, and your home may sell for less than you paid if the market is down.</li>
+        <li>Any appreciation is yours, unless you have another City loan that takes a share (DALP does).</li>
+      </ul>`,
+    sources: [MANUAL_2024.concat('Section IV.E, pages 45–51'), BMR_RULES],
+    checked: '2026-12-07',
+  },
+  {
+    id: 'refinance', topic: 'owning',
+    q: 'Can I refinance?',
+    short: 'Yes, starting 12 months after you buy, with MOHCD’s written approval, to get a lower rate, a shorter term, or a lower payment.',
+    body: `<ul>
+        <li>Use a MOHCD-approved lender, be current on your annual monitoring, and pay MOHCD’s fee.</li>
+        <li>You can’t be behind on your mortgage, property taxes, or HOA dues.</li>
+        <li>Taking cash out is only allowed for home improvements, education, medical bills, or a divorce settlement, and needs approval first.</li>
+        <li>The new loan can never be bigger than your original loan.</li>
+      </ul>`,
+    sources: [MANUAL_2024.concat('Section IV.D.7, pages 43–44'), BMR_RULES],
+    checked: '2026-12-07',
+  },
+  {
+    id: 'divorce', topic: 'owning',
+    q: 'What happens if we divorce?',
+    short: 'An owner can come off the title only with proof of the divorce or ended domestic partnership, and only with MOHCD’s written approval first.',
+    body: `<ul>
+        <li>Send MOHCD your request and the final divorce decree or dissolution papers.</li>
+        <li>If you need cash to carry out the settlement, a cash-out refinance for that purpose is one of the few MOHCD allows.</li>
+        <li>For the person leaving: a home given to your ex-spouse in a settlement in the last 3 years doesn’t count against you if you apply for BMR again.</li>
+      </ul>
+      <p>The manual doesn’t say whether the owner who stays has to income-qualify again. Ask MOHCD.</p>`,
+    sources: [MANUAL_2024.concat('Sections IV.D.6–7 and II.C, pages 42–43 and 8'), ['MOHCD title changes', 'https://sfmohcd.org/title-change']],
+    checked: '2026-12-07',
+  },
+  {
+    id: 'inherit', topic: 'owning',
+    q: 'Who can inherit my BMR home?',
+    short: 'Your child or stepchild, or a spouse or domestic partner who isn’t on the deed, can inherit it, but only if they qualify for the BMR program. Otherwise they sell it and keep the proceeds.',
+    body: `<ul>
+        <li>If one owner dies, any other owners on title keep the home. They must tell MOHCD within 60 days.</li>
+        <li>When all owners have died, the heir has 1 year to submit a full BMR application, including loan pre-approval and the homebuyer class.</li>
+        <li>If they qualify, they sign the City’s loan documents within 90 days and take over the home.</li>
+        <li>If they don’t qualify or don’t want it, they sell it through MOHCD’s resale process to an eligible buyer, and the heirs receive the proceeds.</li>
+      </ul>`,
+    sources: [MANUAL_2024.concat('Section IV.D.6(c), page 42'), BMR_RULES],
+    checked: '2026-12-07',
+  },
+  /* ---- Renting ---- */
+  {
+    id: 'rent-income-up', topic: 'renting',
+    q: 'I rent a BMR apartment and my income went up. Do I have to move?',
+    short: 'Usually not. After your first year, your income can rise up to 200% of the area median income. Only if it’s above that at your yearly recertification do you have to move out, within 90 days.',
+    body: `<p>In your first 12 months, your household income can’t be above the level the unit was rented at. You recertify your income every year; failing to send the paperwork can get you disqualified.</p>
+      <p>This is the rule for BMR units in private buildings (the inclusionary program). Other affordable buildings, including Shirley Chisholm Village, follow their own rules, so check your lease.</p>`,
+    sources: [MANUAL_2024.concat('Section V.F.1–3, pages 65–66'), ['SF Planning Code Section 415', 'https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_planning/0-0-0-30134']],
+    checked: '2026-12-07',
+  },
+  {
+    id: 'partner-moves-in', topic: 'renting',
+    q: 'Can my partner move into my BMR apartment?',
+    short: 'Not in your first lease year. After that, you can ask at your yearly recertification, and both the building and MOHCD have to agree in writing.',
+    body: `<ul>
+        <li>The new household has to apply again and meet the program’s current rules, with income at or below the recertification limit.</li>
+        <li>The person moving in may need a credit and background check.</li>
+        <li>In the first year, the only changes allowed are for a death, divorce, or end of a domestic partnership.</li>
+      </ul>
+      <p>This is the rule for BMR units in private buildings. Other affordable buildings follow their own rules.</p>`,
+    sources: [MANUAL_2024.concat('Section V.C.4, pages 62–63')],
+    checked: '2026-12-07',
+  },
+  {
+    id: 'scv-leave-sfusd', topic: 'renting',
+    q: 'What if I leave SFUSD while living at Shirley Chisholm Village?',
+    short: 'If you got your apartment through the SFUSD preference, you’ll have to move out, but you get until your lease ends or 6 months after you leave the district, whichever is later. Retiring from SFUSD doesn’t count as leaving.',
+    body: `<ul>
+        <li>You must be a current SFUSD employee when you apply, move in, and at each yearly recertification.</li>
+        <li>Someone who retires from SFUSD (with a formal retirement approved by the district) after moving in keeps their eligibility.</li>
+        <li>Staying past the deadline counts as a serious lease violation and is grounds for eviction.</li>
+        <li>The same move-out timeline applies if the SFUSD employee in the household stops living there permanently, for any reason.</li>
+        <li>If you got your unit through the general lottery and not the SFUSD preference, this rule doesn’t apply to you.</li>
+      </ul>`,
+    sources: [SCV_CRITERIA.concat('Section VI.C.2: Village 1 pages 11–12, Village 2 pages 13–14')],
+    checked: '2026-12-07',
+  },
+  /* ---- Down payment loans ---- */
+  {
+    id: 'tnd-leave-sfusd', topic: 'loans',
+    q: 'What if I leave SFUSD while I have a Teacher Next Door loan?',
+    short: 'The loan becomes due. If you leave in the first 5 years, you repay the full amount. After that, 20% of it is forgiven each year, so less is due, and nothing after 10 years.',
+    body: `<ul>
+        <li>Teacher Next Door loans last 10 years, charge no interest, and take no share of your home’s value. You have to stay an SFUSD educator the whole time.</li>
+        <li>The loan is also due if you sell, rent out, or transfer the home.</li>
+        <li>Exception: if your job ends because of long-term disability, your position being eliminated, or a layoff, and you keep living in the home, you can repay what’s left in monthly payments over up to 5 years instead of all at once.</li>
+      </ul>`,
+    sources: [DALP_MANUAL.concat('Appendix: Teacher Next Door, pages 71–73')],
+    checked: '2026-12-07',
+  },
+  {
+    id: 'loses-value', topic: 'loans',
+    q: 'What if my home loses value? Do I still owe the City’s share?',
+    short: 'For a DALP loan, if the home’s value hasn’t gone up, you repay only what you borrowed, with no appreciation share.',
+    body: `<p>The City measures value at repayment as the higher of your sale price or an appraisal, so selling cheaply doesn’t lower what you owe if the appraisal is higher.</p>
+      <p>For BMR homes generally, the resale price isn’t guaranteed to beat what you paid, and there’s no minimum resale price.</p>`,
+    sources: [DALP_MANUAL.concat('Section 4-3, pages 38–39'), MANUAL_2024.concat('Section IV.E.2, page 46')],
+    checked: '2026-12-07',
+  },
+];
+
+function viewFaq(params) {
+  const q = (state.faq.q || '').trim().toLowerCase();
+  const topic = state.faq.topic;
+  const openId = params.get('open');
+  const list = FAQ.filter((f) => (topic === 'all' || f.topic === topic)
+    && (!q || `${f.q} ${f.short} ${f.body}`.toLowerCase().includes(q)));
+  const chip = (id, label) => `<label><input type="radio" name="faq-topic" value="${id}" data-faq="topic"${topic === id ? ' checked' : ''}> ${esc(label)}</label>`;
+  return `
+  <div class="wrap">
+    <section class="view-head prose">
+      <h1>Questions people ask</h1>
+      <p class="lede">Straight answers to common questions, each with the official source and when it was last checked.</p>
+    </section>
+    <form class="faq-tools" autocomplete="off" onsubmit="return false" role="search">
+      <div class="field"><label for="faq-q">Search the questions</label><input id="faq-q" type="search" data-faq="q" value="${esc(state.faq.q)}" placeholder="married, rent out, inherit…"></div>
+      <fieldset class="field"><legend class="sr-only">Topic</legend><div class="choices">${chip('all', 'All')}${FAQ_TOPICS.map(([id, label]) => chip(id, label)).join('')}</div></fieldset>
+    </form>
+    <div id="faq-list">${faqList(list, openId)}</div>
+    <section class="section callout">
+      <p><strong>Didn’t find your question?</strong> Ask MOHCD at <a href="mailto:sfhousinginfo@sfgov.org">sfhousinginfo@sfgov.org</a> or (415) 701-5622, or a <a href="#/verify">housing counselor</a>. Both are free.</p>
+    </section>
+  </div>`;
+}
+
+function faqList(list, openId) {
+  if (!list.length) return '<p class="empty-state">No questions match. Try another word, or ask MOHCD below.</p>';
+  const byTopic = FAQ_TOPICS.map(([id, label]) => [label, list.filter((f) => f.topic === id)]).filter(([, items]) => items.length);
+  return byTopic.map(([label, items]) => `
+    <section class="faq-group">
+      <h2>${esc(label)}</h2>
+      <ul class="faq">${items.map((f) => `<li><details id="faq-${f.id}"${f.id === openId ? ' open' : ''}>
+        <summary><span class="faq-q">${esc(f.q)}</span></summary>
+        <div class="faq-a">
+          <p class="faq-short">${esc(f.short)}</p>
+          ${f.body}
+          <p class="faq-src small">Source${f.sources.length > 1 ? 's' : ''}: ${f.sources.map(([t, u, where]) => `<a href="${esc(u)}">${esc(t)}</a>${where ? ` (${esc(where)})` : ''}`).join('; ')}. Checked ${fmtDate(f.checked)}.</p>
+        </div>
+      </details></li>`).join('')}</ul>
+    </section>`).join('');
+}
+
 /* ================================================================
    ROUTER + EVENTS
 ================================================================ */
-const ROUTES = { '': viewHome, check: viewCheck, homes: viewHomes, programs: viewPrograms, dalp: viewDalp, rentals: viewRentals, recent: viewRecent, verify: viewVerify, privacy: viewPrivacy };
+const ROUTES = { '': viewHome, check: viewCheck, homes: viewHomes, programs: viewPrograms, dalp: viewDalp, rentals: viewRentals, recent: viewRecent, faq: viewFaq, verify: viewVerify, privacy: viewPrivacy };
 function route() {
   const raw = location.hash.replace(/^#\/?/, '');
   const [path, query] = raw.split('?');
@@ -1445,7 +1703,7 @@ function route() {
     const on = (a.dataset.nav === 'home' && !ROUTES[path]) || (a.dataset.nav === 'home' && path === '') || a.dataset.nav === path;
     if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
-  const titles = { check: 'Check eligibility', homes: 'Homes for sale', programs: 'Find programs', dalp: 'Down payment loans (DALP)', rentals: 'Affordable rentals', recent: 'Recent and upcoming', verify: 'Get it confirmed', privacy: 'Privacy' };
+  const titles = { check: 'Check eligibility', homes: 'Homes for sale', programs: 'Find programs', dalp: 'Down payment loans (DALP)', rentals: 'Affordable rentals', faq: 'Questions people ask', recent: 'Recent and upcoming', verify: 'Get it confirmed', privacy: 'Privacy' };
   document.title = `${titles[path] ? `${titles[path]} | ` : ''}BMR Homes for SFUSD Staff`;
   countPage(`/${path}`);
 }
@@ -1469,6 +1727,10 @@ document.addEventListener('input', (e) => {
   } else if (t.dataset.filter) {
     state.filters[t.dataset.filter] = t.type === 'checkbox' ? t.checked : t.value;
     const el = document.getElementById('homes-list'); if (el) el.innerHTML = homesList();
+  } else if (t.dataset.faq) {
+    state.faq[t.dataset.faq] = t.value;
+    const el = document.getElementById('faq-list');
+    if (el) el.innerHTML = faqList(FAQ.filter((f) => (state.faq.topic === 'all' || f.topic === state.faq.topic) && (!state.faq.q.trim() || `${f.q} ${f.short} ${f.body}`.toLowerCase().includes(state.faq.q.trim().toLowerCase()))), null);
   } else if (t.dataset.rent) {
     state.rent[t.dataset.rent] = t.type === 'checkbox' ? t.checked : t.value;
     const el = document.getElementById('rentals-list'); if (el) el.innerHTML = rentalsList();
