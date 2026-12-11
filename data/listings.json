@@ -1,8 +1,119 @@
 {
- "updated": "2026-12-10T18:12:10.126Z",
+ "updated": "2026-12-11T09:14:59.959Z",
  "source": "https://housing.sfgov.org/listings/for-sale",
- "count": 53,
+ "count": 54,
  "listings": [
+  {
+   "id": "a0W7y00000LRqo1EAD",
+   "name": "1400 Mission Street Unit 1304",
+   "building": "1400 Mission-Ownership",
+   "address": "1400 Mission Street",
+   "zip": "94103",
+   "neighborhood": "South of Market",
+   "yearBuilt": 2015,
+   "method": "lottery",
+   "listingType": "Standard Lottery",
+   "tenure": "Resale",
+   "programType": "IH-OWN",
+   "dueDate": "2027-01-01T01:00:00.000+0000",
+   "lotteryDate": "2027-01-07T23:00:00.000+0000",
+   "lotteryResultsDate": "2027-01-14",
+   "unitsAvailable": 1,
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LRqo1EAD-d6402adcf7f5fc8d06de447b791c26ce.jpg",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LRqo1EAD",
+   "mlsUrl": "https://sfarnet.rapmls.com/share/SFAR/AQF8bwU2kRA8wPTVEfGxwQBQVr2lvw",
+   "parking": "No parking space",
+   "buildingParkingCost": null,
+   "appliances": "Refrigerator, Electric Range, Microwave, Dishwasher, Washer, Dryer",
+   "amenities": "Front desk door person, Elevators, On-site parking garage for lease, 2/F & 11/F Roof Decks, Indoor Bike Storage",
+   "petPolicy": "1 Pet or 1 additional certified service dog.  See CC&Rs, page 43, section 7.4 Animals, for the complete Pet Policy.",
+   "notes": "Applicants applying for this BMR unit are eligible for one or more of the following one-time waivers*:\n\nTemporary qualifying AMI of 120%, as shown on the listing reflects the one-time 20% increase.\nCan have income from assets excluded from total household income.\nCan complete the homebuyer education after applying.\nCan make a down payment more than 50% of the sales price.\n\n*Temporary adjustments to the eligibility requirements will expire on 06/30/2027 unless further extended by MOHCD. For details on the temporary adjustments, view the June 15, 2026 program announcement.",
+   "waivers": {
+    "raisedAmi": true,
+    "assetsExcluded": true,
+    "educationAfterApplying": true,
+    "largeDownPayment": true,
+    "expires": "06/30/2027"
+   },
+   "agent": {
+    "name": "Angela Ho",
+    "title": "Seller's Real Estate Agent",
+    "phone": "(415) 283-7271",
+    "email": "angelarealty@hotmail.com"
+   },
+   "openHouses": [
+    {
+     "date": "2026-12-15",
+     "start": "6:00 PM",
+     "end": "8:00 PM",
+     "note": ""
+    },
+    {
+     "date": "2026-12-13",
+     "start": "2:00 PM",
+     "end": "4:00 PM",
+     "note": ""
+    },
+    {
+     "date": "2026-12-12",
+     "start": "2:00 PM",
+     "end": "4:00 PM",
+     "note": ""
+    }
+   ],
+   "prefs": [
+    {
+     "name": "Veteran with Certificate of Preference",
+     "description": "For households in which at least one member is a veteran and at least one member holds a Certificate of Preference from the former San Francisco Redevelopment Agency. COP holders were displaced by Agency action generally during the 1960s and 1970s. Descendants of someone who was displaced are not eligible to receive COP priority for this listing.",
+     "url": "http://sfmohcd.org/certificate-preference"
+    },
+    {
+     "name": "Certificate of Preference (COP)",
+     "description": "For households in which at least one member holds a Certificate of Preference from the former San Francisco Redevelopment Agency. COP holders were displaced by Agency action generally during the 1960s and 1970s. Descendants of someone who was displaced are not eligible to receive COP priority for this listing.",
+     "url": "http://sfmohcd.org/certificate-preference"
+    },
+    {
+     "name": "Veteran with Displaced Tenant Housing Preference",
+     "description": "For households in which at least one member is a veteran and at least one member holds a Displaced Tenant Housing Preference Certificate. DTHP Certificate holders are tenants who were evicted through either an Ellis Act Eviction or an Owner Move In Eviction, have been displaced by a fire, or who will experience an unaffordable rent increase due to affordability restrictions expiring. Once all units reserved for this preference are filled, remaining DTHP holders will receive Live/Work preference, regardless of their current residence or work location.",
+     "url": "http://sfmohcd.org/displaced-tenant-housing-preference"
+    },
+    {
+     "name": "Displaced Tenant Housing Preference (DTHP)",
+     "description": "For households in which at least one member holds a Displaced Tenant Housing Preference Certificate. DTHP Certificate holders are tenants who were evicted through either an Ellis Act Eviction or an Owner Move In Eviction, have been displaced by a fire, or who will experience an unaffordable rent increase due to affordability restrictions expiring. Once all units reserved for this preference are filled, remaining DTHP holders will receive Live/Work preference, regardless of their current residence or work location.",
+     "url": "http://sfmohcd.org/displaced-tenant-housing-preference"
+    },
+    {
+     "name": "Veteran with Live or Work in San Francisco Preference",
+     "description": "For households in which at least one member is a veteran and at least one member lives or works in San Francisco. Requires submission of proof. Please note in order to claim Work Preference, the applicant currently work in San Francisco at least 75% of their working hours.",
+     "url": "http://sfmohcd.org/housing-preference-programs"
+    },
+    {
+     "name": "Live or Work in San Francisco Preference",
+     "description": "For households in which at least one member lives or works in San Francisco.  Requires submission of proof.  Please note in order to claim Work Preference, the applicant currently work in San Francisco at least 75% of their working hours.",
+     "url": "http://sfmohcd.org/housing-preference-programs"
+    }
+   ],
+   "units": [
+    {
+     "type": "2 BR",
+     "number": "1304",
+     "floor": "13",
+     "baths": 2,
+     "sqft": 924,
+     "price": 477179,
+     "priceWithParking": null,
+     "hoa": 705,
+     "hoaWithParking": null,
+     "maxAmi": 120,
+     "minOccupancy": 2,
+     "maxOccupancy": null,
+     "status": "Available",
+     "availability": 1,
+     "reserved": false
+    }
+   ],
+   "lastModified": "2026-12-10T23:18:27.000+0000"
+  },
   {
    "id": "a0W7y00000LDjZZEA1",
    "name": "555 Fulton Street Unit 222",
@@ -112,7 +223,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-10T00:27:05.000+0000"
+   "lastModified": "2026-12-10T14:51:50.000+0000"
   },
   {
    "id": "a0W7y00000L5D3lEAF",
@@ -223,7 +334,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-10T00:27:39.000+0000"
+   "lastModified": "2026-12-10T23:08:28.000+0000"
   },
   {
    "id": "a0W7y00000L9TOTEA3",
@@ -435,7 +546,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-10T00:25:26.000+0000"
+   "lastModified": "2026-12-10T19:18:16.000+0000"
   },
   {
    "id": "a0W7y00000LI5TNEA1",
@@ -1805,7 +1916,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-10T01:38:50.000+0000"
+   "lastModified": "2026-12-10T16:13:28.000+0000"
   },
   {
    "id": "a0W7y00000LTRlVEAX",
@@ -3290,7 +3401,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-08T03:45:08.000+0000"
+   "lastModified": "2026-12-10T18:41:58.000+0000"
   },
   {
    "id": "a0W7y00000G3iMfEAJ",
@@ -3412,7 +3523,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-10T00:41:41.000+0000"
+   "lastModified": "2026-12-10T23:28:45.000+0000"
   },
   {
    "id": "a0W7y00000C6wSPEAZ",
@@ -3743,7 +3854,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-01T17:28:10.000+0000"
+   "lastModified": "2026-12-11T04:08:34.000+0000"
   },
   {
    "id": "a0W7y000004ZnoLEAS",
@@ -4072,7 +4183,7 @@
      "reserved": true
     }
    ],
-   "lastModified": "2026-12-07T23:13:25.000+0000"
+   "lastModified": "2026-12-10T19:29:47.000+0000"
   },
   {
    "id": "a0W7y000002IYDNEA4",
