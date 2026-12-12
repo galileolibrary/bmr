@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:14:59.959Z",
+ "updated": "2026-12-12T02:32:46.049Z",
  "listings": {
   "a0W7y00000LDjZZEA1": {
    "id": "a0W7y00000LDjZZEA1",
@@ -568,7 +568,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-02T18:35:13.000+0000",
+   "lastModified": "2026-12-11T18:36:09.000+0000",
    "firstSeen": "2026-11-12",
    "lastSeen": "2026-12-11"
   },
@@ -1513,7 +1513,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-11-01T22:14:35.000+0000",
+   "lastModified": "2026-12-11T23:41:19.000+0000",
    "firstSeen": "2026-11-12",
    "lastSeen": "2026-12-11"
   },
@@ -1929,7 +1929,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-10T03:41:56.000+0000",
+   "lastModified": "2026-12-10T16:18:08.000+0000",
    "firstSeen": "2026-11-12",
    "lastSeen": "2026-12-11"
   },
@@ -3466,7 +3466,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-11-04T17:53:23.000+0000",
+   "lastModified": "2026-12-12T01:32:12.000+0000",
    "firstSeen": "2026-11-12",
    "lastSeen": "2026-12-11"
   },
@@ -3944,7 +3944,90 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-10T23:18:27.000+0000",
+   "lastModified": "2026-12-11T22:27:23.000+0000",
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-11"
+  },
+  "a0W7y00000LVNHBEA5": {
+   "id": "a0W7y00000LVNHBEA5",
+   "name": "1688 Pine Street Unit E701",
+   "building": "Rockwell",
+   "address": "1688 Pine Street",
+   "zip": "94109",
+   "neighborhood": "Western Addition",
+   "yearBuilt": 2016,
+   "method": "lottery",
+   "listingType": "Standard Lottery",
+   "tenure": "Resale",
+   "programType": "IH-OWN",
+   "dueDate": "2027-01-06T01:00:00.000+0000",
+   "lotteryDate": "2027-01-12T23:00:00.000+0000",
+   "lotteryResultsDate": "2027-01-19",
+   "unitsAvailable": 1,
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LVNHBEA5-e7b77088d96dbafd5d7e1f417cf3a436.jpg",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LVNHBEA5",
+   "mlsUrl": "https://resanfrancisco.rapmls.com/scripts/mgrqispi.dll?APPNAME=REsanfrancisco&PRGNAME=MLSLogin&ARGUMENT=hBgsIMRP%2ByPlxRRSP8peaGlJ8rioWINcvl%2BVBHP18aj%2BfnPwx6w2h2JyPwMBELpg&KeyRid=1&SID=",
+   "parking": "No parking space",
+   "buildingParkingCost": 40000,
+   "waivers": {
+    "raisedAmi": true,
+    "assetsExcluded": true,
+    "educationAfterApplying": true,
+    "largeDownPayment": true,
+    "expires": "06/30/2027"
+   },
+   "prefs": [
+    {
+     "name": "Veteran with Certificate of Preference",
+     "description": "For households in which at least one member is a veteran and at least one member holds a Certificate of Preference from the former San Francisco Redevelopment Agency. COP holders were displaced by Agency action generally during the 1960s and 1970s. Descendants of someone who was displaced are not eligible to receive COP priority for this listing.",
+     "url": "http://sfmohcd.org/certificate-preference"
+    },
+    {
+     "name": "Certificate of Preference (COP)",
+     "description": "For households in which at least one member holds a Certificate of Preference from the former San Francisco Redevelopment Agency. COP holders were displaced by Agency action generally during the 1960s and 1970s. Descendants of someone who was displaced are not eligible to receive COP priority for this listing.",
+     "url": "http://sfmohcd.org/certificate-preference"
+    },
+    {
+     "name": "Veteran with Displaced Tenant Housing Preference",
+     "description": "For households in which at least one member is a veteran and at least one member holds a Displaced Tenant Housing Preference Certificate. DTHP Certificate holders are tenants who were evicted through either an Ellis Act Eviction or an Owner Move In Eviction, have been displaced by a fire, or who will experience an unaffordable rent increase due to affordability restrictions expiring. Once all units reserved for this preference are filled, remaining DTHP holders will receive Live/Work preference, regardless of their current residence or work location.",
+     "url": "http://sfmohcd.org/displaced-tenant-housing-preference"
+    },
+    {
+     "name": "Displaced Tenant Housing Preference (DTHP)",
+     "description": "For households in which at least one member holds a Displaced Tenant Housing Preference Certificate. DTHP Certificate holders are tenants who were evicted through either an Ellis Act Eviction or an Owner Move In Eviction, have been displaced by a fire, or who will experience an unaffordable rent increase due to affordability restrictions expiring. Once all units reserved for this preference are filled, remaining DTHP holders will receive Live/Work preference, regardless of their current residence or work location.",
+     "url": "http://sfmohcd.org/displaced-tenant-housing-preference"
+    },
+    {
+     "name": "Veteran with Live or Work in San Francisco Preference",
+     "description": "For households in which at least one member is a veteran and at least one member lives or works in San Francisco. Requires submission of proof. Please note in order to claim Work Preference, the applicant currently work in San Francisco at least 75% of their working hours.",
+     "url": "http://sfmohcd.org/housing-preference-programs"
+    },
+    {
+     "name": "Live or Work in San Francisco Preference",
+     "description": "For households in which at least one member lives or works in San Francisco.  Requires submission of proof.  Please note in order to claim Work Preference, the applicant currently work in San Francisco at least 75% of their working hours.",
+     "url": "http://sfmohcd.org/housing-preference-programs"
+    }
+   ],
+   "units": [
+    {
+     "type": "2 BR",
+     "number": "E701",
+     "floor": "7",
+     "baths": 2,
+     "sqft": 891,
+     "price": 362618,
+     "priceWithParking": null,
+     "hoa": 837,
+     "hoaWithParking": null,
+     "maxAmi": 120,
+     "minOccupancy": 2,
+     "maxOccupancy": null,
+     "status": "Available",
+     "availability": 1,
+     "reserved": false
+    }
+   ],
+   "lastModified": "2026-12-12T02:23:48.000+0000",
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-11"
   }
