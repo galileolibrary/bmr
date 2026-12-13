@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:14:00.843Z",
+ "updated": "2026-12-13T07:35:22.960Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -728,7 +728,7 @@
    "depositMax": 4053,
    "parking": "One BMR Space available.  Parking will be offered to tenants in lottery rank order. Total 33 BMR parking spaces. \r\n\r\n$100 per month for 65% AMI units, $175 per month for 90% AMI units, and 130% AMI units.",
    "criteriaUrl": "https://api.sf.gov/documents/65145/1830_Alemany_Mission_RSC_FINAL_2026-10-29.pdf",
-   "lastModified": "2026-12-12T17:24:17.000+0000",
+   "lastModified": "2026-12-13T04:05:02.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6571,7 +6571,7 @@
    "depositMax": 1731,
    "parking": "$100 for 1 BMR space and $300 (stacker) or $375 (single) for 2nd space per month for 900 Folsom building. BMR waitlist only for 400 Clementina building. Applicants may obtain parking at market rate until a BMR parking space is available.",
    "criteriaUrl": "https://api.sf.gov/documents/38324/Resident_Selection_Criteria_-_Mosso_AHP-FINAL_03.13.2025.pdf",
-   "lastModified": "2026-12-11T14:32:44.000+0000",
+   "lastModified": "2026-12-12T21:02:35.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6798,7 +6798,7 @@
    "depositMax": null,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/71060/Mosaica_Senior_-_RSC_AFHMP.pdf",
-   "lastModified": "2026-12-12T04:26:35.000+0000",
+   "lastModified": "2026-12-13T05:30:51.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6868,7 +6868,7 @@
    "depositMax": 2698,
    "parking": "No parking onsite",
    "criteriaUrl": "https://media.api.sf.gov/documents/1515_South_Van_Ness_-_Resident_Selection_Criteria_11.25.26_final.pdf",
-   "lastModified": "2026-12-12T17:40:35.000+0000",
+   "lastModified": "2026-12-13T06:39:39.000+0000",
    "units": [
     {
      "type": "Studio",
