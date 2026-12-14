@@ -251,9 +251,8 @@ function viewHome() {
   const teacherPct = Math.round(amiPctOf(95000, 1));
   return `
   <div class="wrap">
-    <section class="view-head">
-      <h1 class="hero-q">You may qualify for a Below Market Rate (BMR) home in SF.</h1>
-      <p class="hero-sub">Find permanent housing in SF on an educator’s income.</p>
+    <section class="view-head hero">
+      <h1 class="hero-q">SF’s BMR program can help educators find permanent housing in the city</h1>
       <ul class="hero-points">
         <li>The City’s Below Market Rate (BMR) program sells condos for a fraction of market price and rents apartments well below market.</li>
         <li>Eligibility is based on household income. Many SFUSD salaries fall in range.</li>
