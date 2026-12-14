@@ -320,7 +320,9 @@ a.linkcard:focus-visible { outline-offset: 3px; }
 .foot-links a { font-weight: 700; }
 
 /* Home page intro spans the same width as the headline. */
-.lede.hero-lede { max-width: 60rem; text-wrap: pretty; }
+.hero-sub { font-size: clamp(1.2rem, 2vw, 1.5rem); margin: 0 0 1rem; text-wrap: balance; }
+.hero-points { margin: 0; padding-left: 1.2rem; max-width: 60rem; font-size: 1.1rem; }
+.hero-points li { margin-bottom: .45rem; text-wrap: pretty; }
 
 /* ---------- FAQ ---------- */
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

@@ -252,8 +252,12 @@ function viewHome() {
   return `
   <div class="wrap">
     <section class="view-head">
-      <h1 class="hero-q">Can you secure a housing future in San Francisco on an educator’s salary?</h1>
-      <p class="lede hero-lede">Through the City’s Below Market Rate (BMR) program, some condos sell for a fraction of market price and some apartments rent well below market, for households under set income limits. A lot of SFUSD households land right in that range, and two rental buildings put SFUSD staff first in line.</p>
+      <h1 class="hero-q">You may qualify for a Below Market Rate (BMR) home in SF.</h1>
+      <p class="hero-sub">Find permanent housing in SF on an educator’s income.</p>
+      <ul class="hero-points">
+        <li>The City’s Below Market Rate (BMR) program sells condos for a fraction of market price and rents apartments well below market.</li>
+        <li>Eligibility is based on household income. Many SFUSD salaries fall in range.</li>
+      </ul>
       <p style="display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.5rem">
         <a class="button" href="#/check">Check my eligibility</a>
         <a class="button quiet" href="#/homes">Browse homes for sale</a>
