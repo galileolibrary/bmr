@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T19:16:30.936Z",
+ "updated": "2026-12-15T15:25:33.564Z",
  "source": "https://housing.sfgov.org/listings/for-rent",
- "count": 57,
+ "count": 56,
  "listings": [
   {
    "id": "a0W7y00000L860vEAB",
@@ -101,7 +101,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-14T17:36:40.000+0000"
+   "lastModified": "2026-12-15T06:05:21.000+0000"
   },
   {
    "id": "a0W7y00000LWcPREA1",
@@ -553,7 +553,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-14T19:06:00.000+0000"
+   "lastModified": "2026-12-15T14:36:11.000+0000"
   },
   {
    "id": "a0W7y00000L5DdFEAV",
@@ -1313,7 +1313,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-03T22:39:43.000+0000"
+   "lastModified": "2026-12-14T19:30:35.000+0000"
   },
   {
    "id": "a0W7y00000L0PAPEA3",
@@ -2224,7 +2224,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-13T04:05:02.000+0000"
+   "lastModified": "2026-12-14T18:35:26.000+0000"
   },
   {
    "id": "a0W7y00000L0DM9EAN",
@@ -2605,7 +2605,7 @@
    "yearBuilt": 2027,
    "method": "lottery",
    "listingType": "Standard Lottery",
-   "listingStatus": "Active",
+   "listingStatus": "Lease Up",
    "tenure": "New rental",
    "programType": "MF-RENTAL",
    "dueDate": "2026-10-23T00:00:00.000+0000",
@@ -2761,7 +2761,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-08T22:26:07.000+0000"
+   "lastModified": "2026-12-14T19:36:28.000+0000"
   },
   {
    "id": "a0W7y00000JdZxREAV",
@@ -3421,7 +3421,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-14T17:44:36.000+0000"
+   "lastModified": "2026-12-14T19:16:44.000+0000"
   },
   {
    "id": "a0W7y00000JRv5hEAD",
@@ -3969,7 +3969,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-13T22:12:52.000+0000"
+   "lastModified": "2026-12-13T23:23:51.000+0000"
   },
   {
    "id": "a0W7y00000IsX4fEAF",
@@ -4254,187 +4254,6 @@
     }
    ],
    "lastModified": "2026-12-03T22:46:31.000+0000"
-  },
-  {
-   "id": "a0W7y00000IfLqvEAF",
-   "name": "Modera Rincon Hill Unit 408",
-   "building": "Modera Rincon Hill",
-   "address": "390 1st St",
-   "zip": "94105",
-   "neighborhood": "Financial District/South Beach",
-   "yearBuilt": 2020,
-   "method": "lottery",
-   "listingType": "Standard Lottery",
-   "listingStatus": "Lease Up",
-   "tenure": "Re-rental",
-   "programType": "IH-RENTAL",
-   "dueDate": "2026-08-21T00:00:00.000+0000",
-   "lotteryDate": "2026-09-02T18:00:00.000+0000",
-   "lotteryResultsDate": "2026-09-03",
-   "unitsAvailable": 1,
-   "waitlist": {
-    "has": false,
-    "current": null,
-    "max": null,
-    "openings": 0
-   },
-   "educator": null,
-   "reservedFor": [],
-   "accessible": [],
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000IfLqvEAF-8c17391a7ebf6226090c94e4ea46bbdc.jpg",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000IfLqvEAF",
-   "fee": 35,
-   "depositMin": 600,
-   "depositMax": 1972,
-   "utilities": "Tenant pays: Cable, Electricity, Gas, Telephone, and Internet",
-   "parking": "There are 12 BMR parking spaces at the property at a rate of $100 per month. There are no parking spaces currently available and there is a waitlist.",
-   "credit": "We obtain a credit report on each applicant once income eligibility has been determined. Applicants are responsible for ensuring their credit history is accurate. Our credit reporting agency evaluates the most recent 24 months of credit. Medical and Student Loan debt will not be considered. A minimum credit score of 600 is required in order to proceed with the leasing process. \r\n\r\nThe following reasons may result in a denial based on credit screening results:\r\n• Applicants that have a credit score below 600.\r\n• Applicants who have rental collections totaling $2,500 or more.\r\n• Applicants who have a documented history or pattern of past due consumer debts totaling $2,500 or more within the most recent 24 months\r\n•\tApplicants with judgments within the past 2 years\r\n•\tApplicants with accounts rated over 90 days delinquent or a bankruptcy within the previous one year. \r\n\r\nApplicants that are declined have the ability to appeal the decision to the San Francisco Mayor’s Office of Housing and Community Development. Mitigating circumstances will be considered by the San Francisco Mayor’s Office of Housing and Community Development on a case-by-case basis.\r\n\r\nFor applicants who do not meet the minimum income qualification requirements Modera Rincon Hill shall require one of the following options: \r\n• Lease Guarantor. While Guarantor is not entitled to live in the BMR Rental Unit, they would guarantee that the rent will be paid by the guarantor if the resident is not able to pay. If the resident demonstrates good standing for their rental payment history over the previous 12-month lease period, then upon recertification the Landlord shall not require a guarantor for renewal of the lease. Guarantor must have great than 700 credit score and make 3 times rent.\r\n• Rent Guarantee Insurance. The applicant will need to select a rent guarantee insurance policy independently. \r\n• Prepayment of Rent: Equal to 12 months.",
-   "eviction": "Our credit reporting agency also reviews eviction and court databases to search for both eviction filings and judgements within the past 24 months and may include rent payment history as an indicator of future rent payment performance. \r\n\r\nEvictions/Prior Landlords/ Unlawful Detainers\r\n1.\tA negative Unlawful Detainer Report indicating repeated failure to meet financial obligations in past tenant history\r\n2.\tAn eviction for cause within the past 24 months \r\n\r\nApplicants are responsible for ensuring their rental history is accurate. \r\n\r\nNo Fault or Dismissed evictions will not be held against the household. If a household does not meet the rental or credit criteria it could result in the denial of their application. Mitigating circumstances will be considered on a case-by-case basis.\r\n\r\nThe following criteria will be considered in conjunction with the Mitigating Circumstances Policy: \r\n\r\n1.\tReferences from applicant’s current and previous landlords for a period of twenty-four months will be reviewed.\r\n\r\n2.\tAll applicants must have positive prior landlord references indicating ability to care for the property and pay rent on time, as well as the ability to peacefully cohabitate with other residents\r\n\r\n3.\tDemonstrated ability and willingness to keep lease agreements, including: pay rent on time, maintain the unit in good condition, respond to recertification requirements, cooperative occupancy habits (noise, trash, etc), no family member uses illegal drugs. This information is obtained from prior landlords and credit references.\r\n\r\n4.\tA landlord reference check of an applicant’s rental history for the past 24 months is conducted to determine the following:\r\na)\tDemonstrated ability to pay rent on time and in full;\r\nb)\tDemonstrated ability to live peacefully with others\r\nc)\tFollowed the rules and regulations of rental companies;\r\nd)\tKept rental unit in a manner which did not create an unsafe or unhealthy environment or pose a health danger to other residents;\r\ne)\tKept rental unit undamaged;\r\nf)\tNo history of receiving notices for lease violations;\r\ng)\tGave sufficient notice of intent to vacate;\r\nh)\tNo noise complaints;\r\ni)\tNo disturbances or illegal activities, as permitted under the City of San Francisco Fair Chance Ordinance;\r\nj)\tNo unpaid Non-Sufficient Funds (NSF) checks;\r\nk)\tNo unauthorized household members\r\nl)\tNo blatant disrespectful, disruptive or antisocial behavior toward the management or staff, the property, or other applicants/residents\r\nm)\tNo convictions for the manufacture or distribution of controlled substances\r\nn)\tNo eviction for cause\r\no)\tNo destruction or theft of property\r\np)\tNo acts that threaten the health, safety or welfare of other residents",
-   "criteriaUrl": "https://api.sf.gov/documents/61725/Modera_Rincon_Hill_Resident_Selection_Criteria_FINAL_2026-08-10.pdf",
-   "requiredDocs": "Proof of income. Government issued identification card and Social Security Card or ITIN for households that do not have a Social Security Number.",
-   "amenities": "4 rooftop terraces, cybercafé, fitness center, grilling stations and lounge seating, package lockers, in unit laundry.",
-   "notes": "",
-   "prefs": [
-    {
-     "name": "Veteran with Certificate of Preference",
-     "description": ""
-    },
-    {
-     "name": "Certificate of Preference (COP)",
-     "description": ""
-    },
-    {
-     "name": "Veteran with Live or Work in San Francisco Preference",
-     "description": ""
-    },
-    {
-     "name": "Live or Work in San Francisco Preference",
-     "description": ""
-    }
-   ],
-   "units": [
-    {
-     "type": "Studio",
-     "rent": 1405,
-     "minIncomeMonthly": 2810,
-     "rentPercentIncome": null,
-     "maxAmi": 55,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2026,
-     "minOccupancy": 1,
-     "maxOccupancy": 2,
-     "reserved": false,
-     "sqftMin": 361,
-     "sqftMax": 530,
-     "count": 6,
-     "available": 0,
-     "maxIncome": [
-      62400,
-      71350,
-      80250,
-      89150,
-      96300,
-      103450,
-      110550,
-      117650,
-      124800,
-      131950,
-      139100,
-      146200
-     ]
-    },
-    {
-     "type": "1 BR",
-     "rent": 1594,
-     "minIncomeMonthly": 3188,
-     "rentPercentIncome": null,
-     "maxAmi": 55,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2026,
-     "minOccupancy": 1,
-     "maxOccupancy": 3,
-     "reserved": false,
-     "sqftMin": 568,
-     "sqftMax": 696,
-     "count": 8,
-     "available": 0,
-     "maxIncome": [
-      62400,
-      71350,
-      80250,
-      89150,
-      96300,
-      103450,
-      110550,
-      117650,
-      124800,
-      131950,
-      139100,
-      146200
-     ]
-    },
-    {
-     "type": "2 BR",
-     "rent": 1785,
-     "minIncomeMonthly": 3570,
-     "rentPercentIncome": null,
-     "maxAmi": 55,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2026,
-     "minOccupancy": 2,
-     "maxOccupancy": 5,
-     "reserved": false,
-     "sqftMin": 989,
-     "sqftMax": 1391,
-     "count": 9,
-     "available": 0,
-     "maxIncome": [
-      62400,
-      71350,
-      80250,
-      89150,
-      96300,
-      103450,
-      110550,
-      117650,
-      124800,
-      131950,
-      139100,
-      146200
-     ]
-    },
-    {
-     "type": "3 BR",
-     "rent": 1972,
-     "minIncomeMonthly": 3944,
-     "rentPercentIncome": null,
-     "maxAmi": 55,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2026,
-     "minOccupancy": 3,
-     "maxOccupancy": 7,
-     "reserved": false,
-     "sqftMin": 1752,
-     "sqftMax": 1752,
-     "count": 1,
-     "available": 0,
-     "maxIncome": [
-      62400,
-      71350,
-      80250,
-      89150,
-      96300,
-      103450,
-      110550,
-      117650,
-      124800,
-      131950,
-      139100,
-      146200
-     ]
-    }
-   ],
-   "lastModified": "2026-12-04T02:27:11.000+0000"
   },
   {
    "id": "a0W7y00000HvGO1EAN",
@@ -5022,7 +4841,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-14T17:08:44.000+0000"
+   "lastModified": "2026-12-14T23:21:27.000+0000"
   },
   {
    "id": "a0W7y00000GzbSrEAJ",
@@ -5362,7 +5181,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-11T16:37:06.000+0000"
+   "lastModified": "2026-12-15T08:02:16.000+0000"
   },
   {
    "id": "a0W7y00000GwdxREAR",
@@ -5797,7 +5616,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-11T06:38:56.000+0000"
+   "lastModified": "2026-12-15T08:02:28.000+0000"
   },
   {
    "id": "a0W7y00000GYsG5EAL",
@@ -6324,7 +6143,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-14T19:10:10.000+0000"
+   "lastModified": "2026-12-14T22:32:06.000+0000"
   },
   {
    "id": "a0W7y00000GQIT7EAP",
@@ -6423,7 +6242,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-02T18:43:16.000+0000"
+   "lastModified": "2026-12-14T21:19:29.000+0000"
   },
   {
    "id": "a0W7y00000GcxqfEAB",
@@ -7248,7 +7067,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-14T17:44:08.000+0000"
+   "lastModified": "2026-12-15T07:08:39.000+0000"
   },
   {
    "id": "a0W7y00000GN9pNEAT",
@@ -7725,7 +7544,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-11T22:25:35.000+0000"
+   "lastModified": "2026-12-14T20:32:52.000+0000"
   },
   {
    "id": "a0W7y00000FjnITEAZ",
@@ -8090,7 +7909,7 @@
      "sqftMin": 800,
      "sqftMax": 878,
      "count": 13,
-     "available": 1,
+     "available": 0,
      "maxIncome": [
       80750,
       92300,
@@ -8107,7 +7926,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-14T19:11:25.000+0000"
+   "lastModified": "2026-12-15T03:47:18.000+0000"
   },
   {
    "id": "a0W7y00000Fc04oEAB",
@@ -8386,7 +8205,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-12T08:02:49.000+0000"
+   "lastModified": "2026-12-14T20:54:26.000+0000"
   },
   {
    "id": "a0W7y00000FeWWnEAN",
@@ -8635,7 +8454,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-12T08:03:02.000+0000"
+   "lastModified": "2026-12-14T20:12:45.000+0000"
   },
   {
    "id": "a0W7y00000FUN6bEAH",
@@ -9805,7 +9624,7 @@
      "sqftMin": 704,
      "sqftMax": 791,
      "count": 32,
-     "available": 1,
+     "available": 0,
      "maxIncome": [
       60000,
       68600,
@@ -9852,7 +9671,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-14T19:11:11.000+0000"
+   "lastModified": "2026-12-14T19:20:35.000+0000"
   },
   {
    "id": "a0W7y000008Zni5EAC",
@@ -10694,7 +10513,7 @@
      "sqftMin": 734,
      "sqftMax": 1046,
      "count": 38,
-     "available": 1,
+     "available": 0,
      "maxIncome": [
       60000,
       68600,
@@ -10741,7 +10560,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-08T21:49:22.000+0000"
+   "lastModified": "2026-12-14T19:25:52.000+0000"
   },
   {
    "id": "a0W7y000005pTQ5EAM",
@@ -11407,7 +11226,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-11T08:45:09.000+0000"
+   "lastModified": "2026-12-14T22:15:48.000+0000"
   },
   {
    "id": "a0W7y000004QCb7EAG",
@@ -11884,7 +11703,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-14T14:25:20.000+0000"
+   "lastModified": "2026-12-15T15:04:49.000+0000"
   },
   {
    "id": "a0W4U00000SW6oJUAT",
