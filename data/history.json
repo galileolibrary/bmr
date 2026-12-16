@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:34:42.498Z",
+ "updated": "2026-12-16T19:27:35.697Z",
  "listings": {
   "a0W7y00000LDjZZEA1": {
    "id": "a0W7y00000LDjZZEA1",
@@ -246,7 +246,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-10T00:25:42.000+0000",
+   "lastModified": "2026-12-16T18:24:56.000+0000",
    "firstSeen": "2026-11-12",
    "lastSeen": "2026-12-16"
   },
@@ -1241,7 +1241,7 @@
    "dueDate": "2026-08-13T00:00:00.000+0000",
    "lotteryDate": "2026-08-20T22:00:00.000+0000",
    "lotteryResultsDate": "2026-08-27",
-   "unitsAvailable": 1,
+   "unitsAvailable": 0,
    "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000I0yrREAR-5f29bcee178270de6b09cc3df85eb4d1.jpg",
    "url": "https://housing.sfgov.org/listings/a0W7y00000I0yrREAR",
    "mlsUrl": "https://resanfrancisco.rapmls.com/scripts/mgrqispi.dll?APPNAME=REsanfrancisco&PRGNAME=MLSLogin&ARGUMENT=hBgsIMRP%2ByPlxRRSP8peaEAlm2RInV%2F7YuogQn03HKccwk58vDoqKm9jJKevNZwL&KeyRid=1&SID=",
@@ -1300,12 +1300,12 @@
      "maxAmi": 100,
      "minOccupancy": 1,
      "maxOccupancy": null,
-     "status": "Available",
-     "availability": 1,
+     "status": "Occupied",
+     "availability": 0,
      "reserved": false
     }
    ],
-   "lastModified": "2026-11-01T19:07:11.000+0000",
+   "lastModified": "2026-12-16T18:31:00.000+0000",
    "firstSeen": "2026-11-12",
    "lastSeen": "2026-12-16"
   },
@@ -4027,7 +4027,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-15T18:32:13.000+0000",
+   "lastModified": "2026-12-16T19:18:21.000+0000",
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-16"
   }
