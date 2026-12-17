@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:51:05.807Z",
+ "updated": "2026-12-17T17:55:22.720Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -943,7 +943,7 @@
    "depositMax": 3774,
    "parking": "No parking available",
    "criteriaUrl": "https://api.sf.gov/documents/65125/4742_Mission_RSC_FINAL_2026-10-29.pdf",
-   "lastModified": "2026-12-17T06:04:43.000+0000",
+   "lastModified": "2026-12-17T17:13:14.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6836,7 +6836,7 @@
    "depositMax": 2698,
    "parking": "No parking onsite",
    "criteriaUrl": "https://media.api.sf.gov/documents/1515_South_Van_Ness_-_Resident_Selection_Criteria_11.25.26_final.pdf",
-   "lastModified": "2026-12-17T09:23:50.000+0000",
+   "lastModified": "2026-12-17T17:40:29.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7138,7 +7138,7 @@
    "depositMax": null,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/53461/345_6th_St_-_RESIDENT_SELECTION_PLAN_-_FAIR_CHANCE_ORDINANCE_FINAL_2026-04-01.pdf",
-   "lastModified": "2026-12-17T03:09:40.000+0000",
+   "lastModified": "2026-12-17T16:02:39.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7198,7 +7198,7 @@
    "depositMax": 3181,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/72169/Turk_and_Eddy_-_RSC_AFHMP_5fjf60x.pdf",
-   "lastModified": "2026-12-17T08:38:19.000+0000",
+   "lastModified": "2026-12-17T17:38:28.000+0000",
    "units": [
     {
      "type": "Studio",
