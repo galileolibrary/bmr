@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T00:30:10.452Z",
+ "updated": "2026-12-19T09:13:50.776Z",
  "source": "https://housing.sfgov.org/listings/for-sale",
- "count": 55,
+ "count": 54,
  "listings": [
   {
    "id": "a0W7y00000Lv105EAB",
@@ -1009,117 +1009,6 @@
     }
    ],
    "lastModified": "2026-12-14T23:37:02.000+0000"
-  },
-  {
-   "id": "a0W7y00000KecHZEAZ",
-   "name": "619 King Street Unit TH6",
-   "building": "888 7th Street",
-   "address": "619 King Street",
-   "zip": "94107",
-   "neighborhood": "Mission Bay",
-   "yearBuilt": 2007,
-   "method": "lottery",
-   "listingType": "Standard Lottery",
-   "tenure": "Resale",
-   "programType": "IH-OWN",
-   "dueDate": "2026-11-05T01:00:00.000+0000",
-   "lotteryDate": "2026-11-13T23:00:00.000+0000",
-   "lotteryResultsDate": "2026-11-20",
-   "unitsAvailable": 1,
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000KecHZEAZ-4d96ba3f9a1d6a52b7aa1b0b7ca321b2.jpg",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000KecHZEAZ",
-   "mlsUrl": "https://sfarnet.rapmls.com/Handlers/Workspace/EmailHandler.ashx?hidMLS=SFAR&action=read&memberNumber=1028763&packageId=529164&emailAddress=rob@brownsf.com",
-   "parking": "One (1) Parking Space",
-   "buildingParkingCost": null,
-   "appliances": "Refrigerator, Dishwasher, and Range",
-   "amenities": "3 elevators, a game room, a community room, bike storage, landscaped courtyards, and a pet-friendly green space",
-   "petPolicy": "2 domesticated pets allowed, see Page 14, Article 3.6 of CC&Rs for complete Pet Policy.",
-   "notes": "Applicants applying for this BMR unit are eligible for one or more of the following one-time waivers*:\n\nTemporary qualifying AMI of 120%, as shown on the listing reflects the one-time 20% increase.\nCan have income from assets excluded from total household income.\nCan complete the homebuyer education after applying.\nCan make a down payment more than 50% of the sales price.\n\n*Temporary adjustments to the eligibility requirements will expire on 06/30/2027 unless further extended by MOHCD. For details on the temporary adjustments, view the June 15, 2026 program announcement.",
-   "waivers": {
-    "raisedAmi": true,
-    "assetsExcluded": true,
-    "educationAfterApplying": true,
-    "largeDownPayment": true,
-    "expires": "06/30/2027"
-   },
-   "agent": {
-    "name": "Mark Brown",
-    "title": "Seller's Real Estate Agent",
-    "phone": "(415) 334-0100",
-    "email": "info@brownsf.com"
-   },
-   "openHouses": [
-    {
-     "date": "2026-10-25",
-     "start": "2:00 PM",
-     "end": "4:00 PM",
-     "note": ""
-    },
-    {
-     "date": "2026-10-21",
-     "start": "5:00 PM",
-     "end": "7:00 PM",
-     "note": ""
-    },
-    {
-     "date": "2026-10-18",
-     "start": "2:00 PM",
-     "end": "4:00 PM",
-     "note": ""
-    }
-   ],
-   "prefs": [
-    {
-     "name": "Veteran with Certificate of Preference",
-     "description": "For households in which at least one member is a veteran and at least one member holds a Certificate of Preference from the former San Francisco Redevelopment Agency. COP holders were displaced by Agency action generally during the 1960s and 1970s. Descendants of someone who was displaced are not eligible to receive COP priority for this listing.",
-     "url": "http://sfmohcd.org/certificate-preference"
-    },
-    {
-     "name": "Certificate of Preference (COP)",
-     "description": "For households in which at least one member holds a Certificate of Preference from the former San Francisco Redevelopment Agency. COP holders were displaced by Agency action generally during the 1960s and 1970s. Descendants of someone who was displaced are not eligible to receive COP priority for this listing.",
-     "url": "http://sfmohcd.org/certificate-preference"
-    },
-    {
-     "name": "Veteran with Displaced Tenant Housing Preference",
-     "description": "For households in which at least one member is a veteran and at least one member holds a Displaced Tenant Housing Preference Certificate. DTHP Certificate holders are tenants who were evicted through either an Ellis Act Eviction or an Owner Move In Eviction, have been displaced by a fire, or who will experience an unaffordable rent increase due to affordability restrictions expiring. Once all units reserved for this preference are filled, remaining DTHP holders will receive Live/Work preference, regardless of their current residence or work location.",
-     "url": "http://sfmohcd.org/displaced-tenant-housing-preference"
-    },
-    {
-     "name": "Displaced Tenant Housing Preference (DTHP)",
-     "description": "For households in which at least one member holds a Displaced Tenant Housing Preference Certificate. DTHP Certificate holders are tenants who were evicted through either an Ellis Act Eviction or an Owner Move In Eviction, have been displaced by a fire, or who will experience an unaffordable rent increase due to affordability restrictions expiring. Once all units reserved for this preference are filled, remaining DTHP holders will receive Live/Work preference, regardless of their current residence or work location.",
-     "url": "http://sfmohcd.org/displaced-tenant-housing-preference"
-    },
-    {
-     "name": "Veteran with Live or Work in San Francisco Preference",
-     "description": "For households in which at least one member is a veteran and at least one member lives or works in San Francisco. Requires submission of proof. Please note in order to claim Work Preference, the applicant currently work in San Francisco at least 75% of their working hours.",
-     "url": "http://sfmohcd.org/housing-preference-programs"
-    },
-    {
-     "name": "Live or Work in San Francisco Preference",
-     "description": "For households in which at least one member lives or works in San Francisco.  Requires submission of proof.  Please note in order to claim Work Preference, the applicant currently work in San Francisco at least 75% of their working hours.",
-     "url": "http://sfmohcd.org/housing-preference-programs"
-    }
-   ],
-   "units": [
-    {
-     "type": "2 BR",
-     "number": "TH-06",
-     "floor": "1",
-     "baths": 2,
-     "sqft": 914,
-     "price": 538617,
-     "priceWithParking": 538617,
-     "hoa": 743,
-     "hoaWithParking": 743,
-     "maxAmi": 120,
-     "minOccupancy": 2,
-     "maxOccupancy": null,
-     "status": "Available",
-     "availability": 1,
-     "reserved": false
-    }
-   ],
-   "lastModified": "2026-12-16T00:20:54.000+0000"
   },
   {
    "id": "a0W7y00000Kd9vxEAB",
