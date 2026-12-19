@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:00:07.104Z",
+ "updated": "2026-12-19T19:07:07.446Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -2559,7 +2559,7 @@
    "depositMax": 4086,
    "parking": "Waitlist BMR Parking. One space per BMR unit:\r\n55% AMI Units at $100 per month\r\n80% AMI Units at $175 per month\r\n110% AMI Units at $250 per month",
    "criteriaUrl": "https://media.api.sf.gov/documents/VENTANA_-_RESIDENT_SELECTION_PLAN_-_FAIR_CHANCE_ORDINANCE_FINAL_2026-05-07.pdf",
-   "lastModified": "2026-12-18T17:05:22.000+0000",
+   "lastModified": "2026-12-19T01:23:30.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6836,7 +6836,7 @@
    "depositMax": 2698,
    "parking": "No parking onsite",
    "criteriaUrl": "https://media.api.sf.gov/documents/1515_South_Van_Ness_-_Resident_Selection_Criteria_11.25.26_final.pdf",
-   "lastModified": "2026-12-19T14:07:24.000+0000",
+   "lastModified": "2026-12-19T18:59:03.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7198,7 +7198,7 @@
    "depositMax": 3181,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/72169/Turk_and_Eddy_-_RSC_AFHMP_5fjf60x.pdf",
-   "lastModified": "2026-12-19T11:34:35.000+0000",
+   "lastModified": "2026-12-19T18:26:55.000+0000",
    "units": [
     {
      "type": "Studio",
