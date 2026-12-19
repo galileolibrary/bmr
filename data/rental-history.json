@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:45:45.120Z",
+ "updated": "2026-12-19T00:30:10.452Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -728,7 +728,7 @@
    "depositMax": 4053,
    "parking": "One BMR Space available.  Parking will be offered to tenants in lottery rank order. Total 33 BMR parking spaces. \r\n\r\n$100 per month for 65% AMI units, $175 per month for 90% AMI units, and 130% AMI units.",
    "criteriaUrl": "https://api.sf.gov/documents/65145/1830_Alemany_Mission_RSC_FINAL_2026-10-29.pdf",
-   "lastModified": "2026-12-18T06:46:33.000+0000",
+   "lastModified": "2026-12-18T19:55:33.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -2101,7 +2101,7 @@
    "depositMax": 1546,
    "parking": "There is no BMR parking at this location",
    "criteriaUrl": "https://api.sf.gov/documents/62582/949_Post_Street_Resident_Selection_Criteria_FINAL_2026-08-27.pdf",
-   "lastModified": "2026-12-15T21:38:23.000+0000",
+   "lastModified": "2026-12-18T08:01:43.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -3241,7 +3241,7 @@
    "depositMax": 1000,
    "parking": "No parking available to residents",
    "criteriaUrl": "https://media.api.sf.gov/documents/Brightwell_West_-_Resident_Selection_Criteria_.pdf",
-   "lastModified": "2026-12-18T19:16:14.000+0000",
+   "lastModified": "2026-12-18T22:42:02.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -3678,7 +3678,7 @@
    "depositMax": 1587,
    "parking": "No BMR parking. Waitlist only $100 BMR parking fee.",
    "criteriaUrl": "https://api.sf.gov/documents/54792/Trinity_II_-_RESIDENT_SELECTION_PLAN_-_FAIR_CHANCE_ORDINANCE_FINAL_2026-04-17.pdf",
-   "lastModified": "2026-12-14T23:35:22.000+0000",
+   "lastModified": "2026-12-18T22:37:08.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4296,7 +4296,7 @@
    "depositMax": 2390,
    "parking": "No parking",
    "criteriaUrl": "https://media.api.sf.gov/documents/Lark_Landing_-_Resident_Selection_Criteria_2.3.26.pdf",
-   "lastModified": "2026-12-18T19:41:05.000+0000",
+   "lastModified": "2026-12-18T20:30:26.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4392,7 +4392,7 @@
      "sqftMin": 501,
      "sqftMax": 660,
      "count": 39,
-     "available": 2
+     "available": 1
     },
     {
      "type": "2 BR",
@@ -4424,7 +4424,7 @@
      "sqftMin": 501,
      "sqftMax": 646,
      "count": 23,
-     "available": 3
+     "available": 2
     },
     {
      "type": "3 BR",
@@ -4646,7 +4646,7 @@
    "depositMax": 4475,
    "parking": "No Parking On Site",
    "criteriaUrl": "https://media.api.sf.gov/documents/RQA_-_Affordable_-_San_Francisco_FINAL_2026-01-27.pdf",
-   "lastModified": "2026-12-14T20:12:45.000+0000",
+   "lastModified": "2026-12-18T22:41:44.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4971,7 +4971,7 @@
    "depositMax": 3466,
    "parking": "One parking space available for monthly rent $350.",
    "criteriaUrl": "https://api.sf.gov/documents/48739/300_Ocean_Ave._RSC_FINAL_2025-12-18.pdf",
-   "lastModified": "2026-12-16T21:52:18.000+0000",
+   "lastModified": "2026-12-18T21:47:30.000+0000",
    "units": [
     {
      "type": "1 BR",
@@ -6539,7 +6539,7 @@
    "depositMax": 1731,
    "parking": "$100 for 1 BMR space and $300 (stacker) or $375 (single) for 2nd space per month for 900 Folsom building. BMR waitlist only for 400 Clementina building. Applicants may obtain parking at market rate until a BMR parking space is available.",
    "criteriaUrl": "https://api.sf.gov/documents/38324/Resident_Selection_Criteria_-_Mosso_AHP-FINAL_03.13.2025.pdf",
-   "lastModified": "2026-12-17T17:58:51.000+0000",
+   "lastModified": "2026-12-18T20:48:43.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6766,7 +6766,7 @@
    "depositMax": null,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/71060/Mosaica_Senior_-_RSC_AFHMP.pdf",
-   "lastModified": "2026-12-18T18:25:18.000+0000",
+   "lastModified": "2026-12-18T20:59:51.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6836,7 +6836,7 @@
    "depositMax": 2698,
    "parking": "No parking onsite",
    "criteriaUrl": "https://media.api.sf.gov/documents/1515_South_Van_Ness_-_Resident_Selection_Criteria_11.25.26_final.pdf",
-   "lastModified": "2026-12-18T19:41:08.000+0000",
+   "lastModified": "2026-12-19T00:04:56.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7198,7 +7198,7 @@
    "depositMax": 3181,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/72169/Turk_and_Eddy_-_RSC_AFHMP_5fjf60x.pdf",
-   "lastModified": "2026-12-18T19:39:34.000+0000",
+   "lastModified": "2026-12-19T00:04:54.000+0000",
    "units": [
     {
      "type": "Studio",
