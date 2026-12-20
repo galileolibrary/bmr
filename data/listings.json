@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:00:44.983Z",
+ "updated": "2026-12-20T12:16:57.845Z",
  "source": "https://housing.sfgov.org/listings/for-sale",
  "count": 54,
  "listings": [
@@ -4617,6 +4617,7 @@
     "status": "closed",
     "url": null
    }
-  ]
+  ],
+  "stale": true
  }
 }
