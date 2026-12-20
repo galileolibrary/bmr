@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:24:43.346Z",
+ "updated": "2026-12-20T21:37:17.692Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -6766,7 +6766,7 @@
    "depositMax": null,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/71060/Mosaica_Senior_-_RSC_AFHMP.pdf",
-   "lastModified": "2026-12-20T04:09:09.000+0000",
+   "lastModified": "2026-12-20T20:05:31.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6836,7 +6836,7 @@
    "depositMax": 2698,
    "parking": "No parking onsite",
    "criteriaUrl": "https://media.api.sf.gov/documents/1515_South_Van_Ness_-_Resident_Selection_Criteria_11.25.26_final.pdf",
-   "lastModified": "2026-12-20T16:40:20.000+0000",
+   "lastModified": "2026-12-20T21:15:34.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7198,7 +7198,7 @@
    "depositMax": 3181,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/72169/Turk_and_Eddy_-_RSC_AFHMP_5fjf60x.pdf",
-   "lastModified": "2026-12-20T15:20:19.000+0000",
+   "lastModified": "2026-12-20T21:17:13.000+0000",
    "units": [
     {
      "type": "Studio",
