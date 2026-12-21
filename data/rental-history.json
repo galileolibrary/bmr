@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:37:17.692Z",
+ "updated": "2026-12-21T05:41:07.777Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -1767,7 +1767,7 @@
    "depositMax": 838,
    "parking": "No Parking",
    "criteriaUrl": "https://media.api.sf.gov/documents/3300_Mission_-_RSC_9.14.26_.pdf",
-   "lastModified": "2026-12-17T19:18:41.000+0000",
+   "lastModified": "2026-12-20T23:34:54.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -2101,7 +2101,7 @@
    "depositMax": 1546,
    "parking": "There is no BMR parking at this location",
    "criteriaUrl": "https://api.sf.gov/documents/62582/949_Post_Street_Resident_Selection_Criteria_FINAL_2026-08-27.pdf",
-   "lastModified": "2026-12-18T08:01:43.000+0000",
+   "lastModified": "2026-12-21T02:10:52.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4971,7 +4971,7 @@
    "depositMax": 3466,
    "parking": "One parking space available for monthly rent $350.",
    "criteriaUrl": "https://api.sf.gov/documents/48739/300_Ocean_Ave._RSC_FINAL_2025-12-18.pdf",
-   "lastModified": "2026-12-18T21:47:30.000+0000",
+   "lastModified": "2026-12-20T07:24:24.000+0000",
    "units": [
     {
      "type": "1 BR",
@@ -6766,7 +6766,7 @@
    "depositMax": null,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/71060/Mosaica_Senior_-_RSC_AFHMP.pdf",
-   "lastModified": "2026-12-20T20:05:31.000+0000",
+   "lastModified": "2026-12-21T04:40:06.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6836,7 +6836,7 @@
    "depositMax": 2698,
    "parking": "No parking onsite",
    "criteriaUrl": "https://media.api.sf.gov/documents/1515_South_Van_Ness_-_Resident_Selection_Criteria_11.25.26_final.pdf",
-   "lastModified": "2026-12-20T21:15:34.000+0000",
+   "lastModified": "2026-12-21T05:10:01.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7198,7 +7198,7 @@
    "depositMax": 3181,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/72169/Turk_and_Eddy_-_RSC_AFHMP_5fjf60x.pdf",
-   "lastModified": "2026-12-20T21:17:13.000+0000",
+   "lastModified": "2026-12-21T04:04:06.000+0000",
    "units": [
     {
      "type": "Studio",
