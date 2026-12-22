@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:14:16.790Z",
+ "updated": "2026-12-22T19:20:02.613Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -299,7 +299,7 @@
    "depositMax": 2174,
    "parking": "Parking is free. There are 29 residential parking spaces that are all currently reserved. The on-site management maintains a parking waitlist that residents may put their names on. No parking spaces are currently available and Waitlist only.",
    "criteriaUrl": "https://api.sf.gov/documents/65637/Resident_Selction_Plan_1101_Conneticut_FINAL_2026-10-29.pdf",
-   "lastModified": "2026-12-21T18:16:45.000+0000",
+   "lastModified": "2026-12-22T19:02:24.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -2101,7 +2101,7 @@
    "depositMax": 1546,
    "parking": "There is no BMR parking at this location",
    "criteriaUrl": "https://api.sf.gov/documents/62582/949_Post_Street_Resident_Selection_Criteria_FINAL_2026-08-27.pdf",
-   "lastModified": "2026-12-21T13:07:20.000+0000",
+   "lastModified": "2026-12-21T18:25:33.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -3575,7 +3575,7 @@
    "depositMax": 3550,
    "parking": "No parking onsite",
    "criteriaUrl": "https://api.sf.gov/documents/54903/235_Valencia_-_RESIDENT_SELECTION_PLAN_-_FAIR_CHANCE_ORDINANCE_FINAL_2026-04-21.pdf",
-   "lastModified": "2026-12-17T21:31:48.000+0000",
+   "lastModified": "2026-12-22T19:11:32.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4026,7 +4026,7 @@
    "depositMax": 1755.25,
    "parking": "BMR parking waitlist only. BMR parking fee $100/Month.",
    "criteriaUrl": "https://api.sf.gov/documents/53098/Potrero_1010_Rental_Criteria__FINAL_2026-03-25.pdf",
-   "lastModified": "2026-12-08T19:04:29.000+0000",
+   "lastModified": "2026-12-22T17:08:50.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4296,7 +4296,7 @@
    "depositMax": 2390,
    "parking": "No parking",
    "criteriaUrl": "https://media.api.sf.gov/documents/Lark_Landing_-_Resident_Selection_Criteria_2.3.26.pdf",
-   "lastModified": "2026-12-21T23:16:36.000+0000",
+   "lastModified": "2026-12-22T18:17:54.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4392,7 +4392,7 @@
      "sqftMin": 501,
      "sqftMax": 660,
      "count": 39,
-     "available": 1
+     "available": 0
     },
     {
      "type": "2 BR",
@@ -6766,7 +6766,7 @@
    "depositMax": null,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/71060/Mosaica_Senior_-_RSC_AFHMP.pdf",
-   "lastModified": "2026-12-22T10:03:15.000+0000",
+   "lastModified": "2026-12-22T18:43:50.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6836,7 +6836,7 @@
    "depositMax": 2698,
    "parking": "No parking onsite",
    "criteriaUrl": "https://media.api.sf.gov/documents/1515_South_Van_Ness_-_Resident_Selection_Criteria_11.25.26_final.pdf",
-   "lastModified": "2026-12-22T09:30:26.000+0000",
+   "lastModified": "2026-12-22T19:08:08.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7198,7 +7198,7 @@
    "depositMax": 3181,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/72169/Turk_and_Eddy_-_RSC_AFHMP_5fjf60x.pdf",
-   "lastModified": "2026-12-22T09:48:22.000+0000",
+   "lastModified": "2026-12-22T19:03:34.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7266,6 +7266,109 @@
     }
    ],
    "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-22"
+  },
+  "a0W7y00000Gsnk5EAB": {
+   "id": "a0W7y00000Gsnk5EAB",
+   "name": "855 Brannan Unit 238",
+   "building": "855 Brannan",
+   "address": "855 Brannan St",
+   "zip": "94103",
+   "neighborhood": "South of Market",
+   "yearBuilt": 2017,
+   "method": "lottery",
+   "listingType": "Standard Lottery",
+   "listingStatus": "Lease Up",
+   "tenure": "Re-rental",
+   "programType": "IH-RENTAL",
+   "dueDate": "2026-05-23T00:00:00.000+0000",
+   "lotteryDate": "2026-06-05T18:00:00.000+0000",
+   "lotteryResultsDate": "2026-06-08",
+   "unitsAvailable": 1,
+   "waitlist": {
+    "has": false,
+    "current": null,
+    "max": null,
+    "openings": 0
+   },
+   "educator": null,
+   "reservedFor": [],
+   "accessible": [],
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000Gsnk5EAB-5ae9415ecb319141c8444e7670f7d223.jpg",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000Gsnk5EAB",
+   "fee": 35,
+   "depositMin": 500,
+   "depositMax": 1932.25,
+   "parking": "Limit one parking space per household. Parking is offered to households in lottery rank order. 1 parking space is available for $100/month.",
+   "criteriaUrl": "https://api.sf.gov/documents/55962/855_Brannan_Rental_Criteria_FINAL_2026-05-13.pdf",
+   "lastModified": "2026-12-22T18:41:38.000+0000",
+   "units": [
+    {
+     "type": "Studio",
+     "rent": 1409,
+     "minIncomeMonthly": 2818,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2025,
+     "minOccupancy": 1,
+     "maxOccupancy": 2,
+     "reserved": false,
+     "sqftMin": 510,
+     "sqftMax": 668,
+     "count": 11,
+     "available": 0
+    },
+    {
+     "type": "1 BR",
+     "rent": 1587,
+     "minIncomeMonthly": 3174,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2025,
+     "minOccupancy": 1,
+     "maxOccupancy": 3,
+     "reserved": false,
+     "sqftMin": 631,
+     "sqftMax": 654,
+     "count": 21,
+     "available": 0
+    },
+    {
+     "type": "2 BR",
+     "rent": 1766,
+     "minIncomeMonthly": 3532,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2025,
+     "minOccupancy": 2,
+     "maxOccupancy": 5,
+     "reserved": false,
+     "sqftMin": 1010,
+     "sqftMax": 1053,
+     "count": 22,
+     "available": 1
+    },
+    {
+     "type": "3 BR",
+     "rent": 1943,
+     "minIncomeMonthly": 3886,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2025,
+     "minOccupancy": 3,
+     "maxOccupancy": 7,
+     "reserved": false,
+     "sqftMin": 1312,
+     "sqftMax": 1312,
+     "count": 1,
+     "available": 0
+    }
+   ],
+   "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22"
   }
  }

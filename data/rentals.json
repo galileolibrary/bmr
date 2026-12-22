@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T10:14:16.790Z",
+ "updated": "2026-12-22T19:20:02.613Z",
  "source": "https://housing.sfgov.org/listings/for-rent",
- "count": 53,
+ "count": 54,
  "listings": [
   {
    "id": "a0W7y00000LJEZREA5",
@@ -195,7 +195,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-22T09:48:22.000+0000"
+   "lastModified": "2026-12-22T19:03:34.000+0000"
   },
   {
    "id": "a0W7y00000L860vEAB",
@@ -295,7 +295,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-22T10:03:15.000+0000"
+   "lastModified": "2026-12-22T18:43:50.000+0000"
   },
   {
    "id": "a0W7y00000LWcPREA1",
@@ -747,7 +747,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-22T09:30:26.000+0000"
+   "lastModified": "2026-12-22T19:08:08.000+0000"
   },
   {
    "id": "a0W7y00000L5DdFEAV",
@@ -1507,7 +1507,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-21T18:16:45.000+0000"
+   "lastModified": "2026-12-22T19:02:24.000+0000"
   },
   {
    "id": "a0W7y00000L0PAPEA3",
@@ -4163,7 +4163,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-21T13:07:20.000+0000"
+   "lastModified": "2026-12-21T18:25:33.000+0000"
   },
   {
    "id": "a0W7y00000IsX4fEAF",
@@ -5296,6 +5296,187 @@
    "lastModified": "2026-12-04T21:31:16.000+0000"
   },
   {
+   "id": "a0W7y00000Gsnk5EAB",
+   "name": "855 Brannan Unit 238",
+   "building": "855 Brannan",
+   "address": "855 Brannan St",
+   "zip": "94103",
+   "neighborhood": "South of Market",
+   "yearBuilt": 2017,
+   "method": "lottery",
+   "listingType": "Standard Lottery",
+   "listingStatus": "Lease Up",
+   "tenure": "Re-rental",
+   "programType": "IH-RENTAL",
+   "dueDate": "2026-05-23T00:00:00.000+0000",
+   "lotteryDate": "2026-06-05T18:00:00.000+0000",
+   "lotteryResultsDate": "2026-06-08",
+   "unitsAvailable": 1,
+   "waitlist": {
+    "has": false,
+    "current": null,
+    "max": null,
+    "openings": 0
+   },
+   "educator": null,
+   "reservedFor": [],
+   "accessible": [],
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000Gsnk5EAB-5ae9415ecb319141c8444e7670f7d223.jpg",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000Gsnk5EAB",
+   "fee": 35,
+   "depositMin": 500,
+   "depositMax": 1932.25,
+   "utilities": "Renter pays: PG&E, Telephone, Cable, and Internet",
+   "parking": "Limit one parking space per household. Parking is offered to households in lottery rank order. 1 parking space is available for $100/month.",
+   "credit": "Credit History - If an applicant has a derogatory credit history that includes an Equifax VantageScore 4.0 of 620 or lower (not to be confused with a FICO or other generic consumer score) and meets the following factors a higher deposit of one month’s rent will be required: the maximum number of derogatory accounts cannot exceed 25%; the maximum balance of unpaid accounts, including past due accounts, cannot exceed $2500. If not, the application will be denied. Student debt, medical-related collections, lack of credit, or resolved bankruptcy is not a reason for denial. A bankruptcy in process will result in denial of the application. 7 years of credit history are reviewed, but the most recent 3 years are more heavily weighted. \r\n\r\nIf you receive a government rent subsidy, you have the option of providing verifiable alternative evidence of your ability to pay your portion of the rent including, but not limited to, government benefit payments, pay records, and bank statements, as an alternative to our consideration of your credit report. In the case of denial based on credit history, an applicant may acquire a lease guarantor for the first year, whose Equifax VantageScore 4.0 exceeds 650 and has a monthly income of three times the monthly rent. Mitigating circumstances will be taken into consideration.\r\n\r\nLease Guarantor – In the case of denial based on credit, income, or rental history, an applicant may acquire a lease guarantor. For a guarantor to qualify they must pay an application fee of $35 and complete a paper application for a credit, income, and background screening. To qualify, the applying guarantor will be screened and must have a Equifax AdvantageScore 4.0 of at least 650 and a monthly income of at least three times the monthly rent. A lease guarantor will enter into a guaranty agreement with the property, unconditionally and irrevocably guaranteeing the property the full and prompt payment of all obligations as and when the same become due and payable under the lease. If the renter demonstrates good standing in their rental history for their 12-month lease period, upon recertification a guarantor will not be required for renewal.",
+   "eviction": "Depending on the results of the credit report, applicants may be required to provide proof of satisfactory residential history such as recent rental history. More than 6 late or returned payments within the last 12 months will result in a denial. Rental history verification will only be for documented lease violations and for-cause evictions (no fault evictions will not be held against a household). No more than 3 years of rental history will be reviewed. Mitigating circumstances will be taken into consideration.",
+   "criteriaUrl": "https://api.sf.gov/documents/55962/855_Brannan_Rental_Criteria_FINAL_2026-05-13.pdf",
+   "requiredDocs": "Equity Residential Application for Rental, application fee, photo identification, additional documentation to verify household assets and income.",
+   "amenities": "24-hour Fitness Center, Fitness and Group Fitness Rooms, Resident Lounge and Kitchen, Private Redwood Grove Courtyard, Rooftop Deck with Fire Pits and BBQs, Garden Mews with Dog Run, City Views from Rooftop Deck, Package Room with Attendant, Bike Storage Available, Dog Spa, Game Room, Partially Solar Powered Common Areas, Peet's Coffee On-Site, Club Pilates On-Site, Stretch Lab On-Site",
+   "notes": "",
+   "prefs": [
+    {
+     "name": "Veteran with Certificate of Preference",
+     "description": ""
+    },
+    {
+     "name": "Certificate of Preference (COP)",
+     "description": ""
+    },
+    {
+     "name": "Veteran with Live or Work in San Francisco Preference",
+     "description": ""
+    },
+    {
+     "name": "Live or Work in San Francisco Preference",
+     "description": ""
+    }
+   ],
+   "units": [
+    {
+     "type": "Studio",
+     "rent": 1409,
+     "minIncomeMonthly": 2818,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2025,
+     "minOccupancy": 1,
+     "maxOccupancy": 2,
+     "reserved": false,
+     "sqftMin": 510,
+     "sqftMax": 668,
+     "count": 11,
+     "available": 0,
+     "maxIncome": [
+      60000,
+      68600,
+      77150,
+      85700,
+      92550,
+      99450,
+      106300,
+      113150,
+      120000,
+      126850,
+      133750,
+      140600
+     ]
+    },
+    {
+     "type": "1 BR",
+     "rent": 1587,
+     "minIncomeMonthly": 3174,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2025,
+     "minOccupancy": 1,
+     "maxOccupancy": 3,
+     "reserved": false,
+     "sqftMin": 631,
+     "sqftMax": 654,
+     "count": 21,
+     "available": 0,
+     "maxIncome": [
+      60000,
+      68600,
+      77150,
+      85700,
+      92550,
+      99450,
+      106300,
+      113150,
+      120000,
+      126850,
+      133750,
+      140600
+     ]
+    },
+    {
+     "type": "2 BR",
+     "rent": 1766,
+     "minIncomeMonthly": 3532,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2025,
+     "minOccupancy": 2,
+     "maxOccupancy": 5,
+     "reserved": false,
+     "sqftMin": 1010,
+     "sqftMax": 1053,
+     "count": 22,
+     "available": 1,
+     "maxIncome": [
+      60000,
+      68600,
+      77150,
+      85700,
+      92550,
+      99450,
+      106300,
+      113150,
+      120000,
+      126850,
+      133750,
+      140600
+     ]
+    },
+    {
+     "type": "3 BR",
+     "rent": 1943,
+     "minIncomeMonthly": 3886,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2025,
+     "minOccupancy": 3,
+     "maxOccupancy": 7,
+     "reserved": false,
+     "sqftMin": 1312,
+     "sqftMax": 1312,
+     "count": 1,
+     "available": 0,
+     "maxIncome": [
+      60000,
+      68600,
+      77150,
+      85700,
+      92550,
+      99450,
+      106300,
+      113150,
+      120000,
+      126850,
+      133750,
+      140600
+     ]
+    }
+   ],
+   "lastModified": "2026-12-22T18:41:38.000+0000"
+  },
+  {
    "id": "a0W7y00000GpWXhEAN",
    "name": "Brick + Iron Lofts at Dogpatch Unit E317",
    "building": "Brick and Iron Lofts at Dogpatch",
@@ -6345,7 +6526,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-17T21:31:48.000+0000"
+   "lastModified": "2026-12-22T19:11:32.000+0000"
   },
   {
    "id": "a0W7y00000GW1PZEA1",
@@ -7239,7 +7420,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-08T19:04:29.000+0000"
+   "lastModified": "2026-12-22T17:08:50.000+0000"
   },
   {
    "id": "a0W7y00000G2JIHEA3",
@@ -7643,7 +7824,7 @@
      "sqftMin": 501,
      "sqftMax": 660,
      "count": 39,
-     "available": 1,
+     "available": 0,
      "maxIncome": [
       65450,
       74800,
@@ -7780,7 +7961,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-21T23:16:36.000+0000"
+   "lastModified": "2026-12-22T18:17:54.000+0000"
   },
   {
    "id": "a0W7y00000Fc04oEAB",
