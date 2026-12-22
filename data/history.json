@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:22:41.856Z",
+ "updated": "2026-12-22T00:36:33.922Z",
  "listings": {
   "a0W7y00000LDjZZEA1": {
    "id": "a0W7y00000LDjZZEA1",
@@ -80,7 +80,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-18T00:28:35.000+0000",
+   "lastModified": "2026-12-21T23:33:31.000+0000",
    "firstSeen": "2026-11-12",
    "lastSeen": "2026-12-21"
   },
@@ -246,7 +246,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-17T23:12:29.000+0000",
+   "lastModified": "2026-12-21T19:27:13.000+0000",
    "firstSeen": "2026-11-12",
    "lastSeen": "2026-12-21"
   },
@@ -319,7 +319,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-17T23:30:01.000+0000",
+   "lastModified": "2026-12-21T19:27:34.000+0000",
    "firstSeen": "2026-11-12",
    "lastSeen": "2026-12-21"
   },
@@ -2740,7 +2740,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-21T01:33:04.000+0000",
+   "lastModified": "2026-12-21T22:11:34.000+0000",
    "firstSeen": "2026-11-12",
    "lastSeen": "2026-12-21"
   },
@@ -4027,7 +4027,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-18T03:46:34.000+0000",
+   "lastModified": "2026-12-22T00:02:36.000+0000",
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-21"
   },
@@ -4049,7 +4049,7 @@
    "unitsAvailable": 1,
    "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000Lv105EAB-c51366ece364cb8a4a375ff2444b5a6c.jpg",
    "url": "https://housing.sfgov.org/listings/a0W7y00000Lv105EAB",
-   "mlsUrl": "https://sfarnet.rapmls.com/Handlers/Workspace/EmailHandler.ashx?hidMLS=SFAR&action=read&memberNumber=803330&packageId=575127&emailAddress=Mike@GroupMB.com",
+   "mlsUrl": "https://sfarnet.rapmls.com/share/SFAR/AQE1GaJrFo3esPqHEfGxwwBQVr2lvw",
    "parking": "No parking space",
    "buildingParkingCost": null,
    "waivers": {
@@ -4110,7 +4110,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-18T20:39:41.000+0000",
+   "lastModified": "2026-12-21T19:02:29.000+0000",
    "firstSeen": "2026-12-18",
    "lastSeen": "2026-12-21"
   }

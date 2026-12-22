@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:41:07.777Z",
+ "updated": "2026-12-22T00:36:33.922Z",
  "source": "https://housing.sfgov.org/listings/for-sale",
  "count": 54,
  "listings": [
@@ -21,7 +21,7 @@
    "unitsAvailable": 1,
    "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000Lv105EAB-c51366ece364cb8a4a375ff2444b5a6c.jpg",
    "url": "https://housing.sfgov.org/listings/a0W7y00000Lv105EAB",
-   "mlsUrl": "https://sfarnet.rapmls.com/Handlers/Workspace/EmailHandler.ashx?hidMLS=SFAR&action=read&memberNumber=803330&packageId=575127&emailAddress=Mike@GroupMB.com",
+   "mlsUrl": "https://sfarnet.rapmls.com/share/SFAR/AQE1GaJrFo3esPqHEfGxwwBQVr2lvw",
    "parking": "No parking space",
    "buildingParkingCost": null,
    "appliances": "Refrigerator, microwave, stove, dishwasher, washer & dryer, disposal.",
@@ -112,7 +112,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-18T20:39:41.000+0000"
+   "lastModified": "2026-12-21T19:02:29.000+0000"
   },
   {
    "id": "a0W7y00000LVNHBEA5",
@@ -241,7 +241,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-18T03:46:34.000+0000"
+   "lastModified": "2026-12-22T00:02:36.000+0000"
   },
   {
    "id": "a0W7y00000LRqo1EAD",
@@ -463,7 +463,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-18T00:28:35.000+0000"
+   "lastModified": "2026-12-21T23:33:31.000+0000"
   },
   {
    "id": "a0W7y00000L5D3lEAF",
@@ -685,7 +685,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-17T23:12:29.000+0000"
+   "lastModified": "2026-12-21T19:27:13.000+0000"
   },
   {
    "id": "a0W7y00000L6ntBEAR",
@@ -786,7 +786,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-17T23:30:01.000+0000"
+   "lastModified": "2026-12-21T19:27:34.000+0000"
   },
   {
    "id": "a0W7y00000LI5TNEA1",
@@ -3469,7 +3469,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-21T01:33:04.000+0000"
+   "lastModified": "2026-12-21T22:11:34.000+0000"
   },
   {
    "id": "a0W7y00000G3iMfEAJ",
