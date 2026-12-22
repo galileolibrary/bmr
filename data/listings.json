@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:36:33.922Z",
+ "updated": "2026-12-22T10:14:16.790Z",
  "source": "https://housing.sfgov.org/listings/for-sale",
  "count": 54,
  "listings": [
@@ -1556,12 +1556,12 @@
      "number": "C101",
      "floor": "1",
      "baths": 1,
-     "sqft": 684,
-     "price": 399999,
-     "priceWithParking": 399999,
+     "sqft": 608,
+     "price": 399000,
+     "priceWithParking": 399000,
      "hoa": 898,
      "hoaWithParking": 898,
-     "maxAmi": 140,
+     "maxAmi": 120,
      "minOccupancy": 1,
      "maxOccupancy": null,
      "status": "Available",

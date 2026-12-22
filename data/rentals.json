@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T00:36:33.922Z",
+ "updated": "2026-12-22T10:14:16.790Z",
  "source": "https://housing.sfgov.org/listings/for-rent",
- "count": 54,
+ "count": 53,
  "listings": [
   {
    "id": "a0W7y00000LJEZREA5",
@@ -195,7 +195,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-22T00:11:12.000+0000"
+   "lastModified": "2026-12-22T09:48:22.000+0000"
   },
   {
    "id": "a0W7y00000L860vEAB",
@@ -295,7 +295,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-21T22:33:29.000+0000"
+   "lastModified": "2026-12-22T10:03:15.000+0000"
   },
   {
    "id": "a0W7y00000LWcPREA1",
@@ -747,7 +747,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-22T00:11:26.000+0000"
+   "lastModified": "2026-12-22T09:30:26.000+0000"
   },
   {
    "id": "a0W7y00000L5DdFEAV",
@@ -5038,187 +5038,6 @@
    "lastModified": "2026-12-21T19:28:07.000+0000"
   },
   {
-   "id": "a0W7y00000GzbSrEAJ",
-   "name": "Argenta Unit 808",
-   "building": "Argenta",
-   "address": "1 Polk Street",
-   "zip": "94102",
-   "neighborhood": "Tenderloin",
-   "yearBuilt": 2008,
-   "method": "lottery",
-   "listingType": "Standard Lottery",
-   "listingStatus": "Lease Up",
-   "tenure": "Re-rental",
-   "programType": "IH-RENTAL",
-   "dueDate": "2026-06-06T00:00:00.000+0000",
-   "lotteryDate": "2026-06-18T18:00:00.000+0000",
-   "lotteryResultsDate": "2026-06-22",
-   "unitsAvailable": 1,
-   "waitlist": {
-    "has": false,
-    "current": null,
-    "max": null,
-    "openings": 0
-   },
-   "educator": null,
-   "reservedFor": [],
-   "accessible": [],
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000GzbSrEAJ-27825a9b03d61ad570d81931e0f991a9.jpg",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000GzbSrEAJ",
-   "fee": 35,
-   "depositMin": 900,
-   "depositMax": 3343,
-   "utilities": "Tenant pays: PG&E",
-   "parking": "BMR Parking available $100 per month",
-   "credit": "A credit report indicating a current FICO score of at least 620 or higher with financial responsibilities and a comprehensive unlawful detainer check will be obtained for each adult applicant. There must be no judgments, no accounts rated over 90 days delinquent or a bankruptcy within the previous one year for an acceptable credit report.\r\n\r\nA credit score below 620 where the report contains no judgements, no accounts rated over 90 days delinquent or a bankruptcy within the previous one year may be granted a conditional credit approval with the applicant securing a lease guarantor.\r\n\t\t\r\nGuarantors are required to have a verified income at least 3 times the rent, undergo a credit check and landlord verification. Whilst there is no credit score requirement any negative rental history payments will be taken into consideration.\r\n\r\nA credit score below 620 where the report contains any judgments, any accounts rated over 90 days delinquent or a bankruptcy within the previous one year, unless satisfactorily explained, will result in a disqualification. Mitigating circumstances will be reviewed by ownership.\r\n\r\nApplicant will not be denied for not having any credit history. Medical debt and/or student debt will not be held against an applicant. Debts amounts under $2500 will not be held against an applicant. Applicants must demonstrate ability to meet all monthly financial obligations. All income/assets will be verified in writing from the income/asset sources on appropriate income verification forms.",
-   "eviction": "Both the current and previous landlords (going back three years) will be contacted for information concerning the applicant's history of complying with lease requirements, including any documented lease violations and For Cause evictions. Ellis Act or Owner Move In evictions will not be held against an applicant.",
-   "criteriaUrl": "https://media.api.sf.gov/documents/Argenta_-_RESIDENT_SELECTION_CRITERIA.pdf",
-   "requiredDocs": "Post-Lottery Application",
-   "amenities": "o In Unit laundry\r\no Resident Gym\r\no Resident Lounge \r\no Resident Terrace \r\no Balcony",
-   "notes": "",
-   "prefs": [
-    {
-     "name": "Veteran with Certificate of Preference",
-     "description": ""
-    },
-    {
-     "name": "Certificate of Preference (COP)",
-     "description": ""
-    },
-    {
-     "name": "Veteran with Live or Work in San Francisco Preference",
-     "description": ""
-    },
-    {
-     "name": "Live or Work in San Francisco Preference",
-     "description": ""
-    }
-   ],
-   "units": [
-    {
-     "type": "1 BR",
-     "rent": 2366,
-     "minIncomeMonthly": 4732,
-     "rentPercentIncome": null,
-     "maxAmi": 80,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2025,
-     "minOccupancy": 1,
-     "maxOccupancy": 3,
-     "reserved": false,
-     "sqftMin": 609,
-     "sqftMax": 855,
-     "count": 4,
-     "available": 0,
-     "maxIncome": [
-      87300,
-      99750,
-      112200,
-      124700,
-      134650,
-      144650,
-      154600,
-      164550,
-      174550,
-      184500,
-      194500,
-      204500
-     ]
-    },
-    {
-     "type": "2 BR",
-     "rent": 2642,
-     "minIncomeMonthly": 5284,
-     "rentPercentIncome": null,
-     "maxAmi": 80,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2025,
-     "minOccupancy": 2,
-     "maxOccupancy": 5,
-     "reserved": false,
-     "sqftMin": 950,
-     "sqftMax": 950,
-     "count": 1,
-     "available": 0,
-     "maxIncome": [
-      87300,
-      99750,
-      112200,
-      124700,
-      134650,
-      144650,
-      154600,
-      164550,
-      174550,
-      184500,
-      194500,
-      204500
-     ]
-    },
-    {
-     "type": "1 BR",
-     "rent": 2914,
-     "minIncomeMonthly": 5828,
-     "rentPercentIncome": null,
-     "maxAmi": 100,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2025,
-     "minOccupancy": 1,
-     "maxOccupancy": 3,
-     "reserved": false,
-     "sqftMin": 609,
-     "sqftMax": 822,
-     "count": 2,
-     "available": 0,
-     "maxIncome": [
-      109100,
-      124700,
-      140250,
-      155850,
-      168300,
-      180800,
-      193250,
-      205700,
-      218200,
-      230650,
-      243150,
-      255600
-     ]
-    },
-    {
-     "type": "2 BR",
-     "rent": 3343,
-     "minIncomeMonthly": 6686,
-     "rentPercentIncome": null,
-     "maxAmi": 100,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2025,
-     "minOccupancy": 2,
-     "maxOccupancy": 5,
-     "reserved": false,
-     "sqftMin": 1267,
-     "sqftMax": 1374,
-     "count": 2,
-     "available": 0,
-     "maxIncome": [
-      109100,
-      124700,
-      140250,
-      155850,
-      168300,
-      180800,
-      193250,
-      205700,
-      218200,
-      230650,
-      243150,
-      255600
-     ]
-    }
-   ],
-   "lastModified": "2026-10-20T16:30:20.000+0000"
-  },
-  {
    "id": "a0W7y00000H4wrdEAB",
    "name": "Windsor at Dogpatch Units 301 334 432",
    "building": "Windsor at Dogpatch",
@@ -6737,7 +6556,7 @@
      "sqftMin": 456,
      "sqftMax": 456,
      "count": 1,
-     "available": 1,
+     "available": 0,
      "maxIncome": [
       87300,
       99750,
