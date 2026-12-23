@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T09:59:53.472Z",
+ "updated": "2026-12-23T18:59:46.696Z",
  "source": "https://housing.sfgov.org/listings/for-rent",
- "count": 53,
+ "count": 54,
  "listings": [
   {
    "id": "a0W7y00000LJEZREA5",
@@ -195,7 +195,196 @@
      ]
     }
    ],
-   "lastModified": "2026-12-23T09:46:06.000+0000"
+   "lastModified": "2026-12-23T18:37:32.000+0000"
+  },
+  {
+   "id": "a0W7y00000LumPFEAZ",
+   "name": "Astella Units 115 135",
+   "building": "Astella",
+   "address": "975 Bryant St",
+   "zip": "94103",
+   "neighborhood": "South of Market",
+   "yearBuilt": 2021,
+   "method": "lottery",
+   "listingType": "Standard Lottery",
+   "listingStatus": "Active",
+   "tenure": "Re-rental",
+   "programType": "IH-RENTAL",
+   "dueDate": "2026-12-31T01:00:00.000+0000",
+   "lotteryDate": "2027-01-13T19:00:00.000+0000",
+   "lotteryResultsDate": "2027-01-14",
+   "unitsAvailable": 2,
+   "waitlist": {
+    "has": false,
+    "current": null,
+    "max": null,
+    "openings": 0
+   },
+   "educator": null,
+   "reservedFor": [],
+   "accessible": [],
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LumPFEAZ-c3c4a2bf7925f6e940ad7ea1039de7ba.jpg",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LumPFEAZ",
+   "fee": 35,
+   "depositMin": 500,
+   "depositMax": 2229,
+   "utilities": "Tenant pays: Cable, Internet, and Telephone",
+   "parking": "BMR parking available: $100/month for standard space and $150/month for electric vehicle space. There is total of 22 BMR parking spaces (19 standard spaces and 3 electric vehicle parking spaces).",
+   "credit": "CREDIT SCREENING (excluding student loans and medical accounts) An applicant with an unsatisfactory credit report will be disqualified . An applicant without any credit history may be requested to submit 4 most recent months of satisfactory account statements for recurring bills such as, including but not limited to, phone service, utilities, and/or credit cards. \r\n•\tCollection accounts totaling $2500 or more, including utility accounts (regardless of status), will result in disqualification of the rental application. \r\n•\tAll utility collection accounts within the last 2 years must be paid in full and confirmation presented with the application in order to be approved. \r\n•\tAn applicant whose credit report contains 3 negative credit items may be approved subject to an additional deposit, which is equal to one month's rent. \r\n•\tOpen Bankruptcy repossession within the last 2 years may be grounds for disqualification of the application or may require an additional deposit for approval. \r\n•\tRental housing debt or collections totaling $2500 or more within the last 2 years will result in disqualification of the application. \r\n•\tAny unresolved tax liens will negatively impact the overall applicant screening result \r\n•\tMitigating Circumstances apply \r\n\r\nGuarantors: Acceptable guarantors must reside in the United States and qualify in each of the above categories. An additional deposit, which is equal to one month’s rent may be accepted if a qualified guarantor is not available. If a guarantor is required, guarantor’s income must be 3 times the tenant paid rental amount.",
+   "eviction": "All occupants 18 and over (except first-time renters) must have at least 12 months of verifiable and positive residency history immediately preceding application. Verification must be performed by a third-party entity. Verification by an individual will not be accepted unless proof of payments on a timely basis is included. \r\n•\tFirst-time renters or applicants with no verifiable residency history will require payment of an additional deposit, which is equal to one month’s rent or acceptable guarantor in lieu of immediate past rental history. \r\n•\tResidency history in the past 2 years that includes: prior evictions, 3 late payments, returned checks, documented poor housekeeping, documented conduct disturbing the rights and comforts of other residents, documented unauthorized occupants, documented property damage or documented failure to adhere to the policies and regulations of the community or management company will result in disqualification of the application. \r\n•\tEllis Act or Owner Move In evictions will not be held against an applicant. \r\n•\tLandlord reference indicating the landlord would not re-let to the applicant due to documented lease violation is grounds for disqualification of the application. \r\n•\tMitigating Circumstances apply",
+   "criteriaUrl": "https://api.sf.gov/documents/73431/Astella-_BMR_Qualification_Criteria_FINAL_2026-12-17.pdf",
+   "requiredDocs": "Building Application, Copy of Driver License or Government issued ID, Proof of Income",
+   "amenities": "In Unit Washer and Dryer, Clubhouse, Coworking Space, Pet Spa, Rooftop, Parcel Room, Courtyard BBQ, 24 hr Fitness Center, Bike storage, Parking and EV parking",
+   "notes": "",
+   "prefs": [
+    {
+     "name": "Veteran with Certificate of Preference",
+     "description": ""
+    },
+    {
+     "name": "Certificate of Preference (COP)",
+     "description": ""
+    },
+    {
+     "name": "Veteran with Displaced Tenant Housing Preference",
+     "description": ""
+    },
+    {
+     "name": "Displaced Tenant Housing Preference (DTHP)",
+     "description": ""
+    },
+    {
+     "name": "Veteran with Live or Work in San Francisco Preference",
+     "description": ""
+    },
+    {
+     "name": "Live or Work in San Francisco Preference",
+     "description": ""
+    }
+   ],
+   "units": [
+    {
+     "type": "Studio",
+     "rent": 1560,
+     "minIncomeMonthly": 3120,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 2,
+     "reserved": false,
+     "sqftMin": 394,
+     "sqftMax": 471,
+     "count": 6,
+     "available": 2,
+     "maxIncome": [
+      62400,
+      71350,
+      80250,
+      89150,
+      96300,
+      103450,
+      110550,
+      117650,
+      124800,
+      131950,
+      139100,
+      146200
+     ]
+    },
+    {
+     "type": "1 BR",
+     "rent": 1784,
+     "minIncomeMonthly": 3568,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 3,
+     "reserved": false,
+     "sqftMin": 571,
+     "sqftMax": 654,
+     "count": 12,
+     "available": 0,
+     "maxIncome": [
+      62400,
+      71350,
+      80250,
+      89150,
+      96300,
+      103450,
+      110550,
+      117650,
+      124800,
+      131950,
+      139100,
+      146200
+     ]
+    },
+    {
+     "type": "2 BR",
+     "rent": 2006,
+     "minIncomeMonthly": 4012,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 2,
+     "maxOccupancy": 5,
+     "reserved": false,
+     "sqftMin": 811,
+     "sqftMax": 965,
+     "count": 11,
+     "available": 0,
+     "maxIncome": [
+      62400,
+      71350,
+      80250,
+      89150,
+      96300,
+      103450,
+      110550,
+      117650,
+      124800,
+      131950,
+      139100,
+      146200
+     ]
+    },
+    {
+     "type": "3 BR",
+     "rent": 2229,
+     "minIncomeMonthly": 4458,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 3,
+     "maxOccupancy": 7,
+     "reserved": false,
+     "sqftMin": 1050,
+     "sqftMax": 1050,
+     "count": 1,
+     "available": 0,
+     "maxIncome": [
+      62400,
+      71350,
+      80250,
+      89150,
+      96300,
+      103450,
+      110550,
+      117650,
+      124800,
+      131950,
+      139100,
+      146200
+     ]
+    }
+   ],
+   "lastModified": "2026-12-23T18:41:37.000+0000"
   },
   {
    "id": "a0W7y00000L860vEAB",
@@ -747,7 +936,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-23T01:11:22.000+0000"
+   "lastModified": "2026-12-23T17:28:04.000+0000"
   },
   {
    "id": "a0W7y00000L5DdFEAV",
@@ -2955,7 +3144,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-23T04:23:37.000+0000"
+   "lastModified": "2026-12-23T17:33:55.000+0000"
   },
   {
    "id": "a0W7y00000JdZxREAV",
@@ -3615,7 +3804,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-22T05:57:48.000+0000"
+   "lastModified": "2026-12-23T18:28:28.000+0000"
   },
   {
    "id": "a0W7y00000JRv5hEAD",
@@ -4872,7 +5061,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-22T17:00:16.000+0000"
+   "lastModified": "2026-12-23T16:45:51.000+0000"
   },
   {
    "id": "a0W7y00000H4wrdEAB",
@@ -5311,7 +5500,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-22T18:41:38.000+0000"
+   "lastModified": "2026-12-22T22:39:03.000+0000"
   },
   {
    "id": "a0W7y00000GpWXhEAN",
@@ -5647,7 +5836,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-21T22:57:30.000+0000"
+   "lastModified": "2026-12-23T18:35:48.000+0000"
   },
   {
    "id": "a0W7y00000GYsG5EAL",
@@ -7257,7 +7446,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-22T17:08:50.000+0000"
+   "lastModified": "2026-12-22T17:22:07.000+0000"
   },
   {
    "id": "a0W7y00000G2JIHEA3",
@@ -9942,7 +10131,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-16T20:16:10.000+0000"
+   "lastModified": "2026-12-23T18:41:47.000+0000"
   },
   {
    "id": "a0W7y000008EtsrEAC",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:59:53.472Z",
+ "updated": "2026-12-23T18:59:46.696Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -1307,7 +1307,7 @@
    "depositMax": 2426,
    "parking": "Luca contains 17 parking spaces reserved for DAHLIA units that will be available for free to residents. Spaces are limited to one per household, and parking is offered to households in lottery rank order. Assignments will be reassigned by lottery annually after the first year to allow all residents an opportunity to have an assigned parking space for a year at a time. Luca also has one bike room with space for 96 resident bikes.",
    "criteriaUrl": "https://media.api.sf.gov/documents/Luca_Resident_Selection_Criteria_9.25.26_final.pdf",
-   "lastModified": "2026-12-23T04:23:37.000+0000",
+   "lastModified": "2026-12-23T17:33:55.000+0000",
    "units": [
     {
      "type": "1 BR",
@@ -1767,7 +1767,7 @@
    "depositMax": 838,
    "parking": "No Parking",
    "criteriaUrl": "https://media.api.sf.gov/documents/3300_Mission_-_RSC_9.14.26_.pdf",
-   "lastModified": "2026-12-22T05:57:48.000+0000",
+   "lastModified": "2026-12-23T18:28:28.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -2559,7 +2559,7 @@
    "depositMax": 4086,
    "parking": "Waitlist BMR Parking. One space per BMR unit:\r\n55% AMI Units at $100 per month\r\n80% AMI Units at $175 per month\r\n110% AMI Units at $250 per month",
    "criteriaUrl": "https://media.api.sf.gov/documents/VENTANA_-_RESIDENT_SELECTION_PLAN_-_FAIR_CHANCE_ORDINANCE_FINAL_2026-05-07.pdf",
-   "lastModified": "2026-12-22T17:00:16.000+0000",
+   "lastModified": "2026-12-23T16:45:51.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -3138,7 +3138,7 @@
    "depositMax": 1766,
    "parking": "BMR Waitlist only. BMR parking fee $100 per month.",
    "criteriaUrl": "https://api.sf.gov/documents/55866/OM-_RESIDENT_SELECTION_PLAN_-_FAIR_CHANCE_ORDINANCE_FINAL_5-11-2026_Ogmu0SY.pdf",
-   "lastModified": "2026-12-21T22:57:30.000+0000",
+   "lastModified": "2026-12-23T18:35:48.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4026,7 +4026,7 @@
    "depositMax": 1755.25,
    "parking": "BMR parking waitlist only. BMR parking fee $100/Month.",
    "criteriaUrl": "https://api.sf.gov/documents/53098/Potrero_1010_Rental_Criteria__FINAL_2026-03-25.pdf",
-   "lastModified": "2026-12-22T17:08:50.000+0000",
+   "lastModified": "2026-12-22T17:22:07.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -5541,7 +5541,7 @@
    "depositMax": 3754,
    "parking": "BMR parking spaces available. BMR parking cost: \r\n•\t60% AMI units: $100 per month \r\n•\t80% AMI units: $175 per month \r\n•\t100-120% AMI units: $250 per month",
    "criteriaUrl": "https://api.sf.gov/documents/45963/Statement_of_Rental_Policy_-_388_Beale_Affordable_FINAL_2025-10-07.pdf",
-   "lastModified": "2026-12-16T20:16:10.000+0000",
+   "lastModified": "2026-12-23T18:41:47.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6836,7 +6836,7 @@
    "depositMax": 2698,
    "parking": "No parking onsite",
    "criteriaUrl": "https://media.api.sf.gov/documents/1515_South_Van_Ness_-_Resident_Selection_Criteria_11.25.26_final.pdf",
-   "lastModified": "2026-12-23T01:11:22.000+0000",
+   "lastModified": "2026-12-23T17:28:04.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7198,7 +7198,7 @@
    "depositMax": 3181,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/72169/Turk_and_Eddy_-_RSC_AFHMP_5fjf60x.pdf",
-   "lastModified": "2026-12-23T09:46:06.000+0000",
+   "lastModified": "2026-12-23T18:37:32.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7301,7 +7301,7 @@
    "depositMax": 1932.25,
    "parking": "Limit one parking space per household. Parking is offered to households in lottery rank order. 1 parking space is available for $100/month.",
    "criteriaUrl": "https://api.sf.gov/documents/55962/855_Brannan_Rental_Criteria_FINAL_2026-05-13.pdf",
-   "lastModified": "2026-12-22T18:41:38.000+0000",
+   "lastModified": "2026-12-22T22:39:03.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7369,6 +7369,109 @@
     }
    ],
    "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-23"
+  },
+  "a0W7y00000LumPFEAZ": {
+   "id": "a0W7y00000LumPFEAZ",
+   "name": "Astella Units 115 135",
+   "building": "Astella",
+   "address": "975 Bryant St",
+   "zip": "94103",
+   "neighborhood": "South of Market",
+   "yearBuilt": 2021,
+   "method": "lottery",
+   "listingType": "Standard Lottery",
+   "listingStatus": "Active",
+   "tenure": "Re-rental",
+   "programType": "IH-RENTAL",
+   "dueDate": "2026-12-31T01:00:00.000+0000",
+   "lotteryDate": "2027-01-13T19:00:00.000+0000",
+   "lotteryResultsDate": "2027-01-14",
+   "unitsAvailable": 2,
+   "waitlist": {
+    "has": false,
+    "current": null,
+    "max": null,
+    "openings": 0
+   },
+   "educator": null,
+   "reservedFor": [],
+   "accessible": [],
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LumPFEAZ-c3c4a2bf7925f6e940ad7ea1039de7ba.jpg",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LumPFEAZ",
+   "fee": 35,
+   "depositMin": 500,
+   "depositMax": 2229,
+   "parking": "BMR parking available: $100/month for standard space and $150/month for electric vehicle space. There is total of 22 BMR parking spaces (19 standard spaces and 3 electric vehicle parking spaces).",
+   "criteriaUrl": "https://api.sf.gov/documents/73431/Astella-_BMR_Qualification_Criteria_FINAL_2026-12-17.pdf",
+   "lastModified": "2026-12-23T18:41:37.000+0000",
+   "units": [
+    {
+     "type": "Studio",
+     "rent": 1560,
+     "minIncomeMonthly": 3120,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 2,
+     "reserved": false,
+     "sqftMin": 394,
+     "sqftMax": 471,
+     "count": 6,
+     "available": 2
+    },
+    {
+     "type": "1 BR",
+     "rent": 1784,
+     "minIncomeMonthly": 3568,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 3,
+     "reserved": false,
+     "sqftMin": 571,
+     "sqftMax": 654,
+     "count": 12,
+     "available": 0
+    },
+    {
+     "type": "2 BR",
+     "rent": 2006,
+     "minIncomeMonthly": 4012,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 2,
+     "maxOccupancy": 5,
+     "reserved": false,
+     "sqftMin": 811,
+     "sqftMax": 965,
+     "count": 11,
+     "available": 0
+    },
+    {
+     "type": "3 BR",
+     "rent": 2229,
+     "minIncomeMonthly": 4458,
+     "rentPercentIncome": null,
+     "maxAmi": 55,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 3,
+     "maxOccupancy": 7,
+     "reserved": false,
+     "sqftMin": 1050,
+     "sqftMax": 1050,
+     "count": 1,
+     "available": 0
+    }
+   ],
+   "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-23"
   }
  }
