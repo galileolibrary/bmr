@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:24:42.049Z",
+ "updated": "2026-12-23T09:59:53.472Z",
  "source": "https://housing.sfgov.org/listings/for-rent",
  "count": 53,
  "listings": [
@@ -195,7 +195,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-23T01:09:13.000+0000"
+   "lastModified": "2026-12-23T09:46:06.000+0000"
   },
   {
    "id": "a0W7y00000L860vEAB",
@@ -2955,7 +2955,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-23T00:43:23.000+0000"
+   "lastModified": "2026-12-23T04:23:37.000+0000"
   },
   {
    "id": "a0W7y00000JdZxREAV",
@@ -3697,7 +3697,7 @@
      "sqftMin": 1325,
      "sqftMax": 1457,
      "count": 19,
-     "available": 1,
+     "available": 0,
      "maxIncome": [
       56750,
       64850,
