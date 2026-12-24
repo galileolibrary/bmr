@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T01:29:01.471Z",
+ "updated": "2026-12-24T10:24:11.958Z",
  "source": "https://housing.sfgov.org/listings/for-rent",
- "count": 54,
+ "count": 53,
  "listings": [
   {
    "id": "a0W7y00000LJEZREA5",
@@ -195,7 +195,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-23T23:45:41.000+0000"
+   "lastModified": "2026-12-24T10:04:54.000+0000"
   },
   {
    "id": "a0W7y00000LumPFEAZ",
@@ -384,7 +384,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-24T01:18:13.000+0000"
+   "lastModified": "2026-12-24T09:42:42.000+0000"
   },
   {
    "id": "a0W7y00000L860vEAB",
@@ -3804,7 +3804,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-23T18:28:28.000+0000"
+   "lastModified": "2026-12-24T08:02:31.000+0000"
   },
   {
    "id": "a0W7y00000JRv5hEAD",
@@ -4355,127 +4355,6 @@
    "lastModified": "2026-12-23T01:08:13.000+0000"
   },
   {
-   "id": "a0W7y00000ImkxREAR",
-   "name": "750 Harrison Street Unit 301",
-   "building": "750 Harrison Street",
-   "address": "750 Harrison St",
-   "zip": "94107",
-   "neighborhood": "South of Market",
-   "yearBuilt": 2018,
-   "method": "lottery",
-   "listingType": "Standard Lottery",
-   "listingStatus": "Lease Up",
-   "tenure": "Re-rental",
-   "programType": "IH-RENTAL",
-   "dueDate": "2026-08-29T00:00:00.000+0000",
-   "lotteryDate": "2026-09-11T18:00:00.000+0000",
-   "lotteryResultsDate": "2026-09-14",
-   "unitsAvailable": 1,
-   "waitlist": {
-    "has": false,
-    "current": null,
-    "max": null,
-    "openings": 0
-   },
-   "educator": null,
-   "reservedFor": [],
-   "accessible": [],
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000ImkxREAR-9e119d0f900d5473a74e68c95bbd7be6.jpg",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000ImkxREAR",
-   "fee": 35,
-   "depositMin": 1054,
-   "depositMax": null,
-   "utilities": "Tenant pays: telephone, cable and internet, PG&E",
-   "parking": "No Parking",
-   "credit": "A credit report indicating a current FICO score of at least 620 or higher with financial responsibilities and a comprehensive unlawful detainer check will be obtained for each adult applicant. There must be no judgements; no accounts rated over 90 days delinquent or a bankruptcy within the previous one year for an acceptable credit report. \r\n\r\nA credit score below 620 rating where the report contains no judgements, no accounts rated over 90 days delinquent or a bankruptcy within the previous one year, the Landlord shall require one of the following options: \r\n• Lease Guarantor. While Guarantor is not entitled to live in the BMR Rental Unit, they would guarantee that the rent will be paid by the guarantor if the Resident is not able to pay. If the Resident demonstrates good standing for their rental payment history over the previous 12-month lease period, then upon \r\nrecertification the Landlord shall not require a guarantor for renewal of the \r\nlease. Guarantors can supplement income threshold only if guarantor is a CA \r\nresident. Guarantor must have greater than 700 credit score and make 3 times \r\nthe rent so they have ample funds for personal expenses as well. \r\n• Rent Insurance. The Landlord may secure rent guarantee insurance for tenants. \r\nThe fee may be passed through to the Resident but may not exceed five \r\npercent (5%) of the maximum rent amount. \r\n• Prepayment of Rent. The Landlord may allow the pre-payment of rent for 12 months. At the end of the pre-payment period, the Resident may \r\nchoose to either meet the Project’s minimum qualification requirements or \r\nenter into another pre-payment agreement with Landlord. \r\n\r\nA credit score below 620 where the report contains any judgments, any accounts rated over 90 days delinquent or a bankruptcy within the previous one year, unless satisfactorily explained, will result in a disqualification. \r\n\r\nApplicant will not be denied for not having any credit history. Medical debt and/or student debt will not be held against an applicant. Debt amounts under $2500 will not be held against an applicant. Applicant must demonstrate ability to meet all monthly financial obligations. \r\n\r\nThe Property Manager will also run an additional report via LexisNexis for \r\nJudgments & Liens and will look at the last three years of Applicant’s history.",
-   "eviction": "Both the current and previous landlords (going back three years) will be contacted for information concerning the applicant's history of complying with lease requirements, including any documented lease violations and For Cause evictions. Ellis Act or Owner Move In evictions will not be held against an applicant.",
-   "criteriaUrl": "https://api.sf.gov/documents/61874/750_Harrison_-_RESIDENT_SELECTION_PLAN_-_FAIR_CHANCE_ORDINANCE_FINAL_2026-08-13.pdf",
-   "requiredDocs": "Post lottery application",
-   "amenities": "Laundry room, Community Room, Rooftop deck, BBQ. Each unit includes a bathroom and a kitchen.",
-   "notes": "",
-   "prefs": [
-    {
-     "name": "Veteran with Certificate of Preference",
-     "description": ""
-    },
-    {
-     "name": "Certificate of Preference (COP)",
-     "description": ""
-    },
-    {
-     "name": "Veteran with Live or Work in San Francisco Preference",
-     "description": ""
-    },
-    {
-     "name": "Live or Work in San Francisco Preference",
-     "description": ""
-    }
-   ],
-   "units": [
-    {
-     "type": "SRO",
-     "rent": 1054,
-     "minIncomeMonthly": 2108,
-     "rentPercentIncome": null,
-     "maxAmi": 55,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2026,
-     "minOccupancy": 1,
-     "maxOccupancy": 1,
-     "reserved": false,
-     "sqftMin": 329,
-     "sqftMax": 388,
-     "count": 2,
-     "available": 0,
-     "maxIncome": [
-      62400,
-      71350,
-      80250,
-      89150,
-      96300,
-      103450,
-      110550,
-      117650,
-      124800,
-      131950,
-      139100,
-      146200
-     ]
-    },
-    {
-     "type": "SRO",
-     "rent": 1054,
-     "minIncomeMonthly": 2108,
-     "rentPercentIncome": null,
-     "maxAmi": 55,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2026,
-     "minOccupancy": 1,
-     "maxOccupancy": 2,
-     "reserved": false,
-     "sqftMin": 324,
-     "sqftMax": 345,
-     "count": 7,
-     "available": 0,
-     "maxIncome": [
-      62400,
-      71350,
-      80250,
-      89150,
-      96300,
-      103450,
-      110550,
-      117650,
-      124800,
-      131950,
-      139100,
-      146200
-     ]
-    }
-   ],
-   "lastModified": "2026-12-03T22:46:31.000+0000"
-  },
-  {
    "id": "a0W7y00000HvGO1EAN",
    "name": "3544 Taraval Street",
    "building": "3544 Taraval",
@@ -4585,7 +4464,7 @@
      "sqftMin": 677,
      "sqftMax": 677,
      "count": 2,
-     "available": 1,
+     "available": 0,
      "maxIncome": [
       91900,
       105050,
@@ -8515,7 +8394,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-23T22:15:25.000+0000"
+   "lastModified": "2026-12-24T06:37:43.000+0000"
   },
   {
    "id": "a0W7y00000FUN6bEAH",
