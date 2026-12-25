@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:33:25.280Z",
+ "updated": "2026-12-25T18:43:25.027Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -7198,7 +7198,7 @@
    "depositMax": 3181,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/72169/Turk_and_Eddy_-_RSC_AFHMP_5fjf60x.pdf",
-   "lastModified": "2026-12-25T06:20:24.000+0000",
+   "lastModified": "2026-12-25T17:44:52.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7404,7 +7404,7 @@
    "depositMax": 2229,
    "parking": "BMR parking available: $100/month for standard space and $150/month for electric vehicle space. There is total of 22 BMR parking spaces (19 standard spaces and 3 electric vehicle parking spaces).",
    "criteriaUrl": "https://api.sf.gov/documents/73431/Astella-_BMR_Qualification_Criteria_FINAL_2026-12-17.pdf",
-   "lastModified": "2026-12-25T10:04:29.000+0000",
+   "lastModified": "2026-12-25T18:24:39.000+0000",
    "units": [
     {
      "type": "Studio",
