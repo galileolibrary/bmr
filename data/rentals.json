@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T18:44:58.933Z",
+ "updated": "2026-12-25T01:20:23.702Z",
  "source": "https://housing.sfgov.org/listings/for-rent",
- "count": 53,
+ "count": 51,
  "listings": [
   {
    "id": "a0W7y00000LJEZREA5",
@@ -195,7 +195,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-24T18:17:31.000+0000"
+   "lastModified": "2026-12-25T00:12:24.000+0000"
   },
   {
    "id": "a0W7y00000LumPFEAZ",
@@ -384,7 +384,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-24T18:41:30.000+0000"
+   "lastModified": "2026-12-25T01:08:21.000+0000"
   },
   {
    "id": "a0W7y00000L860vEAB",
@@ -936,7 +936,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-24T17:29:28.000+0000"
+   "lastModified": "2026-12-24T19:31:38.000+0000"
   },
   {
    "id": "a0W7y00000L5DdFEAV",
@@ -1206,7 +1206,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-24T14:49:58.000+0000"
+   "lastModified": "2026-12-24T21:43:54.000+0000"
   },
   {
    "id": "a0W7y00000JaZE1EAN",
@@ -2976,7 +2976,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-17T17:13:14.000+0000"
+   "lastModified": "2026-12-24T08:01:57.000+0000"
   },
   {
    "id": "a0W7y00000KAajREAT",
@@ -3624,7 +3624,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-22T00:56:11.000+0000"
+   "lastModified": "2026-12-24T21:43:35.000+0000"
   },
   {
    "id": "a0W7y00000IqYJNEA3",
@@ -4251,7 +4251,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-08T19:13:13.000+0000"
+   "lastModified": "2026-12-24T00:20:22.000+0000"
   },
   {
    "id": "a0W7y00000J0jztEAB",
@@ -5198,7 +5198,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-04T21:31:16.000+0000"
+   "lastModified": "2026-12-24T16:51:46.000+0000"
   },
   {
    "id": "a0W7y00000Gsnk5EAB",
@@ -5379,7 +5379,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-23T22:44:45.000+0000"
+   "lastModified": "2026-12-24T05:53:04.000+0000"
   },
   {
    "id": "a0W7y00000GpWXhEAN",
@@ -6242,7 +6242,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-24T17:46:40.000+0000"
+   "lastModified": "2026-12-24T19:47:01.000+0000"
   },
   {
    "id": "a0W7y00000GcxqfEAB",
@@ -6431,7 +6431,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-22T22:01:04.000+0000"
+   "lastModified": "2026-12-24T19:43:58.000+0000"
   },
   {
    "id": "a0W7y00000GW1PZEA1",
@@ -6561,225 +6561,6 @@
     }
    ],
    "lastModified": "2026-12-18T22:37:08.000+0000"
-  },
-  {
-   "id": "a0W7y00000GQZlhEAH",
-   "name": "239 Clayton St.",
-   "building": "239 Clayton",
-   "address": "239 Clayton St",
-   "zip": "94117",
-   "neighborhood": "Lone Mountain/USF",
-   "yearBuilt": 1909,
-   "method": "waitlist",
-   "listingType": "Waitlist Listing",
-   "listingStatus": "Lease Up",
-   "tenure": "Re-rental",
-   "programType": "SMALL SITES-RENTAL",
-   "dueDate": "2026-04-23T00:00:00.000+0000",
-   "lotteryDate": "2026-05-07T18:00:00.000+0000",
-   "lotteryResultsDate": "2026-05-12",
-   "unitsAvailable": 3,
-   "waitlist": {
-    "has": true,
-    "current": 0,
-    "max": 300,
-    "openings": 300
-   },
-   "educator": null,
-   "reservedFor": [],
-   "accessible": [],
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000GQZlhEAH-57fa986b039d549e6ee3a28a7d2a4160.jpg",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000GQZlhEAH",
-   "fee": 40,
-   "depositMin": 2057,
-   "depositMax": 3588,
-   "utilities": "Tenant pays: PG&E, telephone, internet, and cable",
-   "parking": "No parking available at this property.",
-   "credit": "Credit reports will be run to consider the overall creditworthiness of the application post-lottery. A satisfactory credit history reflects proper, timely payments on all outstanding obligations. An unsatisfactory credit history is one that reflects past or current bad debts (exceeding $2,500), late payments or unpaid bills, liens, bankruptcies over 24 months. Medical and Student Loan debt will not be taken into account. Unsatisfactory credit history and limited to no credit history can result in an increased deposit of one month rent. Mitigating Circumstances will be reviewed before disqualification.",
-   "eviction": "Household hasn’t had an eviction in the last 2 years. “No fault” evictions, such as Ellis Act or Owner Move In evictions will not be held against a household. Mitigating Circumstances will be reviewed before disqualification.",
-   "criteriaUrl": "https://api.sf.gov/documents/53475/239_Clayton_St_RSC_FINAL_2026-04-01.pdf",
-   "requiredDocs": "Post Lottery Application",
-   "amenities": "Easy access to public transportation. Near restaurants and parks.",
-   "notes": "",
-   "prefs": [
-    {
-     "name": "Veteran with Certificate of Preference",
-     "description": ""
-    },
-    {
-     "name": "Certificate of Preference (COP)",
-     "description": ""
-    },
-    {
-     "name": "Veteran with Displaced Tenant Housing Preference",
-     "description": ""
-    },
-    {
-     "name": "Displaced Tenant Housing Preference (DTHP)",
-     "description": ""
-    },
-    {
-     "name": "Veteran with Live or Work in San Francisco Preference",
-     "description": ""
-    },
-    {
-     "name": "Live or Work in San Francisco Preference",
-     "description": ""
-    }
-   ],
-   "units": [
-    {
-     "type": "Studio",
-     "rent": 2057,
-     "minIncomeMonthly": 4114,
-     "rentPercentIncome": null,
-     "maxAmi": 80,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2025,
-     "minOccupancy": 1,
-     "maxOccupancy": 2,
-     "reserved": false,
-     "sqftMin": 456,
-     "sqftMax": 456,
-     "count": 1,
-     "available": 0,
-     "maxIncome": [
-      87300,
-      99750,
-      112200,
-      124700,
-      134650,
-      144650,
-      154600,
-      164550,
-      174550,
-      184500,
-      194500,
-      204500
-     ]
-    },
-    {
-     "type": "1 BR",
-     "rent": 2341,
-     "minIncomeMonthly": 4682,
-     "rentPercentIncome": null,
-     "maxAmi": 80,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2025,
-     "minOccupancy": 1,
-     "maxOccupancy": 3,
-     "reserved": false,
-     "sqftMin": 973,
-     "sqftMax": 973,
-     "count": 1,
-     "available": 0,
-     "maxIncome": [
-      87300,
-      99750,
-      112200,
-      124700,
-      134650,
-      144650,
-      154600,
-      164550,
-      174550,
-      184500,
-      194500,
-      204500
-     ]
-    },
-    {
-     "type": "1 BR",
-     "rent": 2497,
-     "minIncomeMonthly": 4994,
-     "rentPercentIncome": null,
-     "maxAmi": 85,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2025,
-     "minOccupancy": 1,
-     "maxOccupancy": 3,
-     "reserved": false,
-     "sqftMin": 610,
-     "sqftMax": 642,
-     "count": 2,
-     "available": 0,
-     "maxIncome": [
-      92750,
-      106000,
-      119200,
-      132450,
-      143050,
-      153700,
-      164250,
-      174850,
-      185450,
-      196050,
-      206700,
-      217250
-     ]
-    },
-    {
-     "type": "1 BR",
-     "rent": 2965,
-     "minIncomeMonthly": 5930,
-     "rentPercentIncome": null,
-     "maxAmi": 100,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2025,
-     "minOccupancy": 1,
-     "maxOccupancy": 3,
-     "reserved": false,
-     "sqftMin": 973,
-     "sqftMax": 973,
-     "count": 2,
-     "available": 0,
-     "maxIncome": [
-      109100,
-      124700,
-      140250,
-      155850,
-      168300,
-      180800,
-      193250,
-      205700,
-      218200,
-      230650,
-      243150,
-      255600
-     ]
-    },
-    {
-     "type": "1 BR",
-     "rent": 3588,
-     "minIncomeMonthly": 7176,
-     "rentPercentIncome": null,
-     "maxAmi": 120,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2025,
-     "minOccupancy": 1,
-     "maxOccupancy": 3,
-     "reserved": false,
-     "sqftMin": 973,
-     "sqftMax": 973,
-     "count": 2,
-     "available": 0,
-     "maxIncome": [
-      130900,
-      149650,
-      168300,
-      187000,
-      201950,
-      216950,
-      231900,
-      246850,
-      261850,
-      276800,
-      291800,
-      306700
-     ]
-    }
-   ],
-   "lastModified": "2026-12-15T22:44:21.000+0000"
   },
   {
    "id": "a0W7y00000GKJDNEA5",
@@ -7484,7 +7265,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-24T18:33:22.000+0000"
+   "lastModified": "2026-12-24T23:01:34.000+0000"
   },
   {
    "id": "a0W7y00000FjnITEAZ",
@@ -8145,7 +7926,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-23T22:35:35.000+0000"
+   "lastModified": "2026-12-24T18:28:31.000+0000"
   },
   {
    "id": "a0W7y00000FeWWnEAN",
@@ -8395,157 +8176,6 @@
     }
    ],
    "lastModified": "2026-12-24T06:37:43.000+0000"
-  },
-  {
-   "id": "a0W7y00000FUN6bEAH",
-   "name": "35 Fair Ave.",
-   "building": "35 Fair",
-   "address": "29-35 Fair Ave",
-   "zip": "94110",
-   "neighborhood": "Bernal Heights",
-   "yearBuilt": 1912,
-   "method": "waitlist",
-   "listingType": "Waitlist Listing",
-   "listingStatus": "Lease Up",
-   "tenure": "Re-rental",
-   "programType": "MF-RENTAL",
-   "dueDate": "2026-01-31T01:00:00.000+0000",
-   "lotteryDate": "2026-02-13T19:00:00.000+0000",
-   "lotteryResultsDate": "2026-02-20",
-   "unitsAvailable": 1,
-   "waitlist": {
-    "has": true,
-    "current": 0,
-    "max": 300,
-    "openings": 300
-   },
-   "educator": null,
-   "reservedFor": [],
-   "accessible": [],
-   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000FUN6bEAH-d09e0b15b796584c26a8ea96304fd252.jpg",
-   "url": "https://housing.sfgov.org/listings/a0W7y00000FUN6bEAH",
-   "fee": 40,
-   "depositMin": 2341,
-   "depositMax": 3588,
-   "utilities": "Tenants pay: PG&E, telephone, internet, and cable",
-   "parking": "No parking",
-   "credit": "Credit reports will be run to consider the overall creditworthiness of the application post-lottery. A satisfactory credit history reflects proper, timely payments on all outstanding obligations. An unsatisfactory credit history is one that reflects past or current bad debts (exceeding $2,500), late payments or unpaid bills, liens, bankruptcies over 24 months. Medical and Student Loan debt will not be taken into account. Unsatisfactory credit history and limited to no credit history can result in an increased deposit of one month rent. Mitigating Circumstances will be reviewed before disqualification.",
-   "eviction": "Household hasn’t had an eviction in the last 3 years. “No fault” evictions, such as Ellis Act or Owner Move In evictions will not be held against a household. Mitigating Circumstances will be reviewed before disqualification.",
-   "criteriaUrl": "https://media.api.sf.gov/documents/RSC-35_Fair_Ave_FINAL_2026-01-13.pdf",
-   "requiredDocs": "Post Lottery Application",
-   "amenities": "Laundry room on-site and shared backyard. Easy access to public transportation, restaurants, and parks.",
-   "notes": "",
-   "prefs": [
-    {
-     "name": "Veteran with Certificate of Preference",
-     "description": ""
-    },
-    {
-     "name": "Certificate of Preference (COP)",
-     "description": ""
-    },
-    {
-     "name": "Veteran with Live or Work in San Francisco Preference",
-     "description": ""
-    },
-    {
-     "name": "Live or Work in San Francisco Preference",
-     "description": ""
-    }
-   ],
-   "units": [
-    {
-     "type": "1 BR",
-     "rent": 2341,
-     "minIncomeMonthly": 4682,
-     "rentPercentIncome": null,
-     "maxAmi": 80,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2025,
-     "minOccupancy": 1,
-     "maxOccupancy": 3,
-     "reserved": false,
-     "sqftMin": 520,
-     "sqftMax": 520,
-     "count": 1,
-     "available": 0,
-     "maxIncome": [
-      87300,
-      99750,
-      112200,
-      124700,
-      134650,
-      144650,
-      154600,
-      164550,
-      174550,
-      184500,
-      194500,
-      204500
-     ]
-    },
-    {
-     "type": "1 BR",
-     "rent": 2653,
-     "minIncomeMonthly": 5306,
-     "rentPercentIncome": null,
-     "maxAmi": 90,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2025,
-     "minOccupancy": 1,
-     "maxOccupancy": 3,
-     "reserved": false,
-     "sqftMin": 520,
-     "sqftMax": 520,
-     "count": 2,
-     "available": 0,
-     "maxIncome": [
-      98200,
-      112250,
-      126250,
-      140250,
-      151450,
-      162700,
-      173950,
-      185150,
-      196400,
-      207600,
-      218850,
-      230050
-     ]
-    },
-    {
-     "type": "1 BR",
-     "rent": 3588,
-     "minIncomeMonthly": 7176,
-     "rentPercentIncome": null,
-     "maxAmi": 120,
-     "amiChart": "MOHCD",
-     "amiChartYear": 2025,
-     "minOccupancy": 1,
-     "maxOccupancy": 3,
-     "reserved": false,
-     "sqftMin": 520,
-     "sqftMax": 520,
-     "count": 1,
-     "available": 0,
-     "maxIncome": [
-      130900,
-      149650,
-      168300,
-      187000,
-      201950,
-      216950,
-      231900,
-      246850,
-      261850,
-      276800,
-      291800,
-      306700
-     ]
-    }
-   ],
-   "lastModified": "2026-12-08T19:24:06.000+0000"
   },
   {
    "id": "a0W7y00000FO9EPEA1",
@@ -9202,7 +8832,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-22T19:29:47.000+0000"
+   "lastModified": "2026-12-24T08:01:48.000+0000"
   },
   {
    "id": "a0W7y00000C3OgREAV",
@@ -11295,7 +10925,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-19T20:25:10.000+0000"
+   "lastModified": "2026-12-24T18:53:05.000+0000"
   },
   {
    "id": "a0W4U00000SW6oJUAT",

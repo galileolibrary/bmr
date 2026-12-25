@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:44:58.933Z",
+ "updated": "2026-12-25T01:20:23.702Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -43,7 +43,7 @@
    "depositMax": 2453,
    "parking": "Cielo contains 14 parking spaces reserved for DAHLIA units that will be available for free to residents. Spaces are limited to one per household, and parking is offered to households in lottery rank order. Assignments will be reassigned by lottery annually after the first year to allow all residents an opportunity to have an assigned parking space for a year at a time. Cielo also has one bike room with space for 92 resident bikes.",
    "criteriaUrl": "https://media.api.sf.gov/documents/Cielo_Resident_Selection_Criteria_final_.pdf",
-   "lastModified": "2026-12-24T14:49:58.000+0000",
+   "lastModified": "2026-12-24T21:43:54.000+0000",
    "units": [
     {
      "type": "1 BR",
@@ -943,7 +943,7 @@
    "depositMax": 3774,
    "parking": "No parking available",
    "criteriaUrl": "https://api.sf.gov/documents/65125/4742_Mission_RSC_FINAL_2026-10-29.pdf",
-   "lastModified": "2026-12-17T17:13:14.000+0000",
+   "lastModified": "2026-12-24T08:01:57.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -1475,7 +1475,7 @@
    "depositMax": 1000,
    "parking": "No parking available to residents",
    "criteriaUrl": "https://media.api.sf.gov/documents/850_Turk_Street_Resident_Selection_Criteria_9.10.26_final.pdf",
-   "lastModified": "2026-12-22T00:56:11.000+0000",
+   "lastModified": "2026-12-24T21:43:35.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -1996,7 +1996,7 @@
    "depositMax": 3738,
    "parking": "No parking onsite",
    "criteriaUrl": "https://api.sf.gov/documents/62313/3800_Mission_St._RSC_FINAL_2026-08-19.pdf",
-   "lastModified": "2026-12-08T19:13:13.000+0000",
+   "lastModified": "2026-12-24T00:20:22.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -2980,7 +2980,7 @@
    "depositMax": null,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/56390/Galvin_Resident_Selection_Criteria_FINAL_2026-05-15.pdf",
-   "lastModified": "2026-12-04T21:31:16.000+0000",
+   "lastModified": "2026-12-24T16:51:46.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -3241,7 +3241,7 @@
    "depositMax": 1000,
    "parking": "No parking available to residents",
    "criteriaUrl": "https://media.api.sf.gov/documents/Brightwell_West_-_Resident_Selection_Criteria_.pdf",
-   "lastModified": "2026-12-24T17:46:40.000+0000",
+   "lastModified": "2026-12-24T19:47:01.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -3575,7 +3575,7 @@
    "depositMax": 3550,
    "parking": "No parking onsite",
    "criteriaUrl": "https://api.sf.gov/documents/54903/235_Valencia_-_RESIDENT_SELECTION_PLAN_-_FAIR_CHANCE_ORDINANCE_FINAL_2026-04-21.pdf",
-   "lastModified": "2026-12-22T22:01:04.000+0000",
+   "lastModified": "2026-12-24T19:43:58.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4200,7 +4200,7 @@
    "depositMax": 1570,
    "parking": "No Parking",
    "criteriaUrl": "https://api.sf.gov/documents/51670/Resident_Selection_Critieria_FINAL_2026-02-27.pdf",
-   "lastModified": "2026-12-24T18:33:22.000+0000",
+   "lastModified": "2026-12-24T23:01:34.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -4495,7 +4495,7 @@
    "depositMax": 4475,
    "parking": "No Parking Onsite",
    "criteriaUrl": "https://api.sf.gov/documents/49959/RQA_-_Affordable_-_San_Francisco_FINAL_2026-01-27_ls7VpdN.pdf",
-   "lastModified": "2026-12-23T22:35:35.000+0000",
+   "lastModified": "2026-12-24T18:28:31.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -5090,7 +5090,7 @@
    "depositMax": 3300,
    "parking": "BMR Parking Waitlist only. BMR Parking is leased separately for rent is $100 or $250 depending on BMR unit AMI.",
    "criteriaUrl": "https://media.api.sf.gov/documents/Fitzgerald_Resident_Selection_Criteria_FINAL_2025-12-03.pdf",
-   "lastModified": "2026-12-22T19:29:47.000+0000",
+   "lastModified": "2026-12-24T08:01:48.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6539,7 +6539,7 @@
    "depositMax": 1731,
    "parking": "$100 for 1 BMR space and $300 (stacker) or $375 (single) for 2nd space per month for 900 Folsom building. BMR waitlist only for 400 Clementina building. Applicants may obtain parking at market rate until a BMR parking space is available.",
    "criteriaUrl": "https://api.sf.gov/documents/38324/Resident_Selection_Criteria_-_Mosso_AHP-FINAL_03.13.2025.pdf",
-   "lastModified": "2026-12-19T20:25:10.000+0000",
+   "lastModified": "2026-12-24T18:53:05.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6836,7 +6836,7 @@
    "depositMax": 2698,
    "parking": "No parking onsite",
    "criteriaUrl": "https://media.api.sf.gov/documents/1515_South_Van_Ness_-_Resident_Selection_Criteria_11.25.26_final.pdf",
-   "lastModified": "2026-12-24T17:29:28.000+0000",
+   "lastModified": "2026-12-24T19:31:38.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7198,7 +7198,7 @@
    "depositMax": 3181,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/72169/Turk_and_Eddy_-_RSC_AFHMP_5fjf60x.pdf",
-   "lastModified": "2026-12-24T18:17:31.000+0000",
+   "lastModified": "2026-12-25T00:12:24.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7301,7 +7301,7 @@
    "depositMax": 1932.25,
    "parking": "Limit one parking space per household. Parking is offered to households in lottery rank order. 1 parking space is available for $100/month.",
    "criteriaUrl": "https://api.sf.gov/documents/55962/855_Brannan_Rental_Criteria_FINAL_2026-05-13.pdf",
-   "lastModified": "2026-12-23T22:44:45.000+0000",
+   "lastModified": "2026-12-24T05:53:04.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7404,7 +7404,7 @@
    "depositMax": 2229,
    "parking": "BMR parking available: $100/month for standard space and $150/month for electric vehicle space. There is total of 22 BMR parking spaces (19 standard spaces and 3 electric vehicle parking spaces).",
    "criteriaUrl": "https://api.sf.gov/documents/73431/Astella-_BMR_Qualification_Criteria_FINAL_2026-12-17.pdf",
-   "lastModified": "2026-12-24T18:41:30.000+0000",
+   "lastModified": "2026-12-25T01:08:21.000+0000",
    "units": [
     {
      "type": "Studio",
