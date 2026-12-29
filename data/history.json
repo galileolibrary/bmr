@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:16:41.437Z",
+ "updated": "2026-12-29T23:38:52.959Z",
  "listings": {
   "a0W7y00000LDjZZEA1": {
    "id": "a0W7y00000LDjZZEA1",
@@ -1222,7 +1222,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-28T17:03:45.000+0000",
+   "lastModified": "2026-12-29T18:29:14.000+0000",
    "firstSeen": "2026-11-12",
    "lastSeen": "2026-12-29"
   },
@@ -1713,7 +1713,7 @@
      "priceWithParking": null,
      "hoa": 535,
      "hoaWithParking": null,
-     "maxAmi": 120,
+     "maxAmi": 100,
      "minOccupancy": 1,
      "maxOccupancy": null,
      "status": "Available",
@@ -3944,7 +3944,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-26T21:26:46.000+0000",
+   "lastModified": "2026-12-29T20:40:21.000+0000",
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-29"
   },

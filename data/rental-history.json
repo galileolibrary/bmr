@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:16:41.437Z",
+ "updated": "2026-12-29T23:38:52.959Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -43,7 +43,7 @@
    "depositMax": 2453,
    "parking": "Cielo contains 14 parking spaces reserved for DAHLIA units that will be available for free to residents. Spaces are limited to one per household, and parking is offered to households in lottery rank order. Assignments will be reassigned by lottery annually after the first year to allow all residents an opportunity to have an assigned parking space for a year at a time. Cielo also has one bike room with space for 92 resident bikes.",
    "criteriaUrl": "https://media.api.sf.gov/documents/Cielo_Resident_Selection_Criteria_final_.pdf",
-   "lastModified": "2026-12-24T21:43:54.000+0000",
+   "lastModified": "2026-12-29T19:36:28.000+0000",
    "units": [
     {
      "type": "1 BR",
@@ -1307,7 +1307,7 @@
    "depositMax": 2426,
    "parking": "Luca contains 17 parking spaces reserved for DAHLIA units that will be available for free to residents. Spaces are limited to one per household, and parking is offered to households in lottery rank order. Assignments will be reassigned by lottery annually after the first year to allow all residents an opportunity to have an assigned parking space for a year at a time. Luca also has one bike room with space for 96 resident bikes.",
    "criteriaUrl": "https://media.api.sf.gov/documents/Luca_Resident_Selection_Criteria_9.25.26_final.pdf",
-   "lastModified": "2026-12-28T21:08:48.000+0000",
+   "lastModified": "2026-12-29T22:35:02.000+0000",
    "units": [
     {
      "type": "1 BR",
@@ -2559,7 +2559,7 @@
    "depositMax": 4086,
    "parking": "Waitlist BMR Parking. One space per BMR unit:\r\n55% AMI Units at $100 per month\r\n80% AMI Units at $175 per month\r\n110% AMI Units at $250 per month",
    "criteriaUrl": "https://media.api.sf.gov/documents/VENTANA_-_RESIDENT_SELECTION_PLAN_-_FAIR_CHANCE_ORDINANCE_FINAL_2026-05-07.pdf",
-   "lastModified": "2026-12-28T16:58:37.000+0000",
+   "lastModified": "2026-12-29T19:41:32.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -3678,7 +3678,7 @@
    "depositMax": 1587,
    "parking": "No BMR parking. Waitlist only $100 BMR parking fee.",
    "criteriaUrl": "https://api.sf.gov/documents/54792/Trinity_II_-_RESIDENT_SELECTION_PLAN_-_FAIR_CHANCE_ORDINANCE_FINAL_2026-04-17.pdf",
-   "lastModified": "2026-12-18T22:37:08.000+0000",
+   "lastModified": "2026-12-29T19:21:43.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -3710,7 +3710,7 @@
      "sqftMin": 534,
      "sqftMax": 548,
      "count": 13,
-     "available": 1
+     "available": 0
     }
    ],
    "firstSeen": "2026-11-19",
@@ -3971,7 +3971,7 @@
    "depositMax": null,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/53187/TL_Residences_-_RESIDENT_SELECTION_PLAN_-_FAIR_CHANCE_ORDINANCE_FINAL_2026-03-31.pdf",
-   "lastModified": "2026-12-29T17:11:17.000+0000",
+   "lastModified": "2026-12-29T17:21:22.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -5541,7 +5541,7 @@
    "depositMax": 3754,
    "parking": "BMR parking spaces available. BMR parking cost: \r\n•\t60% AMI units: $100 per month \r\n•\t80% AMI units: $175 per month \r\n•\t100-120% AMI units: $250 per month",
    "criteriaUrl": "https://api.sf.gov/documents/45963/Statement_of_Rental_Policy_-_388_Beale_Affordable_FINAL_2025-10-07.pdf",
-   "lastModified": "2026-12-28T21:20:35.000+0000",
+   "lastModified": "2026-12-29T19:09:07.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6836,7 +6836,7 @@
    "depositMax": 2698,
    "parking": "No parking onsite",
    "criteriaUrl": "https://media.api.sf.gov/documents/1515_South_Van_Ness_-_Resident_Selection_Criteria_11.25.26_final.pdf",
-   "lastModified": "2026-12-29T00:11:11.000+0000",
+   "lastModified": "2026-12-29T00:31:42.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7198,7 +7198,7 @@
    "depositMax": 3181,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/72169/Turk_and_Eddy_-_RSC_AFHMP_5fjf60x.pdf",
-   "lastModified": "2026-12-29T17:11:37.000+0000",
+   "lastModified": "2026-12-29T22:52:11.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7404,7 +7404,7 @@
    "depositMax": 2229,
    "parking": "BMR parking available: $100/month for standard space and $150/month for electric vehicle space. There is total of 22 BMR parking spaces (19 standard spaces and 3 electric vehicle parking spaces).",
    "criteriaUrl": "https://api.sf.gov/documents/73431/Astella-_BMR_Qualification_Criteria_FINAL_2026-12-17.pdf",
-   "lastModified": "2026-12-29T17:11:08.000+0000",
+   "lastModified": "2026-12-29T23:26:55.000+0000",
    "units": [
     {
      "type": "Studio",
