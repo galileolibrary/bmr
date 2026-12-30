@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T06:27:48.913Z",
+ "updated": "2026-12-30T23:38:22.791Z",
  "source": "https://housing.sfgov.org/listings/for-sale",
- "count": 54,
+ "count": 52,
  "listings": [
   {
    "id": "a0W7y00000Lv105EAB",
@@ -241,7 +241,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-29T06:39:47.000+0000"
+   "lastModified": "2026-12-30T21:23:46.000+0000"
   },
   {
    "id": "a0W7y00000LRqo1EAD",
@@ -2056,7 +2056,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-25T05:25:55.000+0000"
+   "lastModified": "2026-12-30T02:56:31.000+0000"
   },
   {
    "id": "a0W7y00000L2NqrEAF",
@@ -2320,8 +2320,8 @@
      "floor": "8",
      "baths": 2,
      "sqft": 1184,
-     "price": 499000,
-     "priceWithParking": 499000,
+     "price": 469000,
+     "priceWithParking": 469000,
      "hoa": 1521,
      "hoaWithParking": 1521,
      "maxAmi": 100,
@@ -2740,67 +2740,6 @@
    "lastModified": "2026-12-25T05:24:04.000+0000"
   },
   {
-   "id": "a0W7y00000IxZqbEAF",
-   "name": "1160 Mission Street Unit 1105",
-   "building": "SOMA Grand",
-   "address": "1160 Mission Street",
-   "zip": "94103",
-   "neighborhood": "South of Market",
-   "yearBuilt": 2008,
-   "method": "fcfs",
-   "listingType": "First Come, First Served",
-   "tenure": "Resale",
-   "programType": "IH-OWN",
-   "dueDate": null,
-   "lotteryDate": null,
-   "lotteryResultsDate": null,
-   "unitsAvailable": 1,
-   "image": null,
-   "url": "https://housing.sfgov.org/listings/a0W7y00000IxZqbEAF",
-   "mlsUrl": "https://sfarnet.rapmls.com/Reports/ReportViewer.aspx?hidMLS=SFAR&emailReportRid=104777524&hidEntryPoint=ME",
-   "parking": "Leased parking may be available",
-   "buildingParkingCost": null,
-   "appliances": "Refrigerator, range, dishwasher, microwave, washer/dryer",
-   "amenities": "Barbecue Area, Clubhouse, Common Courtyard, Common Kitchen, Common Media/Recreation Room, Common Outdoor Space, 24 hour doorperson, Elevator, Garage, Gym, Handicap Access, Hot Tub, Hot Water Included, Onsite Property Management, Parking Available, Private Storage For Rent, Resident's Lounge, Security Staff",
-   "petPolicy": "1 dog or 1 Cat. Please see Section 7.4, page 32 of the CC&Rs for complete policy.",
-   "notes": "Applicants applying for this BMR unit are eligible for one or more of the following one-time waivers*:\n\nTemporary qualifying AMI of 120%, as shown on the listing reflects the one-time 20% increase.\nCan have income from assets excluded from total household income.\nCan complete the homebuyer education after applying.\nCan make a down payment more than 50% of the sales price.\n\n*Temporary adjustments to the eligibility requirements will expire on 06/30/2027 unless further extended by MOHCD. For details on the temporary adjustments, view the June 15, 2026 program announcement.",
-   "waivers": {
-    "raisedAmi": true,
-    "assetsExcluded": true,
-    "educationAfterApplying": true,
-    "largeDownPayment": true,
-    "expires": "06/30/2027"
-   },
-   "agent": {
-    "name": "Robert Belli",
-    "title": "Seller's Real Estate Agent",
-    "phone": "(415) 317-8540",
-    "email": "rob.belli@compass.com"
-   },
-   "openHouses": [],
-   "prefs": [],
-   "units": [
-    {
-     "type": "1 BR",
-     "number": "1105",
-     "floor": "11",
-     "baths": 1,
-     "sqft": 664,
-     "price": 393503,
-     "priceWithParking": null,
-     "hoa": 1023,
-     "hoaWithParking": null,
-     "maxAmi": 120,
-     "minOccupancy": 1,
-     "maxOccupancy": null,
-     "status": "Available",
-     "availability": 1,
-     "reserved": false
-    }
-   ],
-   "lastModified": "2026-12-25T05:24:04.000+0000"
-  },
-  {
    "id": "a0W7y00000IQdubEAD",
    "name": "400 Grove Street Unit 305",
    "building": "400 Grove",
@@ -2815,7 +2754,7 @@
    "dueDate": null,
    "lotteryDate": null,
    "lotteryResultsDate": null,
-   "unitsAvailable": 1,
+   "unitsAvailable": 0,
    "image": null,
    "url": "https://housing.sfgov.org/listings/a0W7y00000IQdubEAD",
    "mlsUrl": "https://resanfrancisco.rapmls.com/scripts/mgrqispi.dll?APPNAME=REsanfrancisco&PRGNAME=MLSLogin&ARGUMENT=hBgsIMRP%2ByPlxRRSP8peaETryYeWwBLC7BeK%2BWhO6dtesu2lTI07fVycVZst7TJz&KeyRid=1&SID=",
@@ -2854,73 +2793,12 @@
      "maxAmi": 100,
      "minOccupancy": 1,
      "maxOccupancy": null,
-     "status": "Available",
-     "availability": 1,
+     "status": "Occupied",
+     "availability": 0,
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-25T05:24:03.000+0000"
-  },
-  {
-   "id": "a0W7y00000HuVycEAF",
-   "name": "6 Mint Plaza Unit 203A",
-   "building": "6 Mint Plaza",
-   "address": "6 Mint Plaza",
-   "zip": "94103",
-   "neighborhood": "South of Market",
-   "yearBuilt": 1900,
-   "method": "fcfs",
-   "listingType": "First Come, First Served",
-   "tenure": "Resale",
-   "programType": "IH-OWN",
-   "dueDate": null,
-   "lotteryDate": null,
-   "lotteryResultsDate": null,
-   "unitsAvailable": 1,
-   "image": null,
-   "url": "https://housing.sfgov.org/listings/a0W7y00000HuVycEAF",
-   "mlsUrl": "https://sfarnet.rapmls.com/Reports/ReportViewer.aspx?hidMLS=SFAR&emailReportRid=104791367&hidEntryPoint=ME",
-   "parking": "No parking space",
-   "buildingParkingCost": null,
-   "appliances": "Refrigerator, washer/dryer, stove/range, and dishwasher",
-   "amenities": "Building amenities include 24/7 security, a fitness center, rooftop deck with BBQ area, and a dog run.",
-   "petPolicy": "Normal and customary household pets may be maintained within the Development in compliance with all local ordinances and the following conditions: (i) there shall be no more than (a) one dog; or (b) two cats; or (c) one dog and one cat. See Section 3.4, Page 14 under “Animals” in CC&Rs.",
-   "notes": "This BMR unit is a 1 bedroom unit with a bonus room. \n\nApplicants applying for this BMR unit are eligible for one or more of the following one-time waivers*:\n\nTemporary qualifying AMI of 120%, as shown on the listing reflects the one-time 20% increase.\nCan have income from assets excluded from total household income.\nCan complete the homebuyer education after applying.\nCan make a down payment more than 50% of the sales price.\n\n*Temporary adjustments to the eligibility requirements will expire on 06/30/2027 unless further extended by MOHCD. For details on the temporary adjustments, view the program announcement.",
-   "waivers": {
-    "raisedAmi": true,
-    "assetsExcluded": true,
-    "educationAfterApplying": true,
-    "largeDownPayment": true,
-    "expires": "06/30/2027"
-   },
-   "agent": {
-    "name": "Bradley Joe",
-    "title": "Seller's Real Estate Agent",
-    "phone": "(415) 269-8190",
-    "email": "bradley@bradleyjoe.com"
-   },
-   "openHouses": [],
-   "prefs": [],
-   "units": [
-    {
-     "type": "1 BR",
-     "number": "203A",
-     "floor": "2",
-     "baths": 1,
-     "sqft": 713,
-     "price": 414539,
-     "priceWithParking": null,
-     "hoa": 1093,
-     "hoaWithParking": null,
-     "maxAmi": 120,
-     "minOccupancy": 1,
-     "maxOccupancy": null,
-     "status": "Available",
-     "availability": 1,
-     "reserved": false
-    }
-   ],
-   "lastModified": "2026-12-25T05:24:01.000+0000"
+   "lastModified": "2026-12-30T21:07:56.000+0000"
   },
   {
    "id": "a0W7y00000HNBLxEAP",
