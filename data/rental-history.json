@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:12:31.637Z",
+ "updated": "2026-12-31T23:37:28.296Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -4200,7 +4200,7 @@
    "depositMax": 1570,
    "parking": "No Parking",
    "criteriaUrl": "https://api.sf.gov/documents/51670/Resident_Selection_Critieria_FINAL_2026-02-27.pdf",
-   "lastModified": "2026-12-28T21:15:25.000+0000",
+   "lastModified": "2026-12-31T17:26:10.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6766,7 +6766,7 @@
    "depositMax": null,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/71060/Mosaica_Senior_-_RSC_AFHMP.pdf",
-   "lastModified": "2026-12-28T19:38:45.000+0000",
+   "lastModified": "2026-12-31T19:37:19.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -6836,7 +6836,7 @@
    "depositMax": 2698,
    "parking": "No parking onsite",
    "criteriaUrl": "https://media.api.sf.gov/documents/1515_South_Van_Ness_-_Resident_Selection_Criteria_11.25.26_final.pdf",
-   "lastModified": "2026-12-29T00:31:42.000+0000",
+   "lastModified": "2026-12-31T21:22:05.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7198,7 +7198,7 @@
    "depositMax": 3181,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/72169/Turk_and_Eddy_-_RSC_AFHMP_5fjf60x.pdf",
-   "lastModified": "2026-12-31T04:13:03.000+0000",
+   "lastModified": "2026-12-31T23:23:10.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7472,6 +7472,93 @@
     }
    ],
    "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-31"
+  },
+  "a0W7y00000LqaPtEAJ": {
+   "id": "a0W7y00000LqaPtEAJ",
+   "name": "Bayside Village Unit 8-218",
+   "building": "Bayside Village",
+   "address": "3 Bayside Village Pl",
+   "zip": "94107",
+   "neighborhood": "Financial District/South Beach",
+   "yearBuilt": 1988,
+   "method": "lottery",
+   "listingType": "Standard Lottery",
+   "listingStatus": "Active",
+   "tenure": "Re-rental",
+   "programType": "IH-RENTAL",
+   "dueDate": "2027-01-08T01:00:00.000+0000",
+   "lotteryDate": "2027-01-21T22:00:00.000+0000",
+   "lotteryResultsDate": "2027-01-22",
+   "unitsAvailable": 1,
+   "waitlist": {
+    "has": false,
+    "current": null,
+    "max": null,
+    "openings": 0
+   },
+   "educator": null,
+   "reservedFor": [],
+   "accessible": [],
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LqaPtEAJ-c9da9314960ccccdaf194123d30e6138.jpg",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LqaPtEAJ",
+   "fee": 35,
+   "depositMin": 600,
+   "depositMax": 4157,
+   "parking": "Parking is $204 per space per month. Limited to one parking space per household. Parking is offered to households in lottery rank order.",
+   "criteriaUrl": "https://api.sf.gov/documents/76797/Resident_Selection_Criteria_-_Bayside_Village_MOH_FINAL_2026-12-23.pdf",
+   "lastModified": "2026-12-31T23:24:15.000+0000",
+   "units": [
+    {
+     "type": "Studio",
+     "rent": 3049,
+     "minIncomeMonthly": 6098,
+     "rentPercentIncome": null,
+     "maxAmi": 120,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 2,
+     "reserved": false,
+     "sqftMin": 460,
+     "sqftMax": 520,
+     "count": 22,
+     "available": 1
+    },
+    {
+     "type": "1 BR",
+     "rent": 3699,
+     "minIncomeMonthly": 7398,
+     "rentPercentIncome": null,
+     "maxAmi": 120,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 3,
+     "reserved": false,
+     "sqftMin": 617,
+     "sqftMax": 739,
+     "count": 23,
+     "available": 0
+    },
+    {
+     "type": "2 BR",
+     "rent": 4157,
+     "minIncomeMonthly": 8314,
+     "rentPercentIncome": null,
+     "maxAmi": 120,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 2,
+     "maxOccupancy": 5,
+     "reserved": false,
+     "sqftMin": 913,
+     "sqftMax": 1152,
+     "count": 24,
+     "available": 0
+    }
+   ],
+   "firstSeen": "2026-12-31",
    "lastSeen": "2026-12-31"
   }
  }

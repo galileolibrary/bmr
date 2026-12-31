@@ -1,8 +1,167 @@
 {
- "updated": "2026-12-31T17:12:31.637Z",
+ "updated": "2026-12-31T23:37:28.296Z",
  "source": "https://housing.sfgov.org/listings/for-rent",
- "count": 51,
+ "count": 52,
  "listings": [
+  {
+   "id": "a0W7y00000LqaPtEAJ",
+   "name": "Bayside Village Unit 8-218",
+   "building": "Bayside Village",
+   "address": "3 Bayside Village Pl",
+   "zip": "94107",
+   "neighborhood": "Financial District/South Beach",
+   "yearBuilt": 1988,
+   "method": "lottery",
+   "listingType": "Standard Lottery",
+   "listingStatus": "Active",
+   "tenure": "Re-rental",
+   "programType": "IH-RENTAL",
+   "dueDate": "2027-01-08T01:00:00.000+0000",
+   "lotteryDate": "2027-01-21T22:00:00.000+0000",
+   "lotteryResultsDate": "2027-01-22",
+   "unitsAvailable": 1,
+   "waitlist": {
+    "has": false,
+    "current": null,
+    "max": null,
+    "openings": 0
+   },
+   "educator": null,
+   "reservedFor": [],
+   "accessible": [],
+   "image": "https://media-housing-prod.dev.sf.gov/images/listings/a0W7y00000LqaPtEAJ-c9da9314960ccccdaf194123d30e6138.jpg",
+   "url": "https://housing.sfgov.org/listings/a0W7y00000LqaPtEAJ",
+   "fee": 35,
+   "depositMin": 600,
+   "depositMax": 4157,
+   "utilities": "Renter pays: Telephone, Cable, Internet, and Electric",
+   "parking": "Parking is $204 per space per month. Limited to one parking space per household. Parking is offered to households in lottery rank order.",
+   "credit": "Credit Screening: \r\n(Mitigating Circumstances will be reviewed on a case-by-case-basis)\r\n\r\nCredit history is obtained for all adult household members using the same criteria. Reasons for rejection of an application due to information contained on applicant’s credit report include the following factors that have affected applicant’s ability to pay rent in prior tenancies:\r\n\r\nBankruptcy/Repossessions: any personal bankruptcy within the past twenty-four months that has not been discharged/remedied\r\n\r\nCharge-Offs/Collections\r\n1.\t“Charge-Off” of delinquent debt within the past 24 months\r\n2.\tTwo or more credit or installment accounts that have been past due for more than 120 days within the past twelve months.\r\n3.\tUnpaid collections, judgments or liens exceeding $2,500.00, excluding medical bills and student loans within the past 24 months\r\n4.\tUnpaid utility bills (cable, electric, gas, water/sewer and garbage) that are in the applicant’s name within the past 24 months\r\n5.\tUnpaid balance due a current or prior landlord within the past 24 months\r\n6.\tThree or more Non-Sufficient Funds (NSFs) require the rent be paid by money order or cashier’s check\r\n\r\nLawsuits: suits pending or not remedied which is deemed to affect financial ability (bankruptcy not discharged), check fraud, embezzlement, welfare fraud)\r\n\r\nRepossession: excluding voluntary repossessions within the past thirty-six months except when part of a bankruptcy, divorce or legal separation\r\n\r\nTax Liens within the past 24 months\r\n\r\nGuarantor: 5.0 times monthly rent\r\n\r\nApplicants who have little or no income can satisfy the economic criteria standard by proving that they possess liquid assets (cash or cash equivalents) equal to two years of the rental obligation and/or recurring income contribution.\r\n\r\nBMR applicants who do not meet the income, credit, or rental history standard may obtain a guarantor or purchase a policy guarantor policy from Greenlight.",
+   "eviction": "Rental History: Evictions/Prior Landlords/ Unlawful Detainers \r\n1. No negative Unlawful Detainer Report indicating repeated failure to meet financial obligations in past tenant \r\nhistory. \r\n2. No eviction for cause within the past 24 months. \r\n3. No unpaid balance due a current or prior landlord within the past 24 months.",
+   "criteriaUrl": "https://api.sf.gov/documents/76797/Resident_Selection_Criteria_-_Bayside_Village_MOH_FINAL_2026-12-23.pdf",
+   "requiredDocs": "Post-lottery application and consent authorization form",
+   "amenities": "24-hour emergency maintenance, package acceptance service, recreation rooms with wi-fi, kitchen and fireplaces, on-site grocery, 3 heated pools, on-site fitness center with cardio studio, weight room, and yoga area.",
+   "notes": "",
+   "prefs": [
+    {
+     "name": "Veteran with Certificate of Preference",
+     "description": ""
+    },
+    {
+     "name": "Certificate of Preference (COP)",
+     "description": ""
+    },
+    {
+     "name": "Veteran with Displaced Tenant Housing Preference",
+     "description": ""
+    },
+    {
+     "name": "Displaced Tenant Housing Preference (DTHP)",
+     "description": ""
+    },
+    {
+     "name": "Veteran with Live or Work in San Francisco Preference",
+     "description": ""
+    },
+    {
+     "name": "Live or Work in San Francisco Preference",
+     "description": ""
+    }
+   ],
+   "units": [
+    {
+     "type": "Studio",
+     "rent": 3049,
+     "minIncomeMonthly": 6098,
+     "rentPercentIncome": null,
+     "maxAmi": 120,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 2,
+     "reserved": false,
+     "sqftMin": 460,
+     "sqftMax": 520,
+     "count": 22,
+     "available": 1,
+     "maxIncome": [
+      136150,
+      155650,
+      175100,
+      194500,
+      210050,
+      225650,
+      241200,
+      256750,
+      272350,
+      287900,
+      303500,
+      319000
+     ]
+    },
+    {
+     "type": "1 BR",
+     "rent": 3699,
+     "minIncomeMonthly": 7398,
+     "rentPercentIncome": null,
+     "maxAmi": 120,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 1,
+     "maxOccupancy": 3,
+     "reserved": false,
+     "sqftMin": 617,
+     "sqftMax": 739,
+     "count": 23,
+     "available": 0,
+     "maxIncome": [
+      136150,
+      155650,
+      175100,
+      194500,
+      210050,
+      225650,
+      241200,
+      256750,
+      272350,
+      287900,
+      303500,
+      319000
+     ]
+    },
+    {
+     "type": "2 BR",
+     "rent": 4157,
+     "minIncomeMonthly": 8314,
+     "rentPercentIncome": null,
+     "maxAmi": 120,
+     "amiChart": "MOHCD",
+     "amiChartYear": 2026,
+     "minOccupancy": 2,
+     "maxOccupancy": 5,
+     "reserved": false,
+     "sqftMin": 913,
+     "sqftMax": 1152,
+     "count": 24,
+     "available": 0,
+     "maxIncome": [
+      136150,
+      155650,
+      175100,
+      194500,
+      210050,
+      225650,
+      241200,
+      256750,
+      272350,
+      287900,
+      303500,
+      319000
+     ]
+    }
+   ],
+   "lastModified": "2026-12-31T23:24:15.000+0000"
+  },
   {
    "id": "a0W7y00000LJEZREA5",
    "name": "Turk and Eddy Apartments Waitlist",
@@ -195,7 +354,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-31T04:13:03.000+0000"
+   "lastModified": "2026-12-31T23:23:10.000+0000"
   },
   {
    "id": "a0W7y00000LumPFEAZ",
@@ -484,7 +643,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-28T19:38:45.000+0000"
+   "lastModified": "2026-12-31T19:37:19.000+0000"
   },
   {
    "id": "a0W7y00000LWcPREA1",
@@ -936,7 +1095,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-29T00:31:42.000+0000"
+   "lastModified": "2026-12-31T21:22:05.000+0000"
   },
   {
    "id": "a0W7y00000L5DdFEAV",
@@ -7265,7 +7424,7 @@
      ]
     }
    ],
-   "lastModified": "2026-12-28T21:15:25.000+0000"
+   "lastModified": "2026-12-31T17:26:10.000+0000"
   },
   {
    "id": "a0W7y00000FjnITEAZ",
