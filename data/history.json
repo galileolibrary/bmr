@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:25:12.585Z",
+ "updated": "2027-01-01T23:38:12.719Z",
  "listings": {
   "a0W7y00000LDjZZEA1": {
    "id": "a0W7y00000LDjZZEA1",
@@ -1867,8 +1867,8 @@
      "sqft": 1143,
      "price": 434388,
      "priceWithParking": 434388,
-     "hoa": 1393,
-     "hoaWithParking": 1393,
+     "hoa": 1504,
+     "hoaWithParking": 1504,
      "maxAmi": 120,
      "minOccupancy": 2,
      "maxOccupancy": null,
@@ -2397,7 +2397,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-25T05:23:59.000+0000",
+   "lastModified": "2026-12-31T19:47:37.000+0000",
    "firstSeen": "2026-11-12",
    "lastSeen": "2027-01-01"
   },
