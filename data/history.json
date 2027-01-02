@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:38:12.719Z",
+ "updated": "2027-01-02T06:16:18.867Z",
  "listings": {
   "a0W7y00000LDjZZEA1": {
    "id": "a0W7y00000LDjZZEA1",
@@ -1669,7 +1669,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-31T20:30:27.000+0000",
+   "lastModified": "2027-01-02T01:48:34.000+0000",
    "firstSeen": "2026-11-12",
    "lastSeen": "2027-01-01"
   },
@@ -4027,7 +4027,7 @@
      "reserved": false
     }
    ],
-   "lastModified": "2026-12-31T20:05:53.000+0000",
+   "lastModified": "2027-01-02T02:45:08.000+0000",
    "firstSeen": "2026-12-11",
    "lastSeen": "2027-01-01"
   },

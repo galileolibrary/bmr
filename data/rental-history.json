@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:38:12.719Z",
+ "updated": "2027-01-02T06:16:18.867Z",
  "listings": {
   "a0W7y00000L5DdFEAV": {
    "id": "a0W7y00000L5DdFEAV",
@@ -3575,7 +3575,7 @@
    "depositMax": 3550,
    "parking": "No parking onsite",
    "criteriaUrl": "https://api.sf.gov/documents/54903/235_Valencia_-_RESIDENT_SELECTION_PLAN_-_FAIR_CHANCE_ORDINANCE_FINAL_2026-04-21.pdf",
-   "lastModified": "2026-12-30T21:39:14.000+0000",
+   "lastModified": "2027-01-01T08:01:09.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7198,7 +7198,7 @@
    "depositMax": 3181,
    "parking": "No parking",
    "criteriaUrl": "https://api.sf.gov/documents/72169/Turk_and_Eddy_-_RSC_AFHMP_5fjf60x.pdf",
-   "lastModified": "2027-01-01T23:09:09.000+0000",
+   "lastModified": "2027-01-02T06:04:02.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7301,7 +7301,7 @@
    "depositMax": 1932.25,
    "parking": "Limit one parking space per household. Parking is offered to households in lottery rank order. 1 parking space is available for $100/month.",
    "criteriaUrl": "https://api.sf.gov/documents/55962/855_Brannan_Rental_Criteria_FINAL_2026-05-13.pdf",
-   "lastModified": "2026-12-24T05:53:04.000+0000",
+   "lastModified": "2027-01-01T08:01:00.000+0000",
    "units": [
     {
      "type": "Studio",
@@ -7507,7 +7507,7 @@
    "depositMax": 4157,
    "parking": "Parking is $204 per space per month. Limited to one parking space per household. Parking is offered to households in lottery rank order.",
    "criteriaUrl": "https://api.sf.gov/documents/76797/Resident_Selection_Criteria_-_Bayside_Village_MOH_FINAL_2026-12-23.pdf",
-   "lastModified": "2027-01-01T22:45:38.000+0000",
+   "lastModified": "2027-01-02T06:09:33.000+0000",
    "units": [
     {
      "type": "Studio",
